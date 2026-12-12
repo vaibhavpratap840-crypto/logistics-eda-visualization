@@ -1,0 +1,1501 @@
+shipment_id,ship_date,origin_warehouse,destination_region,transport_mode,carrier,distance_km,weight_kg,freight_cost_usd,expected_days,actual_days,delay_days,on_time_delivery,delay_reason,cost_per_km,cost_per_kg
+SHP-10001,2026-09-15,Delhi NCR Hub,North,Rail,SwiftHaul Logistics,1677.7,722.8,599.13,6,5,-1,1,None (On Time),0.357,0.829
+SHP-10002,2026-10-10,Delhi NCR Hub,Central,Sea,BlueLine Freight,3446.8,641.2,738.87,16,16,0,1,None (On Time),0.214,1.152
+SHP-10003,2026-03-19,Bengaluru Hub,South,Rail,Vanguard Express,2032.7,346.3,511.99,6,6,0,1,None (On Time),0.252,1.478
+SHP-10004,2026-01-30,Kolkata Hub,North,Air,SwiftHaul Logistics,1574.5,178.3,2143.5,2,5,3,0,Weather Disruption,1.361,12.022
+SHP-10005,2026-04-27,Delhi NCR Hub,East,Rail,SwiftHaul Logistics,1985.1,114.5,459.69,6,6,0,1,None (On Time),0.232,4.015
+SHP-10006,2026-01-29,Delhi NCR Hub,West,Sea,BlueLine Freight,2250.9,573.0,506.55,11,10,-1,1,None (On Time),0.225,0.884
+SHP-10007,2026-05-11,Delhi NCR Hub,North,Rail,SwiftHaul Logistics,1248.0,403.2,486.91,5,5,0,1,None (On Time),0.39,1.208
+SHP-10008,2026-07-25,Delhi NCR Hub,North,Road,BlueLine Freight,376.5,198.3,321.33,2,2,0,1,None (On Time),0.853,1.62
+SHP-10009,2026-01-28,Delhi NCR Hub,South,Road,SwiftHaul Logistics,1152.0,146.3,437.94,4,4,0,1,None (On Time),0.38,2.993
+SHP-10010,2026-09-07,Mumbai Hub,North,Road,Vanguard Express,851.1,95.6,326.05,3,3,0,1,None (On Time),0.383,3.411
+SHP-10011,2026-09-21,Bengaluru Hub,West,Air,BlueLine Freight,956.3,31.5,1069.06,1,1,0,1,None (On Time),1.118,33.938
+SHP-10012,2026-04-07,Delhi NCR Hub,South,Road,Apex Cargo,557.8,246.3,375.06,2,2,0,1,None (On Time),0.672,1.523
+SHP-10013,2026-05-16,Delhi NCR Hub,East,Road,Vanguard Express,524.7,168.9,295.48,2,2,0,1,None (On Time),0.563,1.749
+SHP-10014,2026-04-22,Bengaluru Hub,East,Road,SwiftHaul Logistics,728.6,135.7,315.97,3,3,0,1,None (On Time),0.434,2.328
+SHP-10015,2026-11-01,Delhi NCR Hub,South,Road,Apex Cargo,623.6,398.4,482.3,3,6,3,0,Carrier Capacity Shortage,0.773,1.211
+SHP-10016,2026-10-22,Kolkata Hub,South,Road,BlueLine Freight,316.3,265.3,266.45,2,3,1,0,Weather Disruption,0.842,1.004
+SHP-10017,2026-01-26,Kolkata Hub,North,Road,MetroTrans,382.9,118.5,205.1,2,1,-1,1,None (On Time),0.536,1.731
+SHP-10018,2026-11-21,Kolkata Hub,South,Sea,BlueLine Freight,2612.8,309.6,459.15,13,14,1,0,Carrier Capacity Shortage,0.176,1.483
+SHP-10019,2026-04-23,Delhi NCR Hub,North,Rail,MetroTrans,1864.8,266.4,478.78,6,6,0,1,None (On Time),0.257,1.797
+SHP-10020,2026-11-13,Delhi NCR Hub,North,Road,Vanguard Express,961.3,194.1,421.28,4,4,0,1,None (On Time),0.438,2.17
+SHP-10021,2026-01-18,Delhi NCR Hub,North,Road,MetroTrans,526.1,132.4,261.79,2,2,0,1,None (On Time),0.498,1.977
+SHP-10022,2026-09-08,Delhi NCR Hub,Central,Road,Vanguard Express,1345.5,289.8,649.79,5,5,0,1,None (On Time),0.483,2.242
+SHP-10023,2026-07-21,Delhi NCR Hub,South,Air,SwiftHaul Logistics,1491.5,26.6,1612.88,2,1,-1,1,None (On Time),1.081,60.635
+SHP-10024,2026-04-27,Bengaluru Hub,Central,Road,BlueLine Freight,729.8,273.1,382.72,3,6,3,0,Carrier Capacity Shortage,0.524,1.401
+SHP-10025,2026-02-17,Chennai Port Hub,North,Sea,SwiftHaul Logistics,2995.6,699.7,600.59,14,16,2,0,Warehouse Processing Delay,0.2,0.858
+SHP-10026,2026-05-29,Delhi NCR Hub,Central,Road,Apex Cargo,1048.8,48.9,343.84,4,6,2,0,Warehouse Processing Delay,0.328,7.031
+SHP-10027,2026-11-23,Bengaluru Hub,West,Air,MetroTrans,1460.6,131.3,2022.26,2,2,0,1,None (On Time),1.385,15.402
+SHP-10028,2026-09-07,Mumbai Hub,West,Road,MetroTrans,1130.5,146.3,485.07,4,9,5,0,Customs / Port Congestion,0.429,3.316
+SHP-10029,2026-10-24,Mumbai Hub,East,Sea,SwiftHaul Logistics,1946.1,278.8,396.62,10,9,-1,1,None (On Time),0.204,1.423
+SHP-10030,2026-09-03,Delhi NCR Hub,North,Sea,Apex Cargo,993.8,572.8,327.9,7,7,0,1,None (On Time),0.33,0.572
+SHP-10031,2026-01-04,Mumbai Hub,North,Sea,Apex Cargo,1562.8,661.6,402.32,9,9,0,1,None (On Time),0.257,0.608
+SHP-10032,2026-10-20,Bengaluru Hub,East,Road,SwiftHaul Logistics,222.4,153.6,194.26,2,3,1,0,Carrier Capacity Shortage,0.873,1.265
+SHP-10033,2026-05-18,Delhi NCR Hub,South,Rail,SwiftHaul Logistics,757.6,310.8,294.23,3,3,0,1,None (On Time),0.388,0.947
+SHP-10034,2026-06-02,Bengaluru Hub,South,Road,BlueLine Freight,255.8,141.1,188.2,2,3,1,0,Route Traffic / Breakdown,0.736,1.334
+SHP-10035,2026-02-19,Delhi NCR Hub,North,Air,SwiftHaul Logistics,820.7,35.2,863.61,1,1,0,1,None (On Time),1.052,24.534
+SHP-10036,2026-08-15,Kolkata Hub,East,Rail,Apex Cargo,517.3,441.8,292.52,3,4,1,0,Warehouse Processing Delay,0.565,0.662
+SHP-10037,2026-10-19,Mumbai Hub,North,Road,MetroTrans,385.1,109.1,197.27,2,2,0,1,None (On Time),0.512,1.808
+SHP-10038,2026-08-05,Chennai Port Hub,West,Road,MetroTrans,939.6,274.9,427.67,3,5,2,0,Weather Disruption,0.455,1.556
+SHP-10039,2026-06-09,Mumbai Hub,West,Road,Apex Cargo,982.8,34.3,438.45,4,7,3,0,Warehouse Processing Delay,0.446,12.783
+SHP-10040,2026-11-08,Mumbai Hub,North,Road,BlueLine Freight,227.8,43.6,115.69,2,1,-1,1,None (On Time),0.508,2.653
+SHP-10041,2026-09-17,Chennai Port Hub,South,Road,Apex Cargo,564.8,214.8,330.04,2,2,0,1,None (On Time),0.584,1.536
+SHP-10042,2026-03-15,Chennai Port Hub,West,Sea,SwiftHaul Logistics,2014.4,930.8,568.13,10,14,4,0,Route Traffic / Breakdown,0.282,0.61
+SHP-10043,2026-10-22,Mumbai Hub,North,Road,BlueLine Freight,543.8,230.6,308.67,2,2,0,1,None (On Time),0.568,1.339
+SHP-10044,2026-10-16,Chennai Port Hub,Central,Road,MetroTrans,1141.1,64.1,457.35,4,4,0,1,None (On Time),0.401,7.135
+SHP-10045,2026-04-12,Mumbai Hub,North,Road,BlueLine Freight,994.1,63.0,335.44,4,3,-1,1,None (On Time),0.337,5.324
+SHP-10046,2026-02-28,Delhi NCR Hub,East,Rail,MetroTrans,1717.7,143.9,411.7,6,6,0,1,None (On Time),0.24,2.861
+SHP-10047,2026-01-23,Delhi NCR Hub,East,Road,Apex Cargo,1089.4,327.9,507.98,4,3,-1,1,None (On Time),0.466,1.549
+SHP-10048,2026-03-21,Chennai Port Hub,Central,Road,Apex Cargo,1202.2,161.9,570.48,4,4,0,1,None (On Time),0.475,3.524
+SHP-10049,2026-03-17,Delhi NCR Hub,East,Air,Apex Cargo,851.3,62.0,983.68,1,1,0,1,None (On Time),1.156,15.866
+SHP-10050,2026-05-20,Delhi NCR Hub,West,Road,MetroTrans,1237.1,292.8,489.26,4,4,0,1,None (On Time),0.395,1.671
+SHP-10051,2026-09-09,Mumbai Hub,West,Rail,MetroTrans,1479.4,317.4,457.57,5,9,4,0,Carrier Capacity Shortage,0.309,1.442
+SHP-10052,2026-01-15,Bengaluru Hub,Central,Rail,Vanguard Express,595.6,372.9,260.15,3,3,0,1,None (On Time),0.437,0.698
+SHP-10053,2026-10-16,Delhi NCR Hub,West,Road,MetroTrans,203.2,218.4,199.78,2,4,2,0,Route Traffic / Breakdown,0.983,0.915
+SHP-10054,2026-07-14,Chennai Port Hub,North,Road,SwiftHaul Logistics,142.7,61.4,112.52,1,1,0,1,None (On Time),0.789,1.833
+SHP-10055,2026-10-04,Bengaluru Hub,West,Road,BlueLine Freight,1157.3,70.3,481.75,4,4,0,1,None (On Time),0.416,6.853
+SHP-10056,2026-11-14,Mumbai Hub,North,Rail,BlueLine Freight,2134.2,189.1,436.35,7,7,0,1,None (On Time),0.204,2.308
+SHP-10057,2026-06-14,Kolkata Hub,North,Air,Vanguard Express,918.0,20.1,982.02,1,1,0,1,None (On Time),1.07,48.857
+SHP-10058,2026-10-16,Chennai Port Hub,East,Road,BlueLine Freight,357.7,55.8,199.85,2,2,0,1,None (On Time),0.559,3.582
+SHP-10059,2026-08-01,Mumbai Hub,East,Air,MetroTrans,2421.0,25.5,2294.38,2,7,5,0,Customs / Port Congestion,0.948,89.976
+SHP-10060,2026-06-11,Mumbai Hub,Central,Rail,SwiftHaul Logistics,750.0,236.1,277.4,3,4,1,0,Weather Disruption,0.37,1.175
+SHP-10061,2026-03-08,Delhi NCR Hub,West,Sea,MetroTrans,2298.6,380.0,472.46,11,11,0,1,None (On Time),0.206,1.243
+SHP-10062,2026-11-17,Bengaluru Hub,West,Rail,Apex Cargo,1165.1,217.3,354.39,4,4,0,1,None (On Time),0.304,1.631
+SHP-10063,2026-02-13,Kolkata Hub,East,Rail,BlueLine Freight,568.5,298.7,265.38,3,2,-1,1,None (On Time),0.467,0.888
+SHP-10064,2026-09-10,Chennai Port Hub,East,Rail,Apex Cargo,1211.1,670.9,488.43,4,4,0,1,None (On Time),0.403,0.728
+SHP-10065,2026-11-04,Kolkata Hub,South,Road,Vanguard Express,1385.3,70.5,571.78,5,5,0,1,None (On Time),0.413,8.11
+SHP-10066,2026-04-23,Chennai Port Hub,East,Sea,Vanguard Express,2817.4,706.7,641.39,13,13,0,1,None (On Time),0.228,0.908
+SHP-10067,2026-07-08,Mumbai Hub,South,Rail,BlueLine Freight,1189.3,740.3,470.09,4,4,0,1,None (On Time),0.395,0.635
+SHP-10068,2026-03-09,Mumbai Hub,West,Road,SwiftHaul Logistics,477.6,231.9,327.29,2,2,0,1,None (On Time),0.685,1.411
+SHP-10069,2026-01-20,Bengaluru Hub,West,Rail,MetroTrans,1243.8,490.0,429.12,5,5,0,1,None (On Time),0.345,0.876
+SHP-10070,2026-01-03,Kolkata Hub,East,Rail,BlueLine Freight,1604.1,394.1,421.17,5,5,0,1,None (On Time),0.263,1.069
+SHP-10071,2026-03-31,Mumbai Hub,West,Air,MetroTrans,1284.6,41.7,1257.14,1,1,0,1,None (On Time),0.979,30.147
+SHP-10072,2026-03-11,Bengaluru Hub,South,Road,BlueLine Freight,726.2,118.5,322.46,3,3,0,1,None (On Time),0.444,2.721
+SHP-10073,2026-11-08,Delhi NCR Hub,North,Road,Apex Cargo,404.3,277.1,300.47,2,2,0,1,None (On Time),0.743,1.084
+SHP-10074,2026-09-28,Delhi NCR Hub,West,Road,Vanguard Express,359.7,99.4,227.32,2,2,0,1,None (On Time),0.632,2.287
+SHP-10075,2026-09-07,Delhi NCR Hub,North,Road,SwiftHaul Logistics,446.2,175.7,262.69,2,2,0,1,None (On Time),0.589,1.495
+SHP-10076,2026-08-04,Bengaluru Hub,East,Road,BlueLine Freight,977.8,92.6,425.3,4,7,3,0,Route Traffic / Breakdown,0.435,4.593
+SHP-10077,2026-07-15,Kolkata Hub,Central,Air,BlueLine Freight,2627.6,62.9,2489.22,2,2,0,1,None (On Time),0.947,39.574
+SHP-10078,2026-10-05,Chennai Port Hub,South,Road,Apex Cargo,717.6,281.7,379.39,3,4,1,0,Weather Disruption,0.529,1.347
+SHP-10079,2026-02-03,Chennai Port Hub,Central,Road,Apex Cargo,328.2,102.7,192.78,2,5,3,0,Route Traffic / Breakdown,0.587,1.877
+SHP-10080,2026-08-18,Chennai Port Hub,West,Rail,SwiftHaul Logistics,863.7,339.1,309.84,4,4,0,1,None (On Time),0.359,0.914
+SHP-10081,2026-08-10,Mumbai Hub,South,Air,BlueLine Freight,1544.7,46.6,1515.29,2,2,0,1,None (On Time),0.981,32.517
+SHP-10082,2026-09-27,Bengaluru Hub,North,Air,Apex Cargo,2745.4,20.2,2372.25,2,1,-1,1,None (On Time),0.864,117.438
+SHP-10083,2026-08-03,Delhi NCR Hub,Central,Road,Apex Cargo,313.7,114.4,196.13,2,2,0,1,None (On Time),0.625,1.714
+SHP-10084,2026-03-27,Chennai Port Hub,East,Road,MetroTrans,1120.1,200.6,497.51,4,4,0,1,None (On Time),0.444,2.48
+SHP-10085,2026-09-22,Mumbai Hub,North,Road,MetroTrans,143.7,65.5,108.43,1,5,4,0,Carrier Capacity Shortage,0.755,1.655
+SHP-10086,2026-02-05,Kolkata Hub,South,Air,BlueLine Freight,1119.3,14.6,1072.57,1,1,0,1,None (On Time),0.958,73.464
+SHP-10087,2026-04-06,Delhi NCR Hub,East,Rail,BlueLine Freight,1871.5,505.0,476.7,6,6,0,1,None (On Time),0.255,0.944
+SHP-10088,2026-05-13,Delhi NCR Hub,North,Road,BlueLine Freight,964.2,74.4,397.09,4,4,0,1,None (On Time),0.412,5.337
+SHP-10089,2026-02-08,Mumbai Hub,North,Road,MetroTrans,810.8,52.3,349.05,3,3,0,1,None (On Time),0.431,6.674
+SHP-10090,2026-04-03,Chennai Port Hub,South,Air,SwiftHaul Logistics,935.2,62.2,1238.45,1,2,1,0,Weather Disruption,1.324,19.911
+SHP-10091,2026-01-23,Bengaluru Hub,South,Road,MetroTrans,172.5,232.6,213.04,1,1,0,1,None (On Time),1.235,0.916
+SHP-10092,2026-04-09,Chennai Port Hub,West,Road,SwiftHaul Logistics,852.0,221.7,465.35,3,3,0,1,None (On Time),0.546,2.099
+SHP-10093,2026-09-14,Kolkata Hub,East,Road,MetroTrans,842.5,193.6,331.16,3,2,-1,1,None (On Time),0.393,1.711
+SHP-10094,2026-07-02,Bengaluru Hub,South,Sea,Vanguard Express,2438.2,658.8,412.57,12,12,0,1,None (On Time),0.169,0.626
+SHP-10095,2026-05-05,Delhi NCR Hub,North,Rail,MetroTrans,1394.6,300.6,386.75,5,4,-1,1,None (On Time),0.277,1.287
+SHP-10096,2026-02-02,Bengaluru Hub,West,Road,MetroTrans,256.5,94.1,152.49,2,2,0,1,None (On Time),0.595,1.621
+SHP-10097,2026-04-19,Mumbai Hub,Central,Road,SwiftHaul Logistics,1053.6,75.6,425.06,4,5,1,0,Route Traffic / Breakdown,0.403,5.622
+SHP-10098,2026-11-25,Chennai Port Hub,West,Rail,BlueLine Freight,453.3,385.0,279.8,3,4,1,0,Customs / Port Congestion,0.617,0.727
+SHP-10099,2026-09-30,Bengaluru Hub,Central,Road,MetroTrans,213.5,229.4,231.77,2,2,0,1,None (On Time),1.086,1.01
+SHP-10100,2026-06-21,Chennai Port Hub,East,Road,MetroTrans,1382.7,228.1,530.72,5,7,2,0,Carrier Capacity Shortage,0.384,2.327
+SHP-10101,2026-03-31,Bengaluru Hub,Central,Rail,BlueLine Freight,1261.0,453.3,417.96,5,11,6,0,Carrier Capacity Shortage,0.331,0.922
+SHP-10102,2026-04-08,Chennai Port Hub,West,Road,MetroTrans,777.8,219.1,416.92,3,3,0,1,None (On Time),0.536,1.903
+SHP-10103,2026-11-21,Kolkata Hub,North,Rail,MetroTrans,935.0,315.4,296.64,4,4,0,1,None (On Time),0.317,0.941
+SHP-10104,2026-03-05,Delhi NCR Hub,South,Road,MetroTrans,1274.5,241.1,556.92,4,10,6,0,Weather Disruption,0.437,2.31
+SHP-10105,2026-09-24,Kolkata Hub,Central,Road,SwiftHaul Logistics,1342.0,27.9,451.4,5,5,0,1,None (On Time),0.336,16.179
+SHP-10106,2026-07-29,Delhi NCR Hub,East,Road,MetroTrans,1295.8,101.5,517.6,4,4,0,1,None (On Time),0.399,5.1
+SHP-10107,2026-01-21,Bengaluru Hub,North,Sea,SwiftHaul Logistics,1767.8,438.0,404.56,10,10,0,1,None (On Time),0.229,0.924
+SHP-10108,2026-11-16,Kolkata Hub,North,Road,Vanguard Express,486.7,230.2,255.91,2,2,0,1,None (On Time),0.526,1.112
+SHP-10109,2026-03-12,Mumbai Hub,East,Road,Vanguard Express,422.3,584.7,426.96,2,1,-1,1,None (On Time),1.011,0.73
+SHP-10110,2026-11-13,Bengaluru Hub,East,Air,SwiftHaul Logistics,1093.3,46.8,996.92,1,1,0,1,None (On Time),0.912,21.302
+SHP-10111,2026-04-28,Bengaluru Hub,South,Road,Apex Cargo,732.6,102.9,314.89,3,2,-1,1,None (On Time),0.43,3.06
+SHP-10112,2026-02-21,Delhi NCR Hub,South,Road,SwiftHaul Logistics,164.7,547.4,373.23,1,1,0,1,None (On Time),2.266,0.682
+SHP-10113,2026-08-08,Mumbai Hub,Central,Rail,Apex Cargo,1080.2,255.4,342.56,4,4,0,1,None (On Time),0.317,1.341
+SHP-10114,2026-07-22,Chennai Port Hub,Central,Rail,SwiftHaul Logistics,2146.7,532.6,659.69,7,7,0,1,None (On Time),0.307,1.239
+SHP-10115,2026-08-20,Mumbai Hub,West,Road,Vanguard Express,322.3,137.6,203.46,2,2,0,1,None (On Time),0.631,1.479
+SHP-10116,2026-02-18,Delhi NCR Hub,East,Road,SwiftHaul Logistics,1235.2,112.6,506.77,4,4,0,1,None (On Time),0.41,4.501
+SHP-10117,2026-03-01,Mumbai Hub,Central,Air,Vanguard Express,2216.1,73.1,2123.82,2,1,-1,1,None (On Time),0.958,29.054
+SHP-10118,2026-06-17,Delhi NCR Hub,South,Air,Vanguard Express,2481.2,71.7,2515.76,2,1,-1,1,None (On Time),1.014,35.087
+SHP-10119,2026-11-22,Bengaluru Hub,South,Road,SwiftHaul Logistics,270.8,190.9,223.72,2,2,0,1,None (On Time),0.826,1.172
+SHP-10120,2026-05-04,Bengaluru Hub,North,Road,MetroTrans,461.3,126.9,249.8,2,2,0,1,None (On Time),0.542,1.968
+SHP-10121,2026-04-04,Chennai Port Hub,Central,Road,SwiftHaul Logistics,879.0,422.7,591.07,3,3,0,1,None (On Time),0.672,1.398
+SHP-10122,2026-07-07,Delhi NCR Hub,West,Road,BlueLine Freight,306.5,66.6,192.31,2,3,1,0,Weather Disruption,0.627,2.888
+SHP-10123,2026-09-22,Delhi NCR Hub,South,Road,SwiftHaul Logistics,274.5,116.7,180.93,2,2,0,1,None (On Time),0.659,1.55
+SHP-10124,2026-06-03,Delhi NCR Hub,West,Rail,BlueLine Freight,788.9,792.7,446.05,4,5,1,0,Carrier Capacity Shortage,0.565,0.563
+SHP-10125,2026-08-13,Delhi NCR Hub,South,Road,Vanguard Express,645.9,100.7,321.84,3,2,-1,1,None (On Time),0.498,3.196
+SHP-10126,2026-07-12,Mumbai Hub,West,Road,Vanguard Express,481.0,49.8,227.66,2,4,2,0,Carrier Capacity Shortage,0.473,4.571
+SHP-10127,2026-02-17,Delhi NCR Hub,Central,Sea,BlueLine Freight,2082.4,452.3,407.49,11,15,4,0,Customs / Port Congestion,0.196,0.901
+SHP-10128,2026-08-30,Chennai Port Hub,West,Road,Apex Cargo,1045.3,105.5,425.93,4,4,0,1,None (On Time),0.407,4.037
+SHP-10129,2026-10-25,Kolkata Hub,East,Road,Apex Cargo,1188.5,125.2,485.85,4,4,0,1,None (On Time),0.409,3.881
+SHP-10130,2026-07-29,Bengaluru Hub,East,Rail,SwiftHaul Logistics,1652.5,705.2,543.86,5,4,-1,1,None (On Time),0.329,0.771
+SHP-10131,2026-02-15,Delhi NCR Hub,West,Road,Vanguard Express,642.9,37.9,276.75,3,3,0,1,None (On Time),0.43,7.302
+SHP-10132,2026-04-27,Delhi NCR Hub,South,Air,SwiftHaul Logistics,1188.7,36.5,1277.18,1,1,0,1,None (On Time),1.074,34.991
+SHP-10133,2026-03-09,Mumbai Hub,South,Road,Apex Cargo,937.4,39.6,322.72,3,3,0,1,None (On Time),0.344,8.149
+SHP-10134,2026-08-01,Kolkata Hub,North,Air,SwiftHaul Logistics,1604.7,19.0,1263.81,2,1,-1,1,None (On Time),0.788,66.516
+SHP-10135,2026-06-29,Delhi NCR Hub,West,Road,MetroTrans,513.1,145.7,242.37,2,3,1,0,Weather Disruption,0.472,1.663
+SHP-10136,2026-03-24,Bengaluru Hub,West,Road,Apex Cargo,316.7,207.8,252.75,2,3,1,0,Weather Disruption,0.798,1.216
+SHP-10137,2026-11-10,Bengaluru Hub,East,Rail,SwiftHaul Logistics,1315.0,546.0,473.47,5,5,0,1,None (On Time),0.36,0.867
+SHP-10138,2026-05-10,Delhi NCR Hub,East,Sea,Vanguard Express,2490.6,1360.5,517.27,12,11,-1,1,None (On Time),0.208,0.38
+SHP-10139,2026-04-29,Kolkata Hub,West,Rail,Vanguard Express,1793.7,378.3,533.43,6,5,-1,1,None (On Time),0.297,1.41
+SHP-10140,2026-10-09,Mumbai Hub,South,Road,Vanguard Express,145.4,436.0,303.61,1,1,0,1,None (On Time),2.088,0.696
+SHP-10141,2026-09-25,Kolkata Hub,East,Rail,Vanguard Express,1140.2,589.2,464.04,4,5,1,0,Route Traffic / Breakdown,0.407,0.788
+SHP-10142,2026-08-21,Mumbai Hub,West,Road,SwiftHaul Logistics,965.3,143.6,421.42,4,4,0,1,None (On Time),0.437,2.935
+SHP-10143,2026-03-10,Chennai Port Hub,West,Rail,Vanguard Express,2002.7,263.9,483.42,6,6,0,1,None (On Time),0.241,1.832
+SHP-10144,2026-08-17,Mumbai Hub,Central,Sea,SwiftHaul Logistics,1015.0,752.1,340.8,7,9,2,0,Customs / Port Congestion,0.336,0.453
+SHP-10145,2026-02-06,Mumbai Hub,South,Air,Vanguard Express,1501.3,15.2,1541.89,2,1,-1,1,None (On Time),1.027,101.44
+SHP-10146,2026-09-01,Mumbai Hub,East,Road,SwiftHaul Logistics,873.5,76.9,332.37,3,3,0,1,None (On Time),0.381,4.322
+SHP-10147,2026-08-27,Chennai Port Hub,West,Sea,SwiftHaul Logistics,1870.2,424.9,432.84,10,11,1,0,Weather Disruption,0.231,1.019
+SHP-10148,2026-10-14,Bengaluru Hub,Central,Road,BlueLine Freight,1365.1,273.8,565.15,5,5,0,1,None (On Time),0.414,2.064
+SHP-10149,2026-08-12,Mumbai Hub,Central,Rail,Vanguard Express,2173.5,291.5,564.06,7,7,0,1,None (On Time),0.26,1.935
+SHP-10150,2026-08-30,Mumbai Hub,West,Rail,Apex Cargo,1917.3,337.8,528.41,6,9,3,0,Route Traffic / Breakdown,0.276,1.564
+SHP-10151,2026-05-01,Delhi NCR Hub,North,Road,SwiftHaul Logistics,945.2,257.6,459.27,3,6,3,0,Route Traffic / Breakdown,0.486,1.783
+SHP-10152,2026-08-12,Delhi NCR Hub,North,Rail,BlueLine Freight,1728.6,167.8,459.27,6,6,0,1,None (On Time),0.266,2.737
+SHP-10153,2026-01-14,Bengaluru Hub,Central,Road,Vanguard Express,630.1,209.5,303.1,3,3,0,1,None (On Time),0.481,1.447
+SHP-10154,2026-03-12,Delhi NCR Hub,North,Rail,Apex Cargo,1981.2,311.8,561.72,6,6,0,1,None (On Time),0.284,1.802
+SHP-10155,2026-05-28,Chennai Port Hub,North,Road,BlueLine Freight,784.8,294.4,398.18,3,4,1,0,Carrier Capacity Shortage,0.507,1.353
+SHP-10156,2026-06-16,Delhi NCR Hub,East,Sea,BlueLine Freight,3044.7,463.7,502.77,14,14,0,1,None (On Time),0.165,1.084
+SHP-10157,2026-04-19,Chennai Port Hub,East,Road,MetroTrans,1312.2,147.3,504.71,4,4,0,1,None (On Time),0.385,3.426
+SHP-10158,2026-07-02,Mumbai Hub,Central,Air,MetroTrans,2316.2,201.3,2705.02,2,3,1,0,Warehouse Processing Delay,1.168,13.438
+SHP-10159,2026-01-10,Delhi NCR Hub,Central,Road,SwiftHaul Logistics,926.5,343.9,492.86,3,3,0,1,None (On Time),0.532,1.433
+SHP-10160,2026-04-15,Delhi NCR Hub,Central,Road,Vanguard Express,1160.3,123.1,486.93,4,4,0,1,None (On Time),0.42,3.956
+SHP-10161,2026-03-10,Bengaluru Hub,South,Rail,BlueLine Freight,1916.3,322.9,487.9,6,6,0,1,None (On Time),0.255,1.511
+SHP-10162,2026-05-27,Bengaluru Hub,East,Road,SwiftHaul Logistics,362.6,161.9,227.11,2,2,0,1,None (On Time),0.626,1.403
+SHP-10163,2026-08-26,Delhi NCR Hub,South,Sea,Apex Cargo,1679.6,443.4,337.65,9,11,2,0,Customs / Port Congestion,0.201,0.762
+SHP-10164,2026-07-05,Delhi NCR Hub,Central,Road,Vanguard Express,1011.6,112.6,396.24,4,5,1,0,Carrier Capacity Shortage,0.392,3.519
+SHP-10165,2026-03-31,Kolkata Hub,South,Rail,MetroTrans,829.0,225.3,314.45,4,4,0,1,None (On Time),0.379,1.396
+SHP-10166,2026-10-15,Mumbai Hub,East,Air,Apex Cargo,1066.3,10.4,1143.9,1,1,0,1,None (On Time),1.073,109.99
+SHP-10167,2026-08-01,Chennai Port Hub,Central,Air,Apex Cargo,2613.0,60.0,2505.37,2,2,0,1,None (On Time),0.959,41.756
+SHP-10168,2026-06-05,Bengaluru Hub,West,Road,SwiftHaul Logistics,773.6,90.1,325.67,3,3,0,1,None (On Time),0.421,3.615
+SHP-10169,2026-08-29,Chennai Port Hub,East,Road,SwiftHaul Logistics,899.6,108.3,371.76,3,3,0,1,None (On Time),0.413,3.433
+SHP-10170,2026-08-11,Mumbai Hub,Central,Road,Vanguard Express,890.2,65.3,361.74,3,3,0,1,None (On Time),0.406,5.54
+SHP-10171,2026-10-29,Mumbai Hub,South,Rail,SwiftHaul Logistics,1669.2,274.2,436.79,6,6,0,1,None (On Time),0.262,1.593
+SHP-10172,2026-08-20,Mumbai Hub,East,Road,Apex Cargo,1319.8,282.4,593.87,4,4,0,1,None (On Time),0.45,2.103
+SHP-10173,2026-06-26,Delhi NCR Hub,East,Road,BlueLine Freight,872.9,154.4,410.09,3,3,0,1,None (On Time),0.47,2.656
+SHP-10174,2026-11-04,Kolkata Hub,East,Sea,Vanguard Express,2552.9,949.4,565.37,12,12,0,1,None (On Time),0.221,0.596
+SHP-10175,2026-06-24,Delhi NCR Hub,West,Air,Vanguard Express,2526.2,82.0,2364.71,2,2,0,1,None (On Time),0.936,28.838
+SHP-10176,2026-10-31,Bengaluru Hub,West,Road,BlueLine Freight,1088.8,204.3,532.42,4,4,0,1,None (On Time),0.489,2.606
+SHP-10177,2026-08-20,Mumbai Hub,Central,Road,Apex Cargo,452.9,320.9,348.52,2,7,5,0,Warehouse Processing Delay,0.77,1.086
+SHP-10178,2026-01-01,Delhi NCR Hub,North,Rail,Apex Cargo,933.9,414.7,306.02,4,4,0,1,None (On Time),0.328,0.738
+SHP-10179,2026-08-17,Bengaluru Hub,Central,Rail,Vanguard Express,878.8,191.4,296.03,4,3,-1,1,None (On Time),0.337,1.547
+SHP-10180,2026-09-29,Bengaluru Hub,Central,Road,BlueLine Freight,531.2,101.4,267.31,2,4,2,0,Customs / Port Congestion,0.503,2.636
+SHP-10181,2026-10-23,Chennai Port Hub,North,Road,SwiftHaul Logistics,646.2,262.3,324.8,3,4,1,0,Weather Disruption,0.503,1.238
+SHP-10182,2026-05-23,Delhi NCR Hub,South,Road,BlueLine Freight,460.0,41.7,212.9,2,2,0,1,None (On Time),0.463,5.106
+SHP-10183,2026-05-31,Mumbai Hub,North,Air,SwiftHaul Logistics,2784.9,14.2,2020.31,2,2,0,1,None (On Time),0.725,142.275
+SHP-10184,2026-09-28,Delhi NCR Hub,North,Road,Apex Cargo,174.8,154.3,197.72,1,4,3,0,Route Traffic / Breakdown,1.131,1.281
+SHP-10185,2026-05-01,Kolkata Hub,West,Rail,Vanguard Express,817.7,579.4,430.58,4,4,0,1,None (On Time),0.527,0.743
+SHP-10186,2026-03-27,Bengaluru Hub,East,Air,Apex Cargo,2567.2,62.1,2576.34,2,2,0,1,None (On Time),1.004,41.487
+SHP-10187,2026-01-10,Chennai Port Hub,South,Rail,SwiftHaul Logistics,460.2,135.7,176.7,3,3,0,1,None (On Time),0.384,1.302
+SHP-10188,2026-08-16,Delhi NCR Hub,West,Road,Apex Cargo,890.7,349.6,493.72,3,5,2,0,Warehouse Processing Delay,0.554,1.412
+SHP-10189,2026-04-21,Bengaluru Hub,Central,Road,SwiftHaul Logistics,1323.0,56.9,492.6,4,3,-1,1,None (On Time),0.372,8.657
+SHP-10190,2026-04-15,Mumbai Hub,South,Rail,BlueLine Freight,589.5,177.4,230.48,3,3,0,1,None (On Time),0.391,1.299
+SHP-10191,2026-02-04,Kolkata Hub,East,Road,BlueLine Freight,565.7,207.9,328.16,2,2,0,1,None (On Time),0.58,1.578
+SHP-10192,2026-11-07,Delhi NCR Hub,South,Air,Apex Cargo,2308.1,53.2,2341.52,2,8,6,0,Weather Disruption,1.014,44.014
+SHP-10193,2026-01-26,Kolkata Hub,South,Road,Apex Cargo,853.9,74.0,365.93,3,3,0,1,None (On Time),0.429,4.945
+SHP-10194,2026-11-05,Chennai Port Hub,South,Sea,MetroTrans,3158.9,718.8,637.7,14,14,0,1,None (On Time),0.202,0.887
+SHP-10195,2026-04-04,Kolkata Hub,Central,Road,SwiftHaul Logistics,305.4,133.5,182.4,2,6,4,0,Route Traffic / Breakdown,0.597,1.366
+SHP-10196,2026-05-30,Bengaluru Hub,Central,Rail,MetroTrans,1573.0,631.7,580.12,5,6,1,0,Carrier Capacity Shortage,0.369,0.918
+SHP-10197,2026-07-29,Chennai Port Hub,South,Rail,Vanguard Express,1539.6,349.6,415.33,5,5,0,1,None (On Time),0.27,1.188
+SHP-10198,2026-09-22,Mumbai Hub,North,Road,SwiftHaul Logistics,485.9,144.0,290.91,2,2,0,1,None (On Time),0.599,2.02
+SHP-10199,2026-03-21,Mumbai Hub,East,Rail,BlueLine Freight,1460.6,557.0,464.81,5,5,0,1,None (On Time),0.318,0.834
+SHP-10200,2026-06-26,Delhi NCR Hub,East,Air,SwiftHaul Logistics,684.6,24.1,800.39,1,1,0,1,None (On Time),1.169,33.211
+SHP-10201,2026-08-06,Mumbai Hub,West,Road,SwiftHaul Logistics,282.0,21.7,144.3,2,4,2,0,Route Traffic / Breakdown,0.512,6.65
+SHP-10202,2026-01-20,Kolkata Hub,East,Sea,MetroTrans,3416.3,243.9,546.09,15,14,-1,1,None (On Time),0.16,2.239
+SHP-10203,2026-10-20,Bengaluru Hub,East,Road,MetroTrans,894.9,228.4,437.84,3,6,3,0,Route Traffic / Breakdown,0.489,1.917
+SHP-10204,2026-03-19,Bengaluru Hub,South,Sea,Apex Cargo,1501.1,593.3,317.58,9,9,0,1,None (On Time),0.212,0.535
+SHP-10205,2026-06-13,Mumbai Hub,West,Road,BlueLine Freight,1366.9,136.9,478.95,5,5,0,1,None (On Time),0.35,3.499
+SHP-10206,2026-10-29,Chennai Port Hub,Central,Road,MetroTrans,440.1,215.7,273.1,2,3,1,0,Customs / Port Congestion,0.621,1.266
+SHP-10207,2026-06-28,Delhi NCR Hub,South,Road,Vanguard Express,890.9,104.5,378.78,3,3,0,1,None (On Time),0.425,3.625
+SHP-10208,2026-01-27,Delhi NCR Hub,South,Rail,SwiftHaul Logistics,1303.6,394.7,381.33,5,5,0,1,None (On Time),0.293,0.966
+SHP-10209,2026-11-04,Delhi NCR Hub,North,Road,Apex Cargo,479.6,424.5,319.84,2,2,0,1,None (On Time),0.667,0.753
+SHP-10210,2026-01-10,Chennai Port Hub,East,Rail,SwiftHaul Logistics,1434.7,299.3,466.19,5,5,0,1,None (On Time),0.325,1.558
+SHP-10211,2026-10-06,Delhi NCR Hub,East,Road,BlueLine Freight,985.2,122.9,435.59,4,9,5,0,Customs / Port Congestion,0.442,3.544
+SHP-10212,2026-08-12,Mumbai Hub,North,Road,Vanguard Express,793.8,158.3,377.99,3,5,2,0,Route Traffic / Breakdown,0.476,2.388
+SHP-10213,2026-01-10,Mumbai Hub,North,Air,BlueLine Freight,2321.1,32.2,2307.4,2,2,0,1,None (On Time),0.994,71.658
+SHP-10214,2026-06-19,Mumbai Hub,South,Air,Apex Cargo,1381.2,15.9,1268.95,1,3,2,0,Weather Disruption,0.919,79.808
+SHP-10215,2026-05-10,Mumbai Hub,Central,Rail,Apex Cargo,2007.3,449.3,539.58,6,6,0,1,None (On Time),0.269,1.201
+SHP-10216,2026-11-08,Delhi NCR Hub,East,Road,SwiftHaul Logistics,1095.0,164.7,472.22,4,7,3,0,Route Traffic / Breakdown,0.431,2.867
+SHP-10217,2026-03-07,Delhi NCR Hub,South,Air,SwiftHaul Logistics,1532.9,14.4,1341.1,2,2,0,1,None (On Time),0.875,93.132
+SHP-10218,2026-11-23,Delhi NCR Hub,Central,Road,Vanguard Express,1127.5,103.4,453.07,4,3,-1,1,None (On Time),0.402,4.382
+SHP-10219,2026-07-21,Mumbai Hub,West,Road,Apex Cargo,646.9,212.5,371.05,3,2,-1,1,None (On Time),0.574,1.746
+SHP-10220,2026-01-05,Chennai Port Hub,North,Road,SwiftHaul Logistics,470.9,420.4,433.57,2,3,1,0,Customs / Port Congestion,0.921,1.031
+SHP-10221,2026-06-30,Mumbai Hub,West,Road,MetroTrans,408.3,92.0,227.69,2,3,1,0,Carrier Capacity Shortage,0.558,2.475
+SHP-10222,2026-05-21,Delhi NCR Hub,East,Road,SwiftHaul Logistics,976.5,250.4,473.04,4,5,1,0,Route Traffic / Breakdown,0.484,1.889
+SHP-10223,2026-02-23,Delhi NCR Hub,Central,Road,SwiftHaul Logistics,346.8,256.0,265.59,2,3,1,0,Route Traffic / Breakdown,0.766,1.037
+SHP-10224,2026-02-13,Bengaluru Hub,East,Sea,SwiftHaul Logistics,3057.9,1383.4,796.77,14,20,6,0,Customs / Port Congestion,0.261,0.576
+SHP-10225,2026-08-20,Chennai Port Hub,South,Road,BlueLine Freight,608.5,115.9,294.17,3,3,0,1,None (On Time),0.483,2.538
+SHP-10226,2026-02-16,Delhi NCR Hub,West,Rail,SwiftHaul Logistics,1658.6,355.8,507.56,5,4,-1,1,None (On Time),0.306,1.427
+SHP-10227,2026-10-16,Mumbai Hub,South,Road,SwiftHaul Logistics,142.4,149.2,154.01,1,1,0,1,None (On Time),1.082,1.032
+SHP-10228,2026-03-11,Chennai Port Hub,West,Road,SwiftHaul Logistics,424.4,334.4,316.2,2,2,0,1,None (On Time),0.745,0.946
+SHP-10229,2026-05-18,Delhi NCR Hub,South,Road,Vanguard Express,809.7,64.1,311.4,3,3,0,1,None (On Time),0.385,4.858
+SHP-10230,2026-09-10,Mumbai Hub,Central,Rail,MetroTrans,2080.9,289.7,536.74,6,11,5,0,Weather Disruption,0.258,1.853
+SHP-10231,2026-08-08,Bengaluru Hub,West,Road,Vanguard Express,687.2,99.5,250.24,3,3,0,1,None (On Time),0.364,2.515
+SHP-10232,2026-04-21,Bengaluru Hub,East,Road,SwiftHaul Logistics,1119.9,63.9,442.42,4,3,-1,1,None (On Time),0.395,6.924
+SHP-10233,2026-11-15,Kolkata Hub,West,Road,BlueLine Freight,747.0,215.1,372.51,3,3,0,1,None (On Time),0.499,1.732
+SHP-10234,2026-02-02,Delhi NCR Hub,Central,Rail,MetroTrans,1849.9,768.8,752.22,6,6,0,1,None (On Time),0.407,0.978
+SHP-10235,2026-01-20,Bengaluru Hub,South,Road,SwiftHaul Logistics,419.9,314.1,320.08,2,2,0,1,None (On Time),0.762,1.019
+SHP-10236,2026-02-22,Mumbai Hub,North,Rail,Vanguard Express,1060.5,500.6,426.2,4,4,0,1,None (On Time),0.402,0.851
+SHP-10237,2026-03-30,Mumbai Hub,West,Air,MetroTrans,726.6,69.8,871.38,1,3,2,0,Carrier Capacity Shortage,1.199,12.484
+SHP-10238,2026-09-08,Bengaluru Hub,South,Air,Vanguard Express,1240.8,19.7,1251.51,1,4,3,0,Warehouse Processing Delay,1.009,63.528
+SHP-10239,2026-06-12,Chennai Port Hub,Central,Road,BlueLine Freight,935.6,59.8,312.4,3,6,3,0,Weather Disruption,0.334,5.224
+SHP-10240,2026-01-05,Kolkata Hub,East,Road,BlueLine Freight,853.8,424.2,480.36,3,2,-1,1,None (On Time),0.563,1.132
+SHP-10241,2026-09-06,Chennai Port Hub,Central,Road,BlueLine Freight,326.9,242.1,260.29,2,1,-1,1,None (On Time),0.796,1.075
+SHP-10242,2026-11-12,Delhi NCR Hub,Central,Road,MetroTrans,1103.1,183.5,447.39,4,5,1,0,Warehouse Processing Delay,0.406,2.438
+SHP-10243,2026-09-27,Chennai Port Hub,North,Air,BlueLine Freight,893.7,84.5,1034.03,1,1,0,1,None (On Time),1.157,12.237
+SHP-10244,2026-02-16,Bengaluru Hub,North,Rail,Vanguard Express,1188.1,171.5,366.24,4,4,0,1,None (On Time),0.308,2.136
+SHP-10245,2026-01-23,Mumbai Hub,East,Road,Vanguard Express,897.9,175.9,426.15,3,3,0,1,None (On Time),0.475,2.423
+SHP-10246,2026-10-30,Delhi NCR Hub,Central,Road,Apex Cargo,136.1,171.8,167.84,1,1,0,1,None (On Time),1.233,0.977
+SHP-10247,2026-08-26,Chennai Port Hub,South,Road,SwiftHaul Logistics,1360.6,118.2,574.92,5,5,0,1,None (On Time),0.423,4.864
+SHP-10248,2026-10-27,Mumbai Hub,East,Road,BlueLine Freight,373.6,471.7,343.34,2,2,0,1,None (On Time),0.919,0.728
+SHP-10249,2026-09-06,Bengaluru Hub,East,Road,Vanguard Express,183.0,79.3,129.22,1,1,0,1,None (On Time),0.706,1.63
+SHP-10250,2026-05-06,Bengaluru Hub,West,Sea,BlueLine Freight,2781.2,439.2,489.11,13,13,0,1,None (On Time),0.176,1.114
+SHP-10251,2026-10-13,Mumbai Hub,North,Air,MetroTrans,1481.2,44.2,1649.59,2,5,3,0,Customs / Port Congestion,1.114,37.321
+SHP-10252,2026-11-03,Mumbai Hub,East,Road,MetroTrans,578.4,186.2,311.22,3,2,-1,1,None (On Time),0.538,1.671
+SHP-10253,2026-03-16,Mumbai Hub,North,Rail,Apex Cargo,2081.9,397.7,549.0,6,6,0,1,None (On Time),0.264,1.38
+SHP-10254,2026-04-04,Delhi NCR Hub,West,Rail,SwiftHaul Logistics,1201.5,382.1,366.11,4,3,-1,1,None (On Time),0.305,0.958
+SHP-10255,2026-02-08,Kolkata Hub,East,Rail,MetroTrans,1998.5,932.6,615.29,6,6,0,1,None (On Time),0.308,0.66
+SHP-10256,2026-03-06,Mumbai Hub,North,Sea,MetroTrans,3415.0,706.3,586.03,15,15,0,1,None (On Time),0.172,0.83
+SHP-10257,2026-10-05,Bengaluru Hub,North,Rail,MetroTrans,961.7,328.2,373.54,4,4,0,1,None (On Time),0.388,1.138
+SHP-10258,2026-06-20,Mumbai Hub,West,Road,BlueLine Freight,270.8,212.5,240.04,2,2,0,1,None (On Time),0.886,1.13
+SHP-10259,2026-04-16,Chennai Port Hub,Central,Rail,Vanguard Express,1454.3,358.7,420.41,5,9,4,0,Weather Disruption,0.289,1.172
+SHP-10260,2026-03-02,Chennai Port Hub,East,Road,Vanguard Express,852.0,41.6,318.01,3,3,0,1,None (On Time),0.373,7.644
+SHP-10261,2026-11-15,Chennai Port Hub,South,Sea,SwiftHaul Logistics,1978.6,489.6,511.31,10,18,8,0,Customs / Port Congestion,0.258,1.044
+SHP-10262,2026-03-23,Mumbai Hub,Central,Sea,BlueLine Freight,1289.4,538.2,373.3,8,10,2,0,Customs / Port Congestion,0.29,0.694
+SHP-10263,2026-03-05,Bengaluru Hub,Central,Air,Vanguard Express,2226.7,31.4,2082.68,2,1,-1,1,None (On Time),0.935,66.327
+SHP-10264,2026-08-27,Delhi NCR Hub,West,Road,MetroTrans,1006.8,250.0,481.35,4,4,0,1,None (On Time),0.478,1.925
+SHP-10265,2026-10-26,Delhi NCR Hub,South,Air,MetroTrans,1295.6,27.2,1402.88,1,2,1,0,Weather Disruption,1.083,51.576
+SHP-10266,2026-11-22,Chennai Port Hub,Central,Rail,SwiftHaul Logistics,766.1,310.5,288.22,4,4,0,1,None (On Time),0.376,0.928
+SHP-10267,2026-10-03,Mumbai Hub,North,Sea,SwiftHaul Logistics,2451.2,463.4,512.37,12,12,0,1,None (On Time),0.209,1.106
+SHP-10268,2026-06-02,Mumbai Hub,East,Road,BlueLine Freight,804.6,81.6,342.83,3,3,0,1,None (On Time),0.426,4.201
+SHP-10269,2026-04-01,Kolkata Hub,Central,Sea,MetroTrans,850.4,268.9,277.27,6,5,-1,1,None (On Time),0.326,1.031
+SHP-10270,2026-06-17,Kolkata Hub,Central,Air,Vanguard Express,1387.8,69.2,1231.33,1,1,0,1,None (On Time),0.887,17.794
+SHP-10271,2026-04-17,Kolkata Hub,South,Sea,SwiftHaul Logistics,1456.1,631.4,429.53,8,12,4,0,Weather Disruption,0.295,0.68
+SHP-10272,2026-07-13,Kolkata Hub,Central,Road,BlueLine Freight,155.6,151.2,182.92,1,1,0,1,None (On Time),1.176,1.21
+SHP-10273,2026-05-03,Delhi NCR Hub,West,Road,SwiftHaul Logistics,1197.8,113.6,392.58,4,5,1,0,Weather Disruption,0.328,3.456
+SHP-10274,2026-07-13,Delhi NCR Hub,West,Road,SwiftHaul Logistics,222.2,205.4,216.58,2,2,0,1,None (On Time),0.975,1.054
+SHP-10275,2026-01-25,Mumbai Hub,North,Road,SwiftHaul Logistics,1302.9,192.4,558.81,4,4,0,1,None (On Time),0.429,2.904
+SHP-10276,2026-05-04,Mumbai Hub,West,Road,SwiftHaul Logistics,1360.1,110.4,499.61,5,5,0,1,None (On Time),0.367,4.525
+SHP-10277,2026-01-10,Bengaluru Hub,West,Road,BlueLine Freight,1151.7,131.3,464.9,4,3,-1,1,None (On Time),0.404,3.541
+SHP-10278,2026-11-23,Mumbai Hub,East,Rail,MetroTrans,704.3,294.7,314.62,3,2,-1,1,None (On Time),0.447,1.068
+SHP-10279,2026-04-04,Mumbai Hub,East,Rail,SwiftHaul Logistics,857.4,700.9,405.53,4,4,0,1,None (On Time),0.473,0.579
+SHP-10280,2026-03-05,Mumbai Hub,South,Rail,BlueLine Freight,905.1,317.9,332.22,4,8,4,0,Warehouse Processing Delay,0.367,1.045
+SHP-10281,2026-11-05,Delhi NCR Hub,West,Rail,Vanguard Express,2117.2,279.7,572.77,7,7,0,1,None (On Time),0.271,2.048
+SHP-10282,2026-03-09,Mumbai Hub,South,Air,Apex Cargo,2411.1,28.5,2368.46,2,2,0,1,None (On Time),0.982,83.104
+SHP-10283,2026-05-09,Kolkata Hub,East,Sea,Apex Cargo,3044.9,313.0,517.83,14,14,0,1,None (On Time),0.17,1.654
+SHP-10284,2026-06-30,Delhi NCR Hub,West,Rail,SwiftHaul Logistics,1716.7,555.8,507.37,6,6,0,1,None (On Time),0.296,0.913
+SHP-10285,2026-04-05,Chennai Port Hub,East,Sea,SwiftHaul Logistics,3446.5,921.3,730.85,16,25,9,0,Weather Disruption,0.212,0.793
+SHP-10286,2026-09-06,Kolkata Hub,North,Sea,Vanguard Express,861.6,1109.1,369.16,6,6,0,1,None (On Time),0.428,0.333
+SHP-10287,2026-08-18,Mumbai Hub,West,Rail,SwiftHaul Logistics,1188.1,327.4,357.34,4,4,0,1,None (On Time),0.301,1.091
+SHP-10288,2026-09-24,Chennai Port Hub,East,Air,SwiftHaul Logistics,2179.4,12.3,1889.7,2,2,0,1,None (On Time),0.867,153.634
+SHP-10289,2026-08-18,Kolkata Hub,East,Road,Vanguard Express,589.0,134.2,288.95,3,5,2,0,Route Traffic / Breakdown,0.491,2.153
+SHP-10290,2026-11-11,Chennai Port Hub,Central,Rail,BlueLine Freight,1303.7,479.8,474.22,5,10,5,0,Carrier Capacity Shortage,0.364,0.988
+SHP-10291,2026-05-09,Mumbai Hub,West,Road,MetroTrans,1278.4,77.5,487.16,4,3,-1,1,None (On Time),0.381,6.286
+SHP-10292,2026-09-30,Bengaluru Hub,South,Air,Apex Cargo,1279.5,49.4,1426.73,1,3,2,0,Carrier Capacity Shortage,1.115,28.881
+SHP-10293,2026-04-18,Kolkata Hub,South,Road,SwiftHaul Logistics,129.3,120.9,148.08,1,1,0,1,None (On Time),1.145,1.225
+SHP-10294,2026-06-29,Kolkata Hub,East,Road,MetroTrans,1319.8,301.8,630.99,4,3,-1,1,None (On Time),0.478,2.091
+SHP-10295,2026-06-22,Chennai Port Hub,South,Sea,BlueLine Freight,3015.7,290.6,492.23,14,13,-1,1,None (On Time),0.163,1.694
+SHP-10296,2026-04-09,Chennai Port Hub,South,Sea,SwiftHaul Logistics,1992.2,1071.5,548.89,10,10,0,1,None (On Time),0.276,0.512
+SHP-10297,2026-03-17,Mumbai Hub,West,Rail,SwiftHaul Logistics,1376.7,509.8,463.3,5,5,0,1,None (On Time),0.337,0.909
+SHP-10298,2026-10-04,Bengaluru Hub,Central,Air,Apex Cargo,1055.5,99.9,1401.34,1,1,0,1,None (On Time),1.328,14.027
+SHP-10299,2026-10-01,Mumbai Hub,West,Road,Apex Cargo,1110.0,110.3,447.64,4,4,0,1,None (On Time),0.403,4.058
+SHP-10300,2026-01-11,Delhi NCR Hub,South,Sea,MetroTrans,909.0,1120.0,400.81,6,6,0,1,None (On Time),0.441,0.358
+SHP-10301,2026-08-02,Mumbai Hub,Central,Road,SwiftHaul Logistics,1244.5,328.4,588.51,4,6,2,0,Weather Disruption,0.473,1.792
+SHP-10302,2026-09-30,Bengaluru Hub,East,Rail,SwiftHaul Logistics,1198.8,347.9,396.31,4,3,-1,1,None (On Time),0.331,1.139
+SHP-10303,2026-11-22,Kolkata Hub,North,Road,SwiftHaul Logistics,905.3,194.4,477.72,3,3,0,1,None (On Time),0.528,2.457
+SHP-10304,2026-11-17,Bengaluru Hub,Central,Rail,SwiftHaul Logistics,2148.0,265.3,518.97,7,7,0,1,None (On Time),0.242,1.956
+SHP-10305,2026-07-22,Bengaluru Hub,North,Rail,BlueLine Freight,1575.8,339.8,374.95,5,5,0,1,None (On Time),0.238,1.103
+SHP-10306,2026-10-15,Mumbai Hub,West,Sea,MetroTrans,1103.5,1130.3,413.36,7,8,1,0,Route Traffic / Breakdown,0.375,0.366
+SHP-10307,2026-05-17,Chennai Port Hub,East,Road,SwiftHaul Logistics,188.9,330.9,265.72,1,1,0,1,None (On Time),1.407,0.803
+SHP-10308,2026-03-29,Kolkata Hub,South,Rail,Vanguard Express,1182.6,304.5,351.54,4,12,8,0,Carrier Capacity Shortage,0.297,1.154
+SHP-10309,2026-09-14,Delhi NCR Hub,West,Road,Vanguard Express,1390.9,149.0,490.44,5,5,0,1,None (On Time),0.353,3.292
+SHP-10310,2026-06-22,Mumbai Hub,Central,Sea,MetroTrans,1337.4,728.7,318.23,8,11,3,0,Customs / Port Congestion,0.238,0.437
+SHP-10311,2026-05-12,Chennai Port Hub,South,Road,SwiftHaul Logistics,951.0,233.2,471.36,4,3,-1,1,None (On Time),0.496,2.021
+SHP-10312,2026-05-31,Bengaluru Hub,North,Rail,Apex Cargo,1532.3,442.2,504.23,5,4,-1,1,None (On Time),0.329,1.14
+SHP-10313,2026-06-06,Bengaluru Hub,South,Air,Apex Cargo,654.6,119.8,895.75,1,2,1,0,Weather Disruption,1.368,7.477
+SHP-10314,2026-11-23,Bengaluru Hub,East,Rail,SwiftHaul Logistics,1144.9,161.5,355.29,4,5,1,0,Carrier Capacity Shortage,0.31,2.2
+SHP-10315,2026-08-17,Delhi NCR Hub,South,Air,Apex Cargo,2356.0,39.4,2490.06,2,2,0,1,None (On Time),1.057,63.199
+SHP-10316,2026-11-05,Kolkata Hub,North,Road,Apex Cargo,563.9,188.6,304.75,2,6,4,0,Weather Disruption,0.54,1.616
+SHP-10317,2026-03-19,Bengaluru Hub,Central,Air,SwiftHaul Logistics,1286.8,36.0,1442.23,1,1,0,1,None (On Time),1.121,40.062
+SHP-10318,2026-08-30,Kolkata Hub,South,Road,Apex Cargo,932.5,178.0,451.9,3,3,0,1,None (On Time),0.485,2.539
+SHP-10319,2026-09-06,Mumbai Hub,Central,Sea,SwiftHaul Logistics,1081.6,1138.4,393.07,7,10,3,0,Weather Disruption,0.363,0.345
+SHP-10320,2026-03-19,Mumbai Hub,Central,Road,Apex Cargo,990.6,145.7,468.8,4,8,4,0,Warehouse Processing Delay,0.473,3.218
+SHP-10321,2026-09-17,Mumbai Hub,West,Rail,Apex Cargo,1266.0,524.2,490.54,5,7,2,0,Weather Disruption,0.387,0.936
+SHP-10322,2026-02-05,Mumbai Hub,North,Road,MetroTrans,529.8,250.3,333.99,2,4,2,0,Route Traffic / Breakdown,0.63,1.334
+SHP-10323,2026-11-10,Chennai Port Hub,West,Road,BlueLine Freight,984.6,180.0,458.68,4,4,0,1,None (On Time),0.466,2.548
+SHP-10324,2026-04-16,Bengaluru Hub,South,Rail,BlueLine Freight,1160.4,567.3,489.21,4,3,-1,1,None (On Time),0.422,0.862
+SHP-10325,2026-08-27,Delhi NCR Hub,North,Road,Vanguard Express,824.4,92.5,334.81,3,2,-1,1,None (On Time),0.406,3.62
+SHP-10326,2026-08-06,Mumbai Hub,South,Rail,Apex Cargo,640.8,854.2,425.42,3,6,3,0,Carrier Capacity Shortage,0.664,0.498
+SHP-10327,2026-05-13,Kolkata Hub,Central,Sea,BlueLine Freight,2640.3,530.4,569.44,13,22,9,0,Customs / Port Congestion,0.216,1.074
+SHP-10328,2026-07-11,Kolkata Hub,North,Road,Vanguard Express,865.1,150.5,362.57,3,3,0,1,None (On Time),0.419,2.409
+SHP-10329,2026-04-17,Chennai Port Hub,Central,Road,MetroTrans,960.4,94.6,353.04,4,4,0,1,None (On Time),0.368,3.732
+SHP-10330,2026-08-23,Delhi NCR Hub,North,Road,MetroTrans,967.6,116.9,433.91,4,4,0,1,None (On Time),0.448,3.712
+SHP-10331,2026-10-15,Kolkata Hub,North,Road,Vanguard Express,217.9,143.8,179.11,2,2,0,1,None (On Time),0.822,1.246
+SHP-10332,2026-07-09,Bengaluru Hub,Central,Road,SwiftHaul Logistics,1268.4,568.4,721.38,4,7,3,0,Weather Disruption,0.569,1.269
+SHP-10333,2026-05-08,Chennai Port Hub,East,Road,Vanguard Express,1124.0,278.3,546.46,4,3,-1,1,None (On Time),0.486,1.964
+SHP-10334,2026-01-13,Kolkata Hub,West,Sea,SwiftHaul Logistics,1214.1,358.1,282.62,8,9,1,0,Weather Disruption,0.233,0.789
+SHP-10335,2026-08-05,Kolkata Hub,South,Rail,SwiftHaul Logistics,2009.5,710.9,625.71,6,6,0,1,None (On Time),0.311,0.88
+SHP-10336,2026-09-27,Chennai Port Hub,East,Air,SwiftHaul Logistics,2675.0,23.4,2038.71,2,2,0,1,None (On Time),0.762,87.124
+SHP-10337,2026-07-18,Delhi NCR Hub,South,Road,SwiftHaul Logistics,1223.1,118.2,514.1,4,5,1,0,Route Traffic / Breakdown,0.42,4.349
+SHP-10338,2026-03-24,Delhi NCR Hub,East,Rail,MetroTrans,2072.2,105.8,425.02,6,6,0,1,None (On Time),0.205,4.017
+SHP-10339,2026-10-02,Delhi NCR Hub,West,Road,SwiftHaul Logistics,244.7,104.3,158.26,2,2,0,1,None (On Time),0.647,1.517
+SHP-10340,2026-02-10,Bengaluru Hub,East,Road,SwiftHaul Logistics,1366.5,298.0,659.1,5,5,0,1,None (On Time),0.482,2.212
+SHP-10341,2026-11-21,Chennai Port Hub,South,Road,Apex Cargo,832.9,49.8,339.55,3,2,-1,1,None (On Time),0.408,6.818
+SHP-10342,2026-10-26,Mumbai Hub,South,Air,BlueLine Freight,1725.5,53.0,1801.55,2,2,0,1,None (On Time),1.044,33.992
+SHP-10343,2026-05-06,Chennai Port Hub,South,Road,Vanguard Express,480.5,145.2,248.77,2,3,1,0,Customs / Port Congestion,0.518,1.713
+SHP-10344,2026-06-07,Chennai Port Hub,Central,Road,MetroTrans,185.0,154.3,197.59,1,1,0,1,None (On Time),1.068,1.281
+SHP-10345,2026-03-30,Delhi NCR Hub,West,Rail,Apex Cargo,1874.8,230.2,453.32,6,6,0,1,None (On Time),0.242,1.969
+SHP-10346,2026-02-15,Delhi NCR Hub,East,Road,BlueLine Freight,864.6,121.3,387.89,3,3,0,1,None (On Time),0.449,3.198
+SHP-10347,2026-01-13,Delhi NCR Hub,North,Road,BlueLine Freight,668.8,253.3,357.01,3,3,0,1,None (On Time),0.534,1.409
+SHP-10348,2026-01-12,Delhi NCR Hub,West,Air,SwiftHaul Logistics,2433.0,64.9,2565.77,2,2,0,1,None (On Time),1.055,39.534
+SHP-10349,2026-02-17,Kolkata Hub,Central,Road,BlueLine Freight,717.3,89.6,319.79,3,3,0,1,None (On Time),0.446,3.569
+SHP-10350,2026-08-05,Mumbai Hub,East,Sea,Apex Cargo,1025.1,375.2,284.45,7,7,0,1,None (On Time),0.277,0.758
+SHP-10351,2026-06-08,Chennai Port Hub,West,Rail,MetroTrans,520.2,663.7,336.76,3,3,0,1,None (On Time),0.647,0.507
+SHP-10352,2026-04-16,Kolkata Hub,Central,Road,MetroTrans,744.1,230.2,357.89,3,3,0,1,None (On Time),0.481,1.555
+SHP-10353,2026-07-15,Mumbai Hub,West,Road,SwiftHaul Logistics,564.3,242.8,368.84,2,2,0,1,None (On Time),0.654,1.519
+SHP-10354,2026-09-20,Mumbai Hub,North,Road,Apex Cargo,322.5,294.1,249.91,2,4,2,0,Weather Disruption,0.775,0.85
+SHP-10355,2026-11-01,Bengaluru Hub,South,Road,BlueLine Freight,300.5,179.4,212.02,2,2,0,1,None (On Time),0.706,1.182
+SHP-10356,2026-10-10,Mumbai Hub,East,Road,BlueLine Freight,762.2,114.9,369.05,3,3,0,1,None (On Time),0.484,3.212
+SHP-10357,2026-02-08,Bengaluru Hub,Central,Road,BlueLine Freight,834.8,280.1,479.71,3,4,1,0,Warehouse Processing Delay,0.575,1.713
+SHP-10358,2026-08-15,Bengaluru Hub,South,Air,Apex Cargo,2389.1,47.1,2555.41,2,7,5,0,Customs / Port Congestion,1.07,54.255
+SHP-10359,2026-07-16,Mumbai Hub,West,Road,MetroTrans,217.3,76.5,113.23,2,2,0,1,None (On Time),0.521,1.48
+SHP-10360,2026-07-28,Bengaluru Hub,East,Sea,BlueLine Freight,1025.0,320.4,324.47,7,6,-1,1,None (On Time),0.317,1.013
+SHP-10361,2026-11-02,Mumbai Hub,Central,Rail,MetroTrans,518.5,178.6,241.2,3,3,0,1,None (On Time),0.465,1.351
+SHP-10362,2026-02-04,Chennai Port Hub,Central,Rail,MetroTrans,1750.2,102.2,442.31,6,5,-1,1,None (On Time),0.253,4.328
+SHP-10363,2026-10-04,Kolkata Hub,Central,Road,SwiftHaul Logistics,149.3,237.4,210.63,1,1,0,1,None (On Time),1.411,0.887
+SHP-10364,2026-08-02,Delhi NCR Hub,Central,Sea,SwiftHaul Logistics,3069.0,735.1,640.66,14,14,0,1,None (On Time),0.209,0.872
+SHP-10365,2026-03-06,Chennai Port Hub,East,Road,SwiftHaul Logistics,329.6,127.0,202.31,2,2,0,1,None (On Time),0.614,1.593
+SHP-10366,2026-04-27,Delhi NCR Hub,South,Sea,MetroTrans,2523.9,629.3,507.98,12,12,0,1,None (On Time),0.201,0.807
+SHP-10367,2026-05-21,Chennai Port Hub,Central,Rail,SwiftHaul Logistics,885.4,111.6,274.83,4,5,1,0,Carrier Capacity Shortage,0.31,2.463
+SHP-10368,2026-05-16,Kolkata Hub,West,Air,MetroTrans,1379.1,34.4,1545.3,1,1,0,1,None (On Time),1.121,44.922
+SHP-10369,2026-05-30,Kolkata Hub,North,Rail,Vanguard Express,405.2,385.6,268.67,3,3,0,1,None (On Time),0.663,0.697
+SHP-10370,2026-11-20,Bengaluru Hub,Central,Rail,SwiftHaul Logistics,539.5,388.4,278.41,3,3,0,1,None (On Time),0.516,0.717
+SHP-10371,2026-07-10,Mumbai Hub,North,Rail,MetroTrans,1141.6,209.2,321.99,4,4,0,1,None (On Time),0.282,1.539
+SHP-10372,2026-06-20,Delhi NCR Hub,West,Rail,MetroTrans,1972.5,553.8,531.8,6,8,2,0,Carrier Capacity Shortage,0.27,0.96
+SHP-10373,2026-11-05,Mumbai Hub,Central,Air,BlueLine Freight,695.1,47.2,928.45,1,4,3,0,Weather Disruption,1.336,19.671
+SHP-10374,2026-01-13,Bengaluru Hub,East,Road,MetroTrans,1256.1,59.2,478.97,4,4,0,1,None (On Time),0.381,8.091
+SHP-10375,2026-01-05,Mumbai Hub,North,Rail,MetroTrans,1777.3,380.8,506.74,6,6,0,1,None (On Time),0.285,1.331
+SHP-10376,2026-09-08,Mumbai Hub,West,Road,SwiftHaul Logistics,715.6,146.9,340.5,3,3,0,1,None (On Time),0.476,2.318
+SHP-10377,2026-08-20,Kolkata Hub,East,Road,SwiftHaul Logistics,1130.1,406.3,531.97,4,3,-1,1,None (On Time),0.471,1.309
+SHP-10378,2026-09-23,Chennai Port Hub,East,Road,Vanguard Express,772.9,233.3,429.7,3,3,0,1,None (On Time),0.556,1.842
+SHP-10379,2026-07-30,Bengaluru Hub,North,Road,Vanguard Express,524.7,117.4,260.07,2,2,0,1,None (On Time),0.496,2.215
+SHP-10380,2026-07-01,Mumbai Hub,Central,Air,MetroTrans,1180.9,20.2,993.45,1,1,0,1,None (On Time),0.841,49.181
+SHP-10381,2026-10-04,Delhi NCR Hub,Central,Air,SwiftHaul Logistics,614.0,96.1,987.71,1,3,2,0,Warehouse Processing Delay,1.609,10.278
+SHP-10382,2026-01-08,Mumbai Hub,North,Rail,MetroTrans,557.9,585.3,309.63,3,6,3,0,Route Traffic / Breakdown,0.555,0.529
+SHP-10383,2026-02-02,Bengaluru Hub,Central,Air,MetroTrans,1849.6,40.9,1649.58,2,2,0,1,None (On Time),0.892,40.332
+SHP-10384,2026-08-18,Delhi NCR Hub,North,Road,Vanguard Express,128.5,137.4,136.4,1,1,0,1,None (On Time),1.061,0.993
+SHP-10385,2026-04-02,Chennai Port Hub,South,Rail,SwiftHaul Logistics,1263.2,705.5,490.1,5,5,0,1,None (On Time),0.388,0.695
+SHP-10386,2026-08-18,Mumbai Hub,Central,Road,BlueLine Freight,1360.3,109.9,512.27,5,5,0,1,None (On Time),0.377,4.661
+SHP-10387,2026-01-28,Delhi NCR Hub,West,Sea,Apex Cargo,2828.4,1008.3,689.32,13,16,3,0,Customs / Port Congestion,0.244,0.684
+SHP-10388,2026-10-01,Kolkata Hub,North,Rail,MetroTrans,1666.0,231.1,412.72,6,6,0,1,None (On Time),0.248,1.786
+SHP-10389,2026-09-14,Kolkata Hub,West,Rail,Vanguard Express,1950.1,1084.4,792.68,6,6,0,1,None (On Time),0.406,0.731
+SHP-10390,2026-10-29,Bengaluru Hub,North,Rail,BlueLine Freight,1804.4,536.3,547.51,6,6,0,1,None (On Time),0.303,1.021
+SHP-10391,2026-05-26,Delhi NCR Hub,South,Rail,BlueLine Freight,1688.7,358.7,451.01,6,6,0,1,None (On Time),0.267,1.257
+SHP-10392,2026-03-05,Bengaluru Hub,South,Rail,MetroTrans,1035.3,249.9,386.37,4,4,0,1,None (On Time),0.373,1.546
+SHP-10393,2026-09-06,Bengaluru Hub,West,Sea,BlueLine Freight,887.2,495.2,312.54,6,5,-1,1,None (On Time),0.352,0.631
+SHP-10394,2026-05-08,Chennai Port Hub,East,Sea,SwiftHaul Logistics,2118.9,763.7,502.48,11,16,5,0,Warehouse Processing Delay,0.237,0.658
+SHP-10395,2026-09-29,Bengaluru Hub,West,Air,MetroTrans,1365.3,19.5,1352.1,1,1,0,1,None (On Time),0.99,69.338
+SHP-10396,2026-09-12,Mumbai Hub,East,Rail,SwiftHaul Logistics,1043.5,617.2,432.78,4,4,0,1,None (On Time),0.415,0.701
+SHP-10397,2026-04-07,Kolkata Hub,North,Road,SwiftHaul Logistics,258.5,138.1,191.63,2,2,0,1,None (On Time),0.741,1.388
+SHP-10398,2026-05-18,Bengaluru Hub,West,Road,SwiftHaul Logistics,695.0,139.2,304.06,3,3,0,1,None (On Time),0.437,2.184
+SHP-10399,2026-10-17,Delhi NCR Hub,North,Sea,Apex Cargo,2080.1,648.3,462.91,11,18,7,0,Carrier Capacity Shortage,0.223,0.714
+SHP-10400,2026-03-17,Mumbai Hub,Central,Road,SwiftHaul Logistics,987.1,307.9,486.86,4,3,-1,1,None (On Time),0.493,1.581
+SHP-10401,2026-07-03,Delhi NCR Hub,North,Road,Apex Cargo,1172.9,61.6,524.24,4,10,6,0,Weather Disruption,0.447,8.51
+SHP-10402,2026-04-20,Bengaluru Hub,Central,Road,SwiftHaul Logistics,453.8,269.8,297.6,2,3,1,0,Route Traffic / Breakdown,0.656,1.103
+SHP-10403,2026-04-20,Mumbai Hub,South,Road,Vanguard Express,1151.5,429.2,608.29,4,4,0,1,None (On Time),0.528,1.417
+SHP-10404,2026-04-13,Mumbai Hub,North,Sea,SwiftHaul Logistics,1076.8,631.9,326.27,7,11,4,0,Carrier Capacity Shortage,0.303,0.516
+SHP-10405,2026-08-24,Kolkata Hub,North,Road,MetroTrans,677.1,63.8,298.74,3,3,0,1,None (On Time),0.441,4.682
+SHP-10406,2026-02-04,Bengaluru Hub,South,Air,Vanguard Express,1767.0,17.5,1614.04,2,2,0,1,None (On Time),0.913,92.231
+SHP-10407,2026-01-04,Kolkata Hub,Central,Sea,Vanguard Express,2375.6,871.6,464.2,12,13,1,0,Warehouse Processing Delay,0.195,0.533
+SHP-10408,2026-02-11,Bengaluru Hub,East,Road,SwiftHaul Logistics,1371.4,111.8,527.1,5,5,0,1,None (On Time),0.384,4.715
+SHP-10409,2026-04-30,Kolkata Hub,Central,Air,BlueLine Freight,1815.8,22.1,1720.9,2,2,0,1,None (On Time),0.948,77.869
+SHP-10410,2026-09-02,Delhi NCR Hub,East,Road,Apex Cargo,172.2,204.7,187.67,1,1,0,1,None (On Time),1.09,0.917
+SHP-10411,2026-05-17,Mumbai Hub,South,Road,Vanguard Express,380.1,177.4,259.1,2,2,0,1,None (On Time),0.682,1.461
+SHP-10412,2026-10-18,Mumbai Hub,East,Road,Apex Cargo,1366.3,175.6,539.31,5,6,1,0,Carrier Capacity Shortage,0.395,3.071
+SHP-10413,2026-08-29,Delhi NCR Hub,Central,Rail,BlueLine Freight,629.0,583.6,329.41,3,9,6,0,Weather Disruption,0.524,0.564
+SHP-10414,2026-05-31,Mumbai Hub,South,Road,MetroTrans,992.3,185.0,477.44,4,4,0,1,None (On Time),0.481,2.581
+SHP-10415,2026-10-04,Delhi NCR Hub,Central,Air,Apex Cargo,2224.4,19.3,2002.43,2,2,0,1,None (On Time),0.9,103.753
+SHP-10416,2026-05-19,Chennai Port Hub,West,Road,Apex Cargo,1028.7,174.6,454.26,4,7,3,0,Warehouse Processing Delay,0.442,2.602
+SHP-10417,2026-07-05,Mumbai Hub,North,Air,BlueLine Freight,2658.3,76.9,2599.94,2,2,0,1,None (On Time),0.978,33.809
+SHP-10418,2026-09-19,Delhi NCR Hub,West,Rail,Vanguard Express,1572.6,429.8,443.8,5,6,1,0,Weather Disruption,0.282,1.033
+SHP-10419,2026-08-03,Delhi NCR Hub,North,Road,Vanguard Express,1241.0,216.6,593.66,4,4,0,1,None (On Time),0.478,2.741
+SHP-10420,2026-10-14,Bengaluru Hub,North,Road,BlueLine Freight,969.9,291.4,489.96,4,5,1,0,Warehouse Processing Delay,0.505,1.681
+SHP-10421,2026-02-07,Mumbai Hub,West,Road,Vanguard Express,1272.4,145.0,549.68,4,4,0,1,None (On Time),0.432,3.791
+SHP-10422,2026-06-18,Mumbai Hub,South,Rail,MetroTrans,1183.9,152.9,317.55,4,4,0,1,None (On Time),0.268,2.077
+SHP-10423,2026-09-29,Bengaluru Hub,North,Rail,SwiftHaul Logistics,794.4,197.7,263.47,4,4,0,1,None (On Time),0.332,1.333
+SHP-10424,2026-10-17,Mumbai Hub,West,Air,Apex Cargo,1897.0,65.1,1892.64,2,2,0,1,None (On Time),0.998,29.073
+SHP-10425,2026-04-10,Chennai Port Hub,North,Air,Vanguard Express,2171.4,23.7,2212.39,2,2,0,1,None (On Time),1.019,93.35
+SHP-10426,2026-05-17,Kolkata Hub,West,Road,MetroTrans,737.4,201.6,379.98,3,2,-1,1,None (On Time),0.515,1.885
+SHP-10427,2026-08-08,Bengaluru Hub,East,Road,Vanguard Express,801.8,164.8,348.42,3,2,-1,1,None (On Time),0.435,2.114
+SHP-10428,2026-03-10,Bengaluru Hub,Central,Road,Vanguard Express,999.1,126.0,417.73,4,4,0,1,None (On Time),0.418,3.315
+SHP-10429,2026-11-07,Delhi NCR Hub,East,Rail,MetroTrans,1238.1,334.7,423.35,5,6,1,0,Route Traffic / Breakdown,0.342,1.265
+SHP-10430,2026-11-09,Bengaluru Hub,North,Road,BlueLine Freight,1336.4,187.9,630.93,5,5,0,1,None (On Time),0.472,3.358
+SHP-10431,2026-07-09,Chennai Port Hub,South,Road,SwiftHaul Logistics,933.9,357.2,519.98,3,2,-1,1,None (On Time),0.557,1.456
+SHP-10432,2026-08-13,Delhi NCR Hub,East,Road,Apex Cargo,892.5,86.9,356.3,3,4,1,0,Warehouse Processing Delay,0.399,4.1
+SHP-10433,2026-04-27,Mumbai Hub,West,Air,SwiftHaul Logistics,1310.7,112.1,1718.87,1,1,0,1,None (On Time),1.311,15.333
+SHP-10434,2026-01-16,Delhi NCR Hub,West,Road,SwiftHaul Logistics,200.8,90.9,140.78,2,2,0,1,None (On Time),0.701,1.549
+SHP-10435,2026-08-10,Kolkata Hub,South,Air,Vanguard Express,2215.6,18.8,1880.02,2,2,0,1,None (On Time),0.849,100.001
+SHP-10436,2026-09-28,Chennai Port Hub,North,Rail,MetroTrans,543.7,145.7,233.18,3,3,0,1,None (On Time),0.429,1.6
+SHP-10437,2026-02-25,Mumbai Hub,East,Road,MetroTrans,852.3,44.9,327.42,3,3,0,1,None (On Time),0.384,7.292
+SHP-10438,2026-01-04,Mumbai Hub,East,Road,BlueLine Freight,1179.7,132.2,457.91,4,4,0,1,None (On Time),0.388,3.464
+SHP-10439,2026-04-27,Bengaluru Hub,North,Road,BlueLine Freight,299.1,318.3,306.88,2,5,3,0,Carrier Capacity Shortage,1.026,0.964
+SHP-10440,2026-03-22,Kolkata Hub,East,Sea,BlueLine Freight,3434.0,326.0,525.0,15,15,0,1,None (On Time),0.153,1.61
+SHP-10441,2026-10-06,Mumbai Hub,South,Road,SwiftHaul Logistics,1250.7,32.1,440.02,4,4,0,1,None (On Time),0.352,13.708
+SHP-10442,2026-03-29,Chennai Port Hub,Central,Sea,MetroTrans,1619.2,515.3,413.55,9,11,2,0,Weather Disruption,0.255,0.803
+SHP-10443,2026-02-05,Bengaluru Hub,South,Road,Vanguard Express,1332.3,96.0,514.56,5,6,1,0,Route Traffic / Breakdown,0.386,5.36
+SHP-10444,2026-07-11,Chennai Port Hub,South,Road,MetroTrans,289.2,69.6,163.63,2,3,1,0,Warehouse Processing Delay,0.566,2.351
+SHP-10445,2026-02-24,Chennai Port Hub,East,Rail,Vanguard Express,1051.1,175.6,293.5,4,4,0,1,None (On Time),0.279,1.671
+SHP-10446,2026-06-25,Mumbai Hub,North,Road,Apex Cargo,332.6,316.1,318.97,2,2,0,1,None (On Time),0.959,1.009
+SHP-10447,2026-10-20,Chennai Port Hub,West,Road,BlueLine Freight,167.7,405.4,308.02,1,1,0,1,None (On Time),1.837,0.76
+SHP-10448,2026-08-28,Mumbai Hub,South,Road,BlueLine Freight,661.1,136.2,329.15,3,3,0,1,None (On Time),0.498,2.417
+SHP-10449,2026-01-02,Kolkata Hub,South,Rail,MetroTrans,1035.9,316.3,318.76,4,4,0,1,None (On Time),0.308,1.008
+SHP-10450,2026-07-30,Mumbai Hub,West,Air,MetroTrans,650.1,16.4,586.38,1,1,0,1,None (On Time),0.902,35.755
+SHP-10451,2026-03-14,Mumbai Hub,North,Road,SwiftHaul Logistics,1088.6,189.6,402.4,4,5,1,0,Warehouse Processing Delay,0.37,2.122
+SHP-10452,2026-04-15,Mumbai Hub,South,Air,Vanguard Express,2275.5,52.7,2036.63,2,1,-1,1,None (On Time),0.895,38.646
+SHP-10453,2026-03-31,Bengaluru Hub,East,Road,BlueLine Freight,311.1,65.3,167.83,2,3,1,0,Route Traffic / Breakdown,0.539,2.57
+SHP-10454,2026-05-20,Delhi NCR Hub,Central,Road,Vanguard Express,1355.6,176.0,589.08,5,5,0,1,None (On Time),0.435,3.347
+SHP-10455,2026-07-06,Mumbai Hub,West,Sea,BlueLine Freight,825.6,421.7,237.42,6,5,-1,1,None (On Time),0.288,0.563
+SHP-10456,2026-04-07,Chennai Port Hub,East,Road,Apex Cargo,169.9,178.6,159.02,1,1,0,1,None (On Time),0.936,0.89
+SHP-10457,2026-02-12,Bengaluru Hub,North,Road,Apex Cargo,1208.9,68.8,514.59,4,4,0,1,None (On Time),0.426,7.48
+SHP-10458,2026-07-24,Mumbai Hub,South,Rail,Vanguard Express,883.2,371.0,342.45,4,4,0,1,None (On Time),0.388,0.923
+SHP-10459,2026-11-23,Mumbai Hub,South,Road,SwiftHaul Logistics,381.2,75.9,194.38,2,2,0,1,None (On Time),0.51,2.561
+SHP-10460,2026-07-29,Delhi NCR Hub,West,Rail,Vanguard Express,1770.6,250.2,442.33,6,6,0,1,None (On Time),0.25,1.768
+SHP-10461,2026-01-11,Delhi NCR Hub,Central,Air,MetroTrans,1137.2,139.4,1365.33,1,3,2,0,Warehouse Processing Delay,1.201,9.794
+SHP-10462,2026-08-05,Mumbai Hub,Central,Air,Vanguard Express,2711.1,30.1,2779.23,2,2,0,1,None (On Time),1.025,92.333
+SHP-10463,2026-09-12,Chennai Port Hub,East,Rail,MetroTrans,2161.8,469.6,604.82,7,7,0,1,None (On Time),0.28,1.288
+SHP-10464,2026-07-13,Bengaluru Hub,Central,Road,BlueLine Freight,1306.7,321.8,609.52,4,4,0,1,None (On Time),0.466,1.894
+SHP-10465,2026-05-14,Kolkata Hub,East,Road,BlueLine Freight,1074.2,135.7,434.12,4,4,0,1,None (On Time),0.404,3.199
+SHP-10466,2026-08-08,Delhi NCR Hub,West,Rail,Vanguard Express,446.6,460.3,250.76,3,6,3,0,Route Traffic / Breakdown,0.561,0.545
+SHP-10467,2026-02-20,Delhi NCR Hub,North,Rail,SwiftHaul Logistics,819.8,540.0,374.24,4,5,1,0,Weather Disruption,0.457,0.693
+SHP-10468,2026-03-28,Bengaluru Hub,West,Road,MetroTrans,888.8,156.9,382.6,3,3,0,1,None (On Time),0.43,2.438
+SHP-10469,2026-07-05,Delhi NCR Hub,East,Road,MetroTrans,798.9,96.6,359.45,3,3,0,1,None (On Time),0.45,3.721
+SHP-10470,2026-10-08,Delhi NCR Hub,Central,Rail,Vanguard Express,730.3,583.7,332.29,3,3,0,1,None (On Time),0.455,0.569
+SHP-10471,2026-05-03,Delhi NCR Hub,Central,Air,BlueLine Freight,1259.8,93.6,1537.69,1,2,1,0,Weather Disruption,1.221,16.428
+SHP-10472,2026-09-22,Bengaluru Hub,East,Road,SwiftHaul Logistics,215.9,272.3,250.47,2,5,3,0,Route Traffic / Breakdown,1.16,0.92
+SHP-10473,2026-11-19,Bengaluru Hub,Central,Rail,SwiftHaul Logistics,1921.3,545.9,624.09,6,6,0,1,None (On Time),0.325,1.143
+SHP-10474,2026-02-08,Delhi NCR Hub,South,Rail,Vanguard Express,1757.3,441.0,528.85,6,6,0,1,None (On Time),0.301,1.199
+SHP-10475,2026-03-29,Mumbai Hub,East,Rail,BlueLine Freight,1553.5,337.3,446.02,5,5,0,1,None (On Time),0.287,1.322
+SHP-10476,2026-05-09,Mumbai Hub,East,Air,Apex Cargo,723.0,38.2,792.07,1,1,0,1,None (On Time),1.096,20.735
+SHP-10477,2026-09-13,Delhi NCR Hub,West,Road,SwiftHaul Logistics,476.1,147.0,232.05,2,2,0,1,None (On Time),0.487,1.579
+SHP-10478,2026-04-26,Delhi NCR Hub,South,Road,MetroTrans,456.0,76.2,242.82,2,2,0,1,None (On Time),0.532,3.187
+SHP-10479,2026-10-29,Kolkata Hub,North,Air,SwiftHaul Logistics,710.5,28.0,935.49,1,2,1,0,Carrier Capacity Shortage,1.317,33.41
+SHP-10480,2026-11-24,Mumbai Hub,North,Road,Vanguard Express,989.2,126.8,456.11,4,4,0,1,None (On Time),0.461,3.597
+SHP-10481,2026-05-31,Chennai Port Hub,North,Rail,Vanguard Express,1258.8,249.3,379.18,5,4,-1,1,None (On Time),0.301,1.521
+SHP-10482,2026-09-24,Bengaluru Hub,East,Air,BlueLine Freight,1587.2,56.0,1599.83,2,2,0,1,None (On Time),1.008,28.568
+SHP-10483,2026-11-23,Delhi NCR Hub,North,Road,MetroTrans,261.7,109.5,141.31,2,2,0,1,None (On Time),0.54,1.291
+SHP-10484,2026-10-29,Kolkata Hub,East,Sea,BlueLine Freight,857.5,1518.0,502.79,6,6,0,1,None (On Time),0.586,0.331
+SHP-10485,2026-02-23,Chennai Port Hub,Central,Road,SwiftHaul Logistics,963.5,355.0,519.03,4,5,1,0,Carrier Capacity Shortage,0.539,1.462
+SHP-10486,2026-07-29,Mumbai Hub,Central,Road,BlueLine Freight,944.9,43.8,351.58,3,3,0,1,None (On Time),0.372,8.027
+SHP-10487,2026-03-26,Mumbai Hub,Central,Road,MetroTrans,1160.8,199.4,488.11,4,5,1,0,Weather Disruption,0.42,2.448
+SHP-10488,2026-03-08,Mumbai Hub,East,Air,Vanguard Express,2567.4,39.9,2541.9,2,2,0,1,None (On Time),0.99,63.707
+SHP-10489,2026-08-23,Mumbai Hub,North,Air,BlueLine Freight,1507.2,33.5,1629.77,2,2,0,1,None (On Time),1.081,48.65
+SHP-10490,2026-02-23,Mumbai Hub,Central,Rail,SwiftHaul Logistics,1971.4,208.5,459.27,6,6,0,1,None (On Time),0.233,2.203
+SHP-10491,2026-01-29,Delhi NCR Hub,West,Road,MetroTrans,170.6,183.4,184.32,1,1,0,1,None (On Time),1.08,1.005
+SHP-10492,2026-10-30,Bengaluru Hub,South,Road,Vanguard Express,274.3,357.3,300.6,2,3,1,0,Weather Disruption,1.096,0.841
+SHP-10493,2026-06-30,Chennai Port Hub,East,Rail,BlueLine Freight,552.1,331.0,277.64,3,3,0,1,None (On Time),0.503,0.839
+SHP-10494,2026-01-04,Bengaluru Hub,North,Sea,SwiftHaul Logistics,3136.4,548.1,568.45,14,17,3,0,Carrier Capacity Shortage,0.181,1.037
+SHP-10495,2026-05-21,Chennai Port Hub,West,Air,MetroTrans,2776.0,33.6,3065.24,2,2,0,1,None (On Time),1.104,91.227
+SHP-10496,2026-04-09,Mumbai Hub,North,Road,Apex Cargo,567.5,223.0,332.21,2,1,-1,1,None (On Time),0.585,1.49
+SHP-10497,2026-08-02,Bengaluru Hub,Central,Road,SwiftHaul Logistics,1293.1,146.8,495.54,4,4,0,1,None (On Time),0.383,3.376
+SHP-10498,2026-04-07,Mumbai Hub,Central,Air,Vanguard Express,2593.8,98.3,2485.92,2,2,0,1,None (On Time),0.958,25.289
+SHP-10499,2026-04-23,Mumbai Hub,East,Sea,SwiftHaul Logistics,1838.2,614.5,434.47,10,11,1,0,Customs / Port Congestion,0.236,0.707
+SHP-10500,2026-08-14,Mumbai Hub,South,Road,Apex Cargo,550.5,438.6,386.42,2,5,3,0,Route Traffic / Breakdown,0.702,0.881
+SHP-10501,2026-06-11,Bengaluru Hub,Central,Road,BlueLine Freight,207.0,199.7,233.61,2,2,0,1,None (On Time),1.129,1.17
+SHP-10502,2026-10-06,Delhi NCR Hub,East,Air,MetroTrans,1200.9,42.2,1308.4,1,1,0,1,None (On Time),1.09,31.005
+SHP-10503,2026-01-22,Chennai Port Hub,North,Rail,MetroTrans,636.3,346.8,310.24,3,4,1,0,Weather Disruption,0.488,0.895
+SHP-10504,2026-02-18,Delhi NCR Hub,South,Road,Vanguard Express,837.3,77.7,377.87,3,3,0,1,None (On Time),0.451,4.863
+SHP-10505,2026-05-06,Bengaluru Hub,North,Road,MetroTrans,701.4,147.5,324.92,3,3,0,1,None (On Time),0.463,2.203
+SHP-10506,2026-03-01,Delhi NCR Hub,South,Road,SwiftHaul Logistics,725.4,238.8,440.78,3,2,-1,1,None (On Time),0.608,1.846
+SHP-10507,2026-02-01,Mumbai Hub,North,Air,MetroTrans,1348.9,60.4,1241.78,1,1,0,1,None (On Time),0.921,20.559
+SHP-10508,2026-05-21,Delhi NCR Hub,North,Road,SwiftHaul Logistics,1161.9,79.3,444.23,4,3,-1,1,None (On Time),0.382,5.602
+SHP-10509,2026-06-27,Mumbai Hub,Central,Road,BlueLine Freight,216.1,100.0,163.3,2,2,0,1,None (On Time),0.756,1.633
+SHP-10510,2026-09-25,Chennai Port Hub,South,Road,MetroTrans,380.7,132.6,214.75,2,8,6,0,Warehouse Processing Delay,0.564,1.62
+SHP-10511,2026-07-16,Kolkata Hub,South,Rail,MetroTrans,1123.5,453.6,378.66,4,4,0,1,None (On Time),0.337,0.835
+SHP-10512,2026-08-04,Kolkata Hub,South,Air,BlueLine Freight,1599.3,30.4,1656.47,2,2,0,1,None (On Time),1.036,54.489
+SHP-10513,2026-07-11,Delhi NCR Hub,East,Rail,Vanguard Express,1413.9,203.2,338.1,5,5,0,1,None (On Time),0.239,1.664
+SHP-10514,2026-03-20,Mumbai Hub,North,Road,BlueLine Freight,1275.5,74.3,477.68,4,4,0,1,None (On Time),0.375,6.429
+SHP-10515,2026-09-03,Delhi NCR Hub,West,Road,MetroTrans,1030.3,113.6,396.74,4,11,7,0,Route Traffic / Breakdown,0.385,3.492
+SHP-10516,2026-06-05,Mumbai Hub,West,Air,BlueLine Freight,1522.8,28.1,1541.85,2,1,-1,1,None (On Time),1.013,54.87
+SHP-10517,2026-06-28,Mumbai Hub,West,Road,SwiftHaul Logistics,407.3,158.0,237.71,2,2,0,1,None (On Time),0.584,1.504
+SHP-10518,2026-07-20,Chennai Port Hub,South,Road,SwiftHaul Logistics,1072.7,98.0,434.16,4,5,1,0,Warehouse Processing Delay,0.405,4.43
+SHP-10519,2026-02-06,Delhi NCR Hub,North,Air,Vanguard Express,2484.8,87.4,2392.75,2,2,0,1,None (On Time),0.963,27.377
+SHP-10520,2026-03-21,Kolkata Hub,Central,Air,BlueLine Freight,937.9,25.9,887.31,1,1,0,1,None (On Time),0.946,34.259
+SHP-10521,2026-03-23,Bengaluru Hub,West,Road,BlueLine Freight,933.1,98.9,376.58,3,2,-1,1,None (On Time),0.404,3.808
+SHP-10522,2026-05-11,Delhi NCR Hub,North,Road,MetroTrans,452.8,70.4,214.37,2,4,2,0,Route Traffic / Breakdown,0.473,3.045
+SHP-10523,2026-08-14,Delhi NCR Hub,East,Road,BlueLine Freight,918.9,209.9,492.86,3,4,1,0,Warehouse Processing Delay,0.536,2.348
+SHP-10524,2026-09-24,Bengaluru Hub,East,Rail,SwiftHaul Logistics,2079.7,341.0,636.65,6,7,1,0,Carrier Capacity Shortage,0.306,1.867
+SHP-10525,2026-11-26,Bengaluru Hub,North,Rail,Vanguard Express,1217.5,126.5,360.64,5,5,0,1,None (On Time),0.296,2.851
+SHP-10526,2026-05-07,Delhi NCR Hub,East,Road,BlueLine Freight,331.3,134.2,209.93,2,2,0,1,None (On Time),0.634,1.564
+SHP-10527,2026-07-09,Bengaluru Hub,South,Air,Vanguard Express,1745.3,98.1,1937.99,2,2,0,1,None (On Time),1.11,19.755
+SHP-10528,2026-10-22,Mumbai Hub,West,Road,Apex Cargo,1064.3,104.1,431.27,4,4,0,1,None (On Time),0.405,4.143
+SHP-10529,2026-06-07,Chennai Port Hub,Central,Sea,Apex Cargo,2600.8,584.0,649.35,12,20,8,0,Customs / Port Congestion,0.25,1.112
+SHP-10530,2026-07-28,Delhi NCR Hub,Central,Rail,Apex Cargo,978.0,337.3,379.46,4,4,0,1,None (On Time),0.388,1.125
+SHP-10531,2026-06-04,Chennai Port Hub,West,Road,MetroTrans,319.9,76.9,174.19,2,4,2,0,Customs / Port Congestion,0.545,2.265
+SHP-10532,2026-10-22,Mumbai Hub,North,Road,SwiftHaul Logistics,400.8,202.4,282.14,2,2,0,1,None (On Time),0.704,1.394
+SHP-10533,2026-05-31,Chennai Port Hub,West,Sea,BlueLine Freight,3247.2,1090.3,702.47,15,20,5,0,Customs / Port Congestion,0.216,0.644
+SHP-10534,2026-07-30,Bengaluru Hub,East,Sea,BlueLine Freight,2996.8,356.3,558.66,14,14,0,1,None (On Time),0.186,1.568
+SHP-10535,2026-11-01,Mumbai Hub,Central,Road,Vanguard Express,617.9,197.2,362.09,3,5,2,0,Weather Disruption,0.586,1.836
+SHP-10536,2026-06-13,Delhi NCR Hub,East,Sea,MetroTrans,2634.4,700.6,480.88,13,18,5,0,Customs / Port Congestion,0.183,0.686
+SHP-10537,2026-04-30,Chennai Port Hub,Central,Air,Vanguard Express,1990.8,143.6,2285.45,2,2,0,1,None (On Time),1.148,15.915
+SHP-10538,2026-08-10,Kolkata Hub,South,Road,SwiftHaul Logistics,1172.4,302.2,514.99,4,5,1,0,Route Traffic / Breakdown,0.439,1.704
+SHP-10539,2026-10-08,Chennai Port Hub,East,Road,BlueLine Freight,437.4,176.7,271.84,2,7,5,0,Carrier Capacity Shortage,0.621,1.538
+SHP-10540,2026-05-21,Delhi NCR Hub,South,Air,MetroTrans,1123.6,32.4,1270.5,1,1,0,1,None (On Time),1.131,39.213
+SHP-10541,2026-03-17,Bengaluru Hub,South,Air,BlueLine Freight,679.5,86.1,1004.93,1,4,3,0,Warehouse Processing Delay,1.479,11.672
+SHP-10542,2026-08-02,Bengaluru Hub,North,Rail,MetroTrans,537.6,625.0,312.31,3,2,-1,1,None (On Time),0.581,0.5
+SHP-10543,2026-03-14,Bengaluru Hub,Central,Rail,MetroTrans,1079.6,473.2,404.22,4,7,3,0,Carrier Capacity Shortage,0.374,0.854
+SHP-10544,2026-10-04,Mumbai Hub,East,Road,SwiftHaul Logistics,269.3,321.1,283.16,2,9,7,0,Warehouse Processing Delay,1.051,0.882
+SHP-10545,2026-07-05,Bengaluru Hub,North,Rail,Apex Cargo,1016.8,244.8,345.55,4,4,0,1,None (On Time),0.34,1.412
+SHP-10546,2026-11-13,Kolkata Hub,West,Sea,SwiftHaul Logistics,1818.3,226.3,394.21,10,10,0,1,None (On Time),0.217,1.742
+SHP-10547,2026-08-14,Mumbai Hub,West,Road,SwiftHaul Logistics,745.9,101.0,356.72,3,3,0,1,None (On Time),0.478,3.532
+SHP-10548,2026-04-21,Mumbai Hub,South,Rail,BlueLine Freight,1783.9,525.6,485.99,6,6,0,1,None (On Time),0.272,0.925
+SHP-10549,2026-01-10,Mumbai Hub,East,Rail,Apex Cargo,1914.0,356.5,480.08,6,9,3,0,Warehouse Processing Delay,0.251,1.347
+SHP-10550,2026-05-10,Chennai Port Hub,West,Air,BlueLine Freight,2236.1,21.0,2135.17,2,2,0,1,None (On Time),0.955,101.675
+SHP-10551,2026-01-25,Bengaluru Hub,North,Road,SwiftHaul Logistics,953.9,94.6,378.27,4,4,0,1,None (On Time),0.397,3.999
+SHP-10552,2026-08-29,Bengaluru Hub,Central,Road,Apex Cargo,848.4,163.0,393.74,3,3,0,1,None (On Time),0.464,2.416
+SHP-10553,2026-08-20,Delhi NCR Hub,Central,Rail,Apex Cargo,2065.8,203.0,556.97,6,5,-1,1,None (On Time),0.27,2.744
+SHP-10554,2026-04-08,Kolkata Hub,East,Air,Vanguard Express,883.5,26.1,963.06,1,1,0,1,None (On Time),1.09,36.899
+SHP-10555,2026-10-19,Delhi NCR Hub,North,Road,Vanguard Express,1105.3,195.0,451.32,4,4,0,1,None (On Time),0.408,2.314
+SHP-10556,2026-11-17,Mumbai Hub,West,Air,SwiftHaul Logistics,2685.7,25.4,2563.44,2,2,0,1,None (On Time),0.954,100.923
+SHP-10557,2026-04-15,Kolkata Hub,South,Road,SwiftHaul Logistics,367.2,250.0,267.55,2,8,6,0,Warehouse Processing Delay,0.729,1.07
+SHP-10558,2026-04-22,Kolkata Hub,West,Sea,Vanguard Express,2313.2,1140.0,584.94,11,13,2,0,Weather Disruption,0.253,0.513
+SHP-10559,2026-07-24,Chennai Port Hub,North,Air,Apex Cargo,1968.7,14.0,1810.02,2,8,6,0,Customs / Port Congestion,0.919,129.287
+SHP-10560,2026-03-19,Bengaluru Hub,West,Road,Apex Cargo,691.0,89.3,338.84,3,2,-1,1,None (On Time),0.49,3.794
+SHP-10561,2026-02-25,Mumbai Hub,North,Road,MetroTrans,956.8,72.6,377.09,4,3,-1,1,None (On Time),0.394,5.194
+SHP-10562,2026-07-25,Chennai Port Hub,East,Air,MetroTrans,2267.3,25.9,2231.76,2,2,0,1,None (On Time),0.984,86.168
+SHP-10563,2026-07-30,Delhi NCR Hub,North,Road,BlueLine Freight,1188.5,109.9,496.25,4,12,8,0,Route Traffic / Breakdown,0.418,4.515
+SHP-10564,2026-03-03,Mumbai Hub,West,Road,Apex Cargo,230.0,174.4,189.96,2,4,2,0,Route Traffic / Breakdown,0.826,1.089
+SHP-10565,2026-11-19,Mumbai Hub,East,Sea,MetroTrans,3085.6,1079.5,622.76,14,19,5,0,Carrier Capacity Shortage,0.202,0.577
+SHP-10566,2026-07-27,Kolkata Hub,South,Road,BlueLine Freight,296.3,104.3,195.3,2,6,4,0,Weather Disruption,0.659,1.872
+SHP-10567,2026-06-25,Mumbai Hub,Central,Air,BlueLine Freight,717.3,113.5,1023.27,1,4,3,0,Weather Disruption,1.427,9.016
+SHP-10568,2026-05-23,Kolkata Hub,South,Road,SwiftHaul Logistics,604.7,164.8,308.13,3,3,0,1,None (On Time),0.51,1.87
+SHP-10569,2026-08-19,Bengaluru Hub,North,Rail,MetroTrans,1824.9,306.7,464.2,6,5,-1,1,None (On Time),0.254,1.514
+SHP-10570,2026-07-30,Chennai Port Hub,East,Road,SwiftHaul Logistics,1237.7,283.6,549.69,4,4,0,1,None (On Time),0.444,1.938
+SHP-10571,2026-09-19,Mumbai Hub,Central,Road,Apex Cargo,1006.8,36.2,388.26,4,4,0,1,None (On Time),0.386,10.725
+SHP-10572,2026-06-28,Kolkata Hub,West,Air,Apex Cargo,1101.9,33.6,1270.63,1,1,0,1,None (On Time),1.153,37.816
+SHP-10573,2026-09-03,Delhi NCR Hub,South,Air,MetroTrans,2154.8,88.7,1981.47,2,2,0,1,None (On Time),0.92,22.339
+SHP-10574,2026-09-03,Chennai Port Hub,North,Rail,SwiftHaul Logistics,1073.4,352.4,433.66,4,4,0,1,None (On Time),0.404,1.231
+SHP-10575,2026-07-15,Delhi NCR Hub,North,Road,SwiftHaul Logistics,1255.4,175.9,599.93,4,4,0,1,None (On Time),0.478,3.411
+SHP-10576,2026-02-23,Mumbai Hub,Central,Road,Apex Cargo,166.1,211.4,205.89,1,8,7,0,Weather Disruption,1.24,0.974
+SHP-10577,2026-09-14,Chennai Port Hub,South,Road,Vanguard Express,1142.3,236.3,484.84,4,4,0,1,None (On Time),0.424,2.052
+SHP-10578,2026-09-05,Bengaluru Hub,West,Road,SwiftHaul Logistics,646.7,190.4,370.75,3,3,0,1,None (On Time),0.573,1.947
+SHP-10579,2026-05-05,Chennai Port Hub,South,Road,SwiftHaul Logistics,280.9,42.6,167.18,2,3,1,0,Warehouse Processing Delay,0.595,3.924
+SHP-10580,2026-06-04,Chennai Port Hub,North,Rail,Vanguard Express,1748.9,389.2,484.9,6,7,1,0,Route Traffic / Breakdown,0.277,1.246
+SHP-10581,2026-05-23,Mumbai Hub,North,Road,MetroTrans,445.0,234.6,288.66,2,2,0,1,None (On Time),0.649,1.23
+SHP-10582,2026-06-08,Mumbai Hub,South,Rail,SwiftHaul Logistics,1668.3,211.2,429.19,6,6,0,1,None (On Time),0.257,2.032
+SHP-10583,2026-10-28,Mumbai Hub,East,Road,BlueLine Freight,1322.1,53.7,520.64,4,4,0,1,None (On Time),0.394,9.695
+SHP-10584,2026-05-25,Bengaluru Hub,Central,Air,BlueLine Freight,1831.7,108.2,1908.67,2,2,0,1,None (On Time),1.042,17.64
+SHP-10585,2026-06-16,Chennai Port Hub,East,Road,Apex Cargo,1151.7,155.1,549.18,4,6,2,0,Warehouse Processing Delay,0.477,3.541
+SHP-10586,2026-11-21,Chennai Port Hub,South,Rail,SwiftHaul Logistics,492.6,229.8,211.26,3,3,0,1,None (On Time),0.429,0.919
+SHP-10587,2026-05-14,Mumbai Hub,West,Sea,SwiftHaul Logistics,876.8,471.0,255.95,6,6,0,1,None (On Time),0.292,0.543
+SHP-10588,2026-08-15,Mumbai Hub,North,Air,MetroTrans,2063.1,126.6,2368.07,2,2,0,1,None (On Time),1.148,18.705
+SHP-10589,2026-11-03,Mumbai Hub,South,Air,SwiftHaul Logistics,1285.6,9.4,1303.17,1,1,0,1,None (On Time),1.014,138.635
+SHP-10590,2026-04-06,Kolkata Hub,West,Air,BlueLine Freight,2240.0,61.0,2430.79,2,5,3,0,Weather Disruption,1.085,39.849
+SHP-10591,2026-06-18,Bengaluru Hub,Central,Air,Vanguard Express,1112.4,51.6,1258.05,1,1,0,1,None (On Time),1.131,24.381
+SHP-10592,2026-04-11,Delhi NCR Hub,East,Air,SwiftHaul Logistics,1305.4,8.8,1208.06,1,1,0,1,None (On Time),0.925,137.28
+SHP-10593,2026-08-08,Chennai Port Hub,North,Rail,MetroTrans,1118.3,254.2,317.39,4,5,1,0,Customs / Port Congestion,0.284,1.249
+SHP-10594,2026-05-03,Delhi NCR Hub,Central,Road,SwiftHaul Logistics,753.4,238.8,423.8,3,2,-1,1,None (On Time),0.563,1.775
+SHP-10595,2026-06-03,Chennai Port Hub,Central,Rail,SwiftHaul Logistics,1818.6,133.6,441.88,6,8,2,0,Weather Disruption,0.243,3.307
+SHP-10596,2026-09-23,Mumbai Hub,East,Road,MetroTrans,336.4,94.9,201.04,2,2,0,1,None (On Time),0.598,2.118
+SHP-10597,2026-08-05,Bengaluru Hub,East,Road,Vanguard Express,586.3,114.7,256.09,3,3,0,1,None (On Time),0.437,2.233
+SHP-10598,2026-10-06,Mumbai Hub,East,Road,Vanguard Express,183.1,382.8,298.75,1,1,0,1,None (On Time),1.632,0.78
+SHP-10599,2026-03-22,Delhi NCR Hub,East,Road,SwiftHaul Logistics,273.8,58.2,162.52,2,2,0,1,None (On Time),0.594,2.792
+SHP-10600,2026-04-23,Delhi NCR Hub,Central,Sea,Apex Cargo,2050.7,332.1,420.3,11,11,0,1,None (On Time),0.205,1.266
+SHP-10601,2026-08-19,Kolkata Hub,East,Air,MetroTrans,782.2,37.8,962.59,1,1,0,1,None (On Time),1.231,25.465
+SHP-10602,2026-06-26,Mumbai Hub,North,Road,Apex Cargo,1315.5,21.3,407.38,4,3,-1,1,None (On Time),0.31,19.126
+SHP-10603,2026-02-11,Mumbai Hub,East,Air,BlueLine Freight,1329.0,36.6,1491.81,1,1,0,1,None (On Time),1.123,40.76
+SHP-10604,2026-08-11,Bengaluru Hub,East,Road,Vanguard Express,655.1,190.7,333.75,3,3,0,1,None (On Time),0.509,1.75
+SHP-10605,2026-07-01,Bengaluru Hub,West,Road,BlueLine Freight,947.1,270.8,458.39,3,3,0,1,None (On Time),0.484,1.693
+SHP-10606,2026-01-09,Delhi NCR Hub,East,Road,BlueLine Freight,799.1,79.6,270.16,3,3,0,1,None (On Time),0.338,3.394
+SHP-10607,2026-10-10,Delhi NCR Hub,East,Sea,BlueLine Freight,1639.3,818.8,405.16,9,9,0,1,None (On Time),0.247,0.495
+SHP-10608,2026-03-12,Delhi NCR Hub,South,Road,SwiftHaul Logistics,268.9,323.8,268.71,2,2,0,1,None (On Time),0.999,0.83
+SHP-10609,2026-11-11,Bengaluru Hub,North,Air,BlueLine Freight,1580.5,15.9,1464.18,2,6,4,0,Weather Disruption,0.926,92.087
+SHP-10610,2026-09-17,Bengaluru Hub,East,Road,BlueLine Freight,673.2,303.7,403.79,3,2,-1,1,None (On Time),0.6,1.33
+SHP-10611,2026-06-10,Mumbai Hub,North,Road,Vanguard Express,717.1,320.9,424.25,3,3,0,1,None (On Time),0.592,1.322
+SHP-10612,2026-02-17,Delhi NCR Hub,Central,Rail,Vanguard Express,2163.2,235.7,577.64,7,7,0,1,None (On Time),0.267,2.451
+SHP-10613,2026-03-09,Delhi NCR Hub,Central,Road,SwiftHaul Logistics,796.5,118.3,352.55,3,3,0,1,None (On Time),0.443,2.98
+SHP-10614,2026-08-17,Bengaluru Hub,Central,Road,Vanguard Express,460.0,51.3,220.97,2,2,0,1,None (On Time),0.48,4.307
+SHP-10615,2026-11-15,Delhi NCR Hub,Central,Rail,Apex Cargo,631.8,1056.8,399.22,3,5,2,0,Weather Disruption,0.632,0.378
+SHP-10616,2026-07-14,Mumbai Hub,East,Rail,SwiftHaul Logistics,592.0,269.1,266.77,3,3,0,1,None (On Time),0.451,0.991
+SHP-10617,2026-09-06,Chennai Port Hub,West,Road,SwiftHaul Logistics,653.1,143.5,361.65,3,3,0,1,None (On Time),0.554,2.52
+SHP-10618,2026-01-15,Bengaluru Hub,West,Air,Apex Cargo,2452.2,94.7,2318.37,2,2,0,1,None (On Time),0.945,24.481
+SHP-10619,2026-10-10,Chennai Port Hub,West,Rail,Apex Cargo,1481.8,506.7,517.69,5,6,1,0,Weather Disruption,0.349,1.022
+SHP-10620,2026-11-18,Chennai Port Hub,North,Road,BlueLine Freight,122.9,136.3,158.02,1,1,0,1,None (On Time),1.286,1.159
+SHP-10621,2026-02-07,Kolkata Hub,North,Air,Vanguard Express,2235.2,37.4,2032.57,2,3,1,0,Carrier Capacity Shortage,0.909,54.347
+SHP-10622,2026-03-08,Chennai Port Hub,West,Sea,Vanguard Express,2101.7,956.4,432.74,11,11,0,1,None (On Time),0.206,0.452
+SHP-10623,2026-03-15,Delhi NCR Hub,South,Air,Vanguard Express,1227.8,42.8,1197.84,1,1,0,1,None (On Time),0.976,27.987
+SHP-10624,2026-11-06,Mumbai Hub,East,Air,BlueLine Freight,2677.8,37.8,2086.2,2,1,-1,1,None (On Time),0.779,55.19
+SHP-10625,2026-04-01,Bengaluru Hub,West,Road,Apex Cargo,1259.0,177.0,579.92,4,4,0,1,None (On Time),0.461,3.276
+SHP-10626,2026-05-24,Chennai Port Hub,Central,Rail,MetroTrans,1717.0,287.8,457.52,6,8,2,0,Warehouse Processing Delay,0.266,1.59
+SHP-10627,2026-08-08,Chennai Port Hub,Central,Road,MetroTrans,132.3,240.4,207.05,1,1,0,1,None (On Time),1.565,0.861
+SHP-10628,2026-03-12,Mumbai Hub,East,Road,Vanguard Express,459.8,82.2,256.75,2,2,0,1,None (On Time),0.558,3.123
+SHP-10629,2026-06-15,Bengaluru Hub,South,Road,SwiftHaul Logistics,562.0,297.1,397.77,2,2,0,1,None (On Time),0.708,1.339
+SHP-10630,2026-07-12,Mumbai Hub,North,Road,BlueLine Freight,1027.8,98.4,363.53,4,7,3,0,Weather Disruption,0.354,3.694
+SHP-10631,2026-10-13,Bengaluru Hub,East,Air,Apex Cargo,871.8,31.4,942.79,1,3,2,0,Warehouse Processing Delay,1.081,30.025
+SHP-10632,2026-02-05,Delhi NCR Hub,Central,Air,Vanguard Express,1333.0,122.6,1448.86,1,1,0,1,None (On Time),1.087,11.818
+SHP-10633,2026-08-11,Delhi NCR Hub,Central,Road,BlueLine Freight,270.0,212.9,212.89,2,2,0,1,None (On Time),0.788,1.0
+SHP-10634,2026-05-28,Mumbai Hub,North,Road,Vanguard Express,983.8,298.2,495.73,4,8,4,0,Route Traffic / Breakdown,0.504,1.662
+SHP-10635,2026-09-18,Chennai Port Hub,South,Road,MetroTrans,632.2,131.4,287.03,3,6,3,0,Customs / Port Congestion,0.454,2.184
+SHP-10636,2026-09-29,Bengaluru Hub,West,Sea,MetroTrans,1812.9,512.0,437.24,10,14,4,0,Warehouse Processing Delay,0.241,0.854
+SHP-10637,2026-01-21,Delhi NCR Hub,East,Road,BlueLine Freight,499.4,97.8,226.32,2,9,7,0,Carrier Capacity Shortage,0.453,2.314
+SHP-10638,2026-10-22,Mumbai Hub,South,Rail,Apex Cargo,1819.0,381.8,497.21,6,8,2,0,Carrier Capacity Shortage,0.273,1.302
+SHP-10639,2026-02-07,Chennai Port Hub,South,Air,Apex Cargo,2563.9,24.4,2668.21,2,2,0,1,None (On Time),1.041,109.353
+SHP-10640,2026-08-16,Bengaluru Hub,East,Road,MetroTrans,289.9,432.3,303.55,2,2,0,1,None (On Time),1.047,0.702
+SHP-10641,2026-06-06,Delhi NCR Hub,West,Sea,BlueLine Freight,2838.6,1014.3,688.85,13,13,0,1,None (On Time),0.243,0.679
+SHP-10642,2026-07-04,Bengaluru Hub,East,Air,Vanguard Express,1108.5,21.4,1060.12,1,1,0,1,None (On Time),0.956,49.538
+SHP-10643,2026-02-25,Bengaluru Hub,South,Rail,SwiftHaul Logistics,1492.2,356.4,430.6,5,5,0,1,None (On Time),0.289,1.208
+SHP-10644,2026-07-14,Delhi NCR Hub,North,Road,BlueLine Freight,236.6,178.3,232.67,2,2,0,1,None (On Time),0.983,1.305
+SHP-10645,2026-08-16,Mumbai Hub,North,Road,BlueLine Freight,1105.6,182.9,468.52,4,6,2,0,Route Traffic / Breakdown,0.424,2.562
+SHP-10646,2026-07-09,Bengaluru Hub,West,Rail,BlueLine Freight,1459.6,588.9,497.14,5,5,0,1,None (On Time),0.341,0.844
+SHP-10647,2026-01-28,Bengaluru Hub,Central,Road,MetroTrans,737.8,178.2,354.76,3,4,1,0,Route Traffic / Breakdown,0.481,1.991
+SHP-10648,2026-10-06,Kolkata Hub,South,Air,SwiftHaul Logistics,843.6,55.7,1008.41,1,1,0,1,None (On Time),1.195,18.104
+SHP-10649,2026-07-20,Chennai Port Hub,West,Road,SwiftHaul Logistics,987.1,136.7,382.97,4,4,0,1,None (On Time),0.388,2.802
+SHP-10650,2026-05-03,Mumbai Hub,North,Rail,Apex Cargo,2049.1,253.2,502.37,6,12,6,0,Route Traffic / Breakdown,0.245,1.984
+SHP-10651,2026-07-28,Delhi NCR Hub,Central,Road,Apex Cargo,223.2,58.4,122.75,2,1,-1,1,None (On Time),0.55,2.102
+SHP-10652,2026-02-24,Chennai Port Hub,West,Road,Apex Cargo,884.4,49.1,365.42,3,3,0,1,None (On Time),0.413,7.442
+SHP-10653,2026-03-05,Delhi NCR Hub,West,Sea,Apex Cargo,3264.8,608.5,598.82,15,14,-1,1,None (On Time),0.183,0.984
+SHP-10654,2026-10-16,Bengaluru Hub,Central,Road,MetroTrans,1294.2,34.7,463.94,4,4,0,1,None (On Time),0.358,13.37
+SHP-10655,2026-10-05,Chennai Port Hub,Central,Road,MetroTrans,994.8,45.8,337.63,4,4,0,1,None (On Time),0.339,7.372
+SHP-10656,2026-06-02,Mumbai Hub,East,Rail,BlueLine Freight,755.9,602.4,383.99,3,3,0,1,None (On Time),0.508,0.637
+SHP-10657,2026-06-20,Delhi NCR Hub,Central,Air,BlueLine Freight,2369.0,29.1,1968.4,2,1,-1,1,None (On Time),0.831,67.643
+SHP-10658,2026-08-11,Chennai Port Hub,South,Road,SwiftHaul Logistics,737.6,114.0,326.52,3,3,0,1,None (On Time),0.443,2.864
+SHP-10659,2026-10-07,Kolkata Hub,West,Road,SwiftHaul Logistics,176.6,181.8,165.56,1,2,1,0,Carrier Capacity Shortage,0.937,0.911
+SHP-10660,2026-07-16,Mumbai Hub,Central,Road,BlueLine Freight,566.0,262.9,339.92,2,1,-1,1,None (On Time),0.601,1.293
+SHP-10661,2026-04-26,Mumbai Hub,Central,Air,BlueLine Freight,2369.2,21.1,2307.27,2,2,0,1,None (On Time),0.974,109.349
+SHP-10662,2026-11-03,Kolkata Hub,North,Road,MetroTrans,632.2,340.2,367.76,3,2,-1,1,None (On Time),0.582,1.081
+SHP-10663,2026-04-26,Chennai Port Hub,North,Rail,SwiftHaul Logistics,1470.1,504.1,581.08,5,5,0,1,None (On Time),0.395,1.153
+SHP-10664,2026-04-08,Chennai Port Hub,East,Rail,SwiftHaul Logistics,626.5,483.9,255.15,3,3,0,1,None (On Time),0.407,0.527
+SHP-10665,2026-08-06,Mumbai Hub,West,Road,BlueLine Freight,1035.0,345.7,636.23,4,7,3,0,Route Traffic / Breakdown,0.615,1.84
+SHP-10666,2026-11-20,Kolkata Hub,West,Rail,Apex Cargo,1982.7,108.3,388.06,6,5,-1,1,None (On Time),0.196,3.583
+SHP-10667,2026-01-20,Kolkata Hub,North,Air,SwiftHaul Logistics,1648.8,50.1,1677.02,2,2,0,1,None (On Time),1.017,33.473
+SHP-10668,2026-11-23,Delhi NCR Hub,North,Rail,MetroTrans,648.0,678.9,334.51,3,3,0,1,None (On Time),0.516,0.493
+SHP-10669,2026-09-21,Chennai Port Hub,North,Road,SwiftHaul Logistics,1242.9,375.5,556.37,4,4,0,1,None (On Time),0.448,1.482
+SHP-10670,2026-07-06,Chennai Port Hub,South,Road,Vanguard Express,777.3,171.0,388.97,3,2,-1,1,None (On Time),0.5,2.275
+SHP-10671,2026-11-23,Mumbai Hub,West,Road,Apex Cargo,1223.8,204.2,522.9,4,4,0,1,None (On Time),0.427,2.561
+SHP-10672,2026-10-28,Chennai Port Hub,South,Road,Apex Cargo,1164.4,253.1,598.38,4,4,0,1,None (On Time),0.514,2.364
+SHP-10673,2026-06-05,Kolkata Hub,South,Rail,Vanguard Express,1865.4,1061.0,729.38,6,6,0,1,None (On Time),0.391,0.687
+SHP-10674,2026-02-13,Mumbai Hub,North,Road,BlueLine Freight,1197.6,274.0,591.07,4,3,-1,1,None (On Time),0.494,2.157
+SHP-10675,2026-03-25,Chennai Port Hub,East,Road,BlueLine Freight,556.3,456.9,475.43,2,3,1,0,Carrier Capacity Shortage,0.855,1.041
+SHP-10676,2026-06-07,Chennai Port Hub,East,Air,SwiftHaul Logistics,2526.7,70.8,2692.4,2,3,1,0,Customs / Port Congestion,1.066,38.028
+SHP-10677,2026-01-15,Kolkata Hub,Central,Road,BlueLine Freight,1352.4,113.2,503.7,5,5,0,1,None (On Time),0.372,4.45
+SHP-10678,2026-03-18,Mumbai Hub,East,Road,Vanguard Express,784.8,365.8,428.68,3,3,0,1,None (On Time),0.546,1.172
+SHP-10679,2026-04-25,Delhi NCR Hub,Central,Air,BlueLine Freight,2624.1,34.9,2535.8,2,4,2,0,Warehouse Processing Delay,0.966,72.659
+SHP-10680,2026-07-26,Bengaluru Hub,West,Road,BlueLine Freight,536.7,313.8,354.98,2,10,8,0,Carrier Capacity Shortage,0.661,1.131
+SHP-10681,2026-06-28,Bengaluru Hub,Central,Air,BlueLine Freight,1066.5,81.6,1164.44,1,3,2,0,Warehouse Processing Delay,1.092,14.27
+SHP-10682,2026-03-12,Mumbai Hub,North,Road,Vanguard Express,324.3,239.5,290.18,2,1,-1,1,None (On Time),0.895,1.212
+SHP-10683,2026-04-04,Chennai Port Hub,East,Road,SwiftHaul Logistics,121.9,34.4,101.74,1,1,0,1,None (On Time),0.835,2.958
+SHP-10684,2026-08-19,Chennai Port Hub,West,Rail,Vanguard Express,1681.0,371.1,482.91,6,5,-1,1,None (On Time),0.287,1.301
+SHP-10685,2026-03-02,Mumbai Hub,East,Rail,Vanguard Express,1748.9,187.0,472.81,6,6,0,1,None (On Time),0.27,2.528
+SHP-10686,2026-07-25,Mumbai Hub,North,Road,Apex Cargo,1221.6,331.6,632.68,4,4,0,1,None (On Time),0.518,1.908
+SHP-10687,2026-03-13,Kolkata Hub,South,Road,BlueLine Freight,1382.1,201.7,650.15,5,5,0,1,None (On Time),0.47,3.223
+SHP-10688,2026-10-15,Mumbai Hub,West,Rail,Vanguard Express,1231.9,179.5,341.13,5,5,0,1,None (On Time),0.277,1.9
+SHP-10689,2026-10-16,Bengaluru Hub,West,Road,Apex Cargo,857.7,294.6,459.87,3,3,0,1,None (On Time),0.536,1.561
+SHP-10690,2026-08-13,Delhi NCR Hub,South,Rail,Apex Cargo,1092.6,535.1,369.46,4,8,4,0,Warehouse Processing Delay,0.338,0.69
+SHP-10691,2026-08-07,Delhi NCR Hub,Central,Rail,MetroTrans,888.2,837.3,512.45,4,7,3,0,Warehouse Processing Delay,0.577,0.612
+SHP-10692,2026-09-25,Delhi NCR Hub,West,Road,BlueLine Freight,552.3,46.1,236.96,2,4,2,0,Route Traffic / Breakdown,0.429,5.14
+SHP-10693,2026-10-07,Kolkata Hub,South,Road,BlueLine Freight,705.3,129.9,295.05,3,3,0,1,None (On Time),0.418,2.271
+SHP-10694,2026-10-19,Delhi NCR Hub,South,Road,Vanguard Express,899.2,233.8,422.57,3,3,0,1,None (On Time),0.47,1.807
+SHP-10695,2026-02-03,Delhi NCR Hub,North,Rail,Apex Cargo,1672.4,377.0,437.12,6,6,0,1,None (On Time),0.261,1.159
+SHP-10696,2026-02-11,Bengaluru Hub,West,Rail,Apex Cargo,1853.1,118.5,524.75,6,6,0,1,None (On Time),0.283,4.428
+SHP-10697,2026-07-01,Bengaluru Hub,Central,Air,Vanguard Express,1702.2,78.5,1710.97,2,2,0,1,None (On Time),1.005,21.796
+SHP-10698,2026-06-28,Delhi NCR Hub,East,Road,Apex Cargo,745.8,117.2,308.08,3,2,-1,1,None (On Time),0.413,2.629
+SHP-10699,2026-04-13,Bengaluru Hub,West,Road,Vanguard Express,635.3,77.4,265.79,3,3,0,1,None (On Time),0.418,3.434
+SHP-10700,2026-10-13,Delhi NCR Hub,West,Road,SwiftHaul Logistics,186.0,128.0,151.19,1,1,0,1,None (On Time),0.813,1.181
+SHP-10701,2026-03-29,Bengaluru Hub,West,Road,SwiftHaul Logistics,456.1,193.1,298.79,2,1,-1,1,None (On Time),0.655,1.547
+SHP-10702,2026-08-29,Mumbai Hub,East,Air,Vanguard Express,1893.0,52.1,1759.29,2,2,0,1,None (On Time),0.929,33.768
+SHP-10703,2026-05-11,Bengaluru Hub,North,Air,Vanguard Express,2600.7,88.6,2241.34,2,2,0,1,None (On Time),0.862,25.297
+SHP-10704,2026-06-15,Mumbai Hub,East,Rail,SwiftHaul Logistics,762.5,216.4,303.19,3,6,3,0,Route Traffic / Breakdown,0.398,1.401
+SHP-10705,2026-03-10,Delhi NCR Hub,Central,Road,SwiftHaul Logistics,629.1,163.3,309.3,3,3,0,1,None (On Time),0.492,1.894
+SHP-10706,2026-10-08,Delhi NCR Hub,Central,Road,Apex Cargo,1077.1,109.3,478.22,4,10,6,0,Weather Disruption,0.444,4.375
+SHP-10707,2026-08-03,Kolkata Hub,West,Road,SwiftHaul Logistics,971.7,61.4,367.14,4,5,1,0,Warehouse Processing Delay,0.378,5.979
+SHP-10708,2026-07-04,Bengaluru Hub,Central,Rail,BlueLine Freight,1421.0,192.9,393.32,5,7,2,0,Customs / Port Congestion,0.277,2.039
+SHP-10709,2026-03-19,Chennai Port Hub,South,Road,Vanguard Express,912.6,192.5,420.49,3,3,0,1,None (On Time),0.461,2.184
+SHP-10710,2026-03-23,Kolkata Hub,North,Road,SwiftHaul Logistics,671.2,150.5,307.17,3,3,0,1,None (On Time),0.458,2.041
+SHP-10711,2026-02-20,Chennai Port Hub,West,Rail,Apex Cargo,2174.2,352.4,532.74,7,8,1,0,Weather Disruption,0.245,1.512
+SHP-10712,2026-04-20,Mumbai Hub,Central,Sea,BlueLine Freight,1754.8,348.6,408.5,9,12,3,0,Customs / Port Congestion,0.233,1.172
+SHP-10713,2026-10-14,Bengaluru Hub,East,Road,Apex Cargo,1060.5,145.8,454.86,4,4,0,1,None (On Time),0.429,3.12
+SHP-10714,2026-01-03,Bengaluru Hub,East,Air,MetroTrans,1216.3,50.8,1464.78,1,1,0,1,None (On Time),1.204,28.834
+SHP-10715,2026-03-05,Bengaluru Hub,South,Road,SwiftHaul Logistics,243.7,82.9,167.73,2,3,1,0,Carrier Capacity Shortage,0.688,2.023
+SHP-10716,2026-08-07,Mumbai Hub,Central,Road,Vanguard Express,542.5,91.3,285.85,2,2,0,1,None (On Time),0.527,3.131
+SHP-10717,2026-08-10,Chennai Port Hub,East,Road,MetroTrans,309.7,42.5,163.51,2,1,-1,1,None (On Time),0.528,3.847
+SHP-10718,2026-02-16,Delhi NCR Hub,South,Air,SwiftHaul Logistics,1297.6,10.2,1336.47,1,1,0,1,None (On Time),1.03,131.026
+SHP-10719,2026-03-25,Mumbai Hub,South,Road,Vanguard Express,1392.0,72.8,619.72,5,6,1,0,Route Traffic / Breakdown,0.445,8.513
+SHP-10720,2026-10-11,Delhi NCR Hub,East,Sea,BlueLine Freight,2058.9,847.9,533.2,11,11,0,1,None (On Time),0.259,0.629
+SHP-10721,2026-10-28,Delhi NCR Hub,Central,Rail,SwiftHaul Logistics,1469.6,517.9,424.62,5,5,0,1,None (On Time),0.289,0.82
+SHP-10722,2026-02-08,Delhi NCR Hub,North,Air,SwiftHaul Logistics,1716.3,55.5,1657.38,2,6,4,0,Carrier Capacity Shortage,0.966,29.863
+SHP-10723,2026-07-29,Mumbai Hub,North,Sea,MetroTrans,1084.8,517.1,364.04,7,6,-1,1,None (On Time),0.336,0.704
+SHP-10724,2026-06-15,Bengaluru Hub,Central,Rail,SwiftHaul Logistics,2018.5,776.5,647.56,6,6,0,1,None (On Time),0.321,0.834
+SHP-10725,2026-04-16,Chennai Port Hub,West,Air,MetroTrans,1016.3,24.6,921.87,1,1,0,1,None (On Time),0.907,37.474
+SHP-10726,2026-08-06,Bengaluru Hub,East,Road,Vanguard Express,307.7,298.6,325.45,2,9,7,0,Route Traffic / Breakdown,1.058,1.09
+SHP-10727,2026-01-12,Mumbai Hub,West,Road,MetroTrans,886.8,204.3,431.77,3,3,0,1,None (On Time),0.487,2.113
+SHP-10728,2026-04-21,Mumbai Hub,East,Air,Vanguard Express,822.8,32.4,985.97,1,1,0,1,None (On Time),1.198,30.431
+SHP-10729,2026-08-09,Mumbai Hub,Central,Road,Apex Cargo,646.1,118.8,240.89,3,13,10,0,Carrier Capacity Shortage,0.373,2.028
+SHP-10730,2026-05-27,Bengaluru Hub,South,Road,Apex Cargo,369.6,164.9,242.62,2,2,0,1,None (On Time),0.656,1.471
+SHP-10731,2026-02-23,Bengaluru Hub,East,Road,Apex Cargo,258.3,223.1,217.46,2,4,2,0,Route Traffic / Breakdown,0.842,0.975
+SHP-10732,2026-03-20,Chennai Port Hub,North,Road,Vanguard Express,751.6,351.3,396.78,3,3,0,1,None (On Time),0.528,1.129
+SHP-10733,2026-07-10,Delhi NCR Hub,North,Road,SwiftHaul Logistics,223.9,221.9,246.47,2,4,2,0,Carrier Capacity Shortage,1.101,1.111
+SHP-10734,2026-01-11,Kolkata Hub,Central,Road,Apex Cargo,351.4,155.5,227.38,2,2,0,1,None (On Time),0.647,1.462
+SHP-10735,2026-02-08,Bengaluru Hub,West,Road,MetroTrans,683.0,54.6,284.26,3,3,0,1,None (On Time),0.416,5.206
+SHP-10736,2026-05-12,Bengaluru Hub,East,Rail,MetroTrans,1928.5,410.4,563.15,6,6,0,1,None (On Time),0.292,1.372
+SHP-10737,2026-06-18,Chennai Port Hub,Central,Sea,MetroTrans,1797.2,638.3,421.07,10,10,0,1,None (On Time),0.234,0.66
+SHP-10738,2026-11-24,Bengaluru Hub,East,Road,MetroTrans,609.8,297.0,344.03,3,2,-1,1,None (On Time),0.564,1.158
+SHP-10739,2026-09-11,Bengaluru Hub,East,Road,BlueLine Freight,1028.0,227.8,534.37,4,5,1,0,Warehouse Processing Delay,0.52,2.346
+SHP-10740,2026-11-15,Mumbai Hub,West,Rail,BlueLine Freight,1406.8,783.9,527.82,5,6,1,0,Carrier Capacity Shortage,0.375,0.673
+SHP-10741,2026-08-26,Delhi NCR Hub,West,Sea,MetroTrans,3114.3,796.2,602.53,14,13,-1,1,None (On Time),0.193,0.757
+SHP-10742,2026-02-17,Bengaluru Hub,East,Road,BlueLine Freight,1274.7,157.7,571.18,4,4,0,1,None (On Time),0.448,3.622
+SHP-10743,2026-07-16,Chennai Port Hub,North,Road,BlueLine Freight,467.2,278.7,346.78,2,2,0,1,None (On Time),0.742,1.244
+SHP-10744,2026-01-24,Delhi NCR Hub,South,Road,BlueLine Freight,609.2,101.2,300.94,3,7,4,0,Weather Disruption,0.494,2.974
+SHP-10745,2026-01-29,Chennai Port Hub,North,Rail,SwiftHaul Logistics,692.3,912.4,398.59,3,3,0,1,None (On Time),0.576,0.437
+SHP-10746,2026-08-14,Bengaluru Hub,South,Rail,SwiftHaul Logistics,905.8,374.7,325.81,4,3,-1,1,None (On Time),0.36,0.87
+SHP-10747,2026-10-21,Kolkata Hub,West,Rail,Vanguard Express,1577.1,304.2,441.41,5,5,0,1,None (On Time),0.28,1.451
+SHP-10748,2026-02-27,Mumbai Hub,Central,Road,BlueLine Freight,1168.1,138.1,464.73,4,3,-1,1,None (On Time),0.398,3.365
+SHP-10749,2026-08-12,Bengaluru Hub,North,Rail,MetroTrans,2025.2,580.9,675.28,6,6,0,1,None (On Time),0.333,1.162
+SHP-10750,2026-07-30,Mumbai Hub,Central,Road,BlueLine Freight,878.1,208.2,373.88,3,6,3,0,Carrier Capacity Shortage,0.426,1.796
+SHP-10751,2026-03-10,Kolkata Hub,West,Rail,BlueLine Freight,865.9,318.5,306.57,4,4,0,1,None (On Time),0.354,0.963
+SHP-10752,2026-04-24,Bengaluru Hub,West,Road,Apex Cargo,323.3,100.9,175.81,2,7,5,0,Route Traffic / Breakdown,0.544,1.742
+SHP-10753,2026-07-07,Delhi NCR Hub,East,Sea,SwiftHaul Logistics,1808.3,871.6,434.51,10,10,0,1,None (On Time),0.24,0.499
+SHP-10754,2026-05-24,Mumbai Hub,East,Air,SwiftHaul Logistics,2632.5,56.3,2553.99,2,2,0,1,None (On Time),0.97,45.364
+SHP-10755,2026-06-04,Delhi NCR Hub,East,Road,SwiftHaul Logistics,949.0,84.5,397.89,3,3,0,1,None (On Time),0.419,4.709
+SHP-10756,2026-07-29,Bengaluru Hub,South,Air,BlueLine Freight,1863.9,102.5,2028.46,2,2,0,1,None (On Time),1.088,19.79
+SHP-10757,2026-07-23,Delhi NCR Hub,Central,Road,BlueLine Freight,645.1,104.6,296.53,3,7,4,0,Route Traffic / Breakdown,0.46,2.835
+SHP-10758,2026-06-07,Bengaluru Hub,South,Road,Apex Cargo,193.2,155.1,173.01,2,2,0,1,None (On Time),0.895,1.115
+SHP-10759,2026-08-18,Chennai Port Hub,Central,Rail,MetroTrans,473.9,558.6,256.36,3,5,2,0,Customs / Port Congestion,0.541,0.459
+SHP-10760,2026-04-26,Bengaluru Hub,North,Road,MetroTrans,316.6,258.2,274.43,2,2,0,1,None (On Time),0.867,1.063
+SHP-10761,2026-01-14,Delhi NCR Hub,South,Air,SwiftHaul Logistics,941.1,34.3,1065.07,1,1,0,1,None (On Time),1.132,31.052
+SHP-10762,2026-11-04,Kolkata Hub,Central,Road,MetroTrans,941.4,239.2,454.86,3,3,0,1,None (On Time),0.483,1.902
+SHP-10763,2026-05-09,Bengaluru Hub,East,Rail,Vanguard Express,833.5,266.8,294.65,4,4,0,1,None (On Time),0.354,1.104
+SHP-10764,2026-04-19,Mumbai Hub,South,Sea,BlueLine Freight,1437.8,498.0,333.81,8,8,0,1,None (On Time),0.232,0.67
+SHP-10765,2026-05-17,Mumbai Hub,East,Sea,Apex Cargo,927.2,859.9,340.34,7,7,0,1,None (On Time),0.367,0.396
+SHP-10766,2026-06-24,Mumbai Hub,North,Road,MetroTrans,1137.3,128.1,417.63,4,8,4,0,Carrier Capacity Shortage,0.367,3.26
+SHP-10767,2026-01-30,Mumbai Hub,West,Rail,Vanguard Express,555.1,783.9,380.01,3,3,0,1,None (On Time),0.685,0.485
+SHP-10768,2026-07-08,Mumbai Hub,Central,Rail,SwiftHaul Logistics,2083.0,225.4,477.47,6,6,0,1,None (On Time),0.229,2.118
+SHP-10769,2026-01-29,Mumbai Hub,East,Road,BlueLine Freight,1266.8,307.8,508.22,4,3,-1,1,None (On Time),0.401,1.651
+SHP-10770,2026-01-06,Delhi NCR Hub,Central,Rail,Vanguard Express,417.6,1038.8,436.12,3,3,0,1,None (On Time),1.044,0.42
+SHP-10771,2026-06-26,Delhi NCR Hub,Central,Road,BlueLine Freight,142.2,111.4,147.08,1,5,4,0,Weather Disruption,1.034,1.32
+SHP-10772,2026-06-04,Kolkata Hub,West,Road,Apex Cargo,567.2,134.4,294.11,2,2,0,1,None (On Time),0.519,2.188
+SHP-10773,2026-08-31,Bengaluru Hub,East,Air,MetroTrans,1024.2,37.4,1181.77,1,2,1,0,Weather Disruption,1.154,31.598
+SHP-10774,2026-10-31,Bengaluru Hub,East,Air,BlueLine Freight,932.8,42.1,995.35,1,1,0,1,None (On Time),1.067,23.643
+SHP-10775,2026-01-29,Bengaluru Hub,North,Road,Apex Cargo,584.1,81.5,270.91,3,4,1,0,Warehouse Processing Delay,0.464,3.324
+SHP-10776,2026-02-09,Bengaluru Hub,South,Road,Apex Cargo,614.0,89.2,281.27,3,3,0,1,None (On Time),0.458,3.153
+SHP-10777,2026-10-03,Chennai Port Hub,East,Road,Vanguard Express,835.3,25.1,320.42,3,3,0,1,None (On Time),0.384,12.766
+SHP-10778,2026-02-01,Chennai Port Hub,South,Road,Apex Cargo,518.1,63.8,215.2,2,3,1,0,Customs / Port Congestion,0.415,3.373
+SHP-10779,2026-05-16,Delhi NCR Hub,North,Road,Apex Cargo,581.8,138.2,265.82,3,4,1,0,Route Traffic / Breakdown,0.457,1.923
+SHP-10780,2026-06-15,Mumbai Hub,East,Air,MetroTrans,1152.0,68.5,1198.2,1,1,0,1,None (On Time),1.04,17.492
+SHP-10781,2026-09-03,Delhi NCR Hub,West,Road,MetroTrans,1027.3,113.4,414.44,4,4,0,1,None (On Time),0.403,3.655
+SHP-10782,2026-01-06,Mumbai Hub,South,Road,Apex Cargo,532.2,81.8,223.2,2,1,-1,1,None (On Time),0.419,2.729
+SHP-10783,2026-11-17,Bengaluru Hub,North,Road,SwiftHaul Logistics,447.1,197.5,297.68,2,2,0,1,None (On Time),0.666,1.507
+SHP-10784,2026-08-29,Bengaluru Hub,North,Road,SwiftHaul Logistics,909.5,98.2,330.76,3,3,0,1,None (On Time),0.364,3.368
+SHP-10785,2026-05-22,Chennai Port Hub,South,Sea,MetroTrans,1082.1,742.5,330.07,7,7,0,1,None (On Time),0.305,0.445
+SHP-10786,2026-08-30,Chennai Port Hub,North,Road,MetroTrans,446.4,231.8,306.62,2,3,1,0,Weather Disruption,0.687,1.323
+SHP-10787,2026-11-26,Mumbai Hub,North,Air,SwiftHaul Logistics,1623.3,30.8,1625.29,2,1,-1,1,None (On Time),1.001,52.769
+SHP-10788,2026-01-04,Mumbai Hub,East,Road,BlueLine Freight,162.1,86.7,132.12,1,3,2,0,Customs / Port Congestion,0.815,1.524
+SHP-10789,2026-08-31,Chennai Port Hub,Central,Air,Apex Cargo,660.9,24.1,859.34,1,1,0,1,None (On Time),1.3,35.657
+SHP-10790,2026-01-07,Delhi NCR Hub,Central,Rail,Apex Cargo,555.3,235.6,232.24,3,5,2,0,Warehouse Processing Delay,0.418,0.986
+SHP-10791,2026-08-18,Bengaluru Hub,Central,Road,BlueLine Freight,806.7,95.2,345.79,3,2,-1,1,None (On Time),0.429,3.632
+SHP-10792,2026-08-20,Kolkata Hub,South,Rail,Apex Cargo,1488.1,346.1,434.6,5,10,5,0,Route Traffic / Breakdown,0.292,1.256
+SHP-10793,2026-02-21,Delhi NCR Hub,South,Road,BlueLine Freight,798.7,122.7,329.12,3,3,0,1,None (On Time),0.412,2.682
+SHP-10794,2026-10-26,Mumbai Hub,West,Air,Vanguard Express,2386.9,95.1,2520.74,2,3,1,0,Carrier Capacity Shortage,1.056,26.506
+SHP-10795,2026-09-23,Bengaluru Hub,Central,Air,Apex Cargo,2539.7,58.5,2645.51,2,2,0,1,None (On Time),1.042,45.222
+SHP-10796,2026-11-13,Chennai Port Hub,West,Road,BlueLine Freight,1220.8,209.3,607.81,4,3,-1,1,None (On Time),0.498,2.904
+SHP-10797,2026-06-25,Chennai Port Hub,South,Road,MetroTrans,535.6,182.6,327.37,2,2,0,1,None (On Time),0.611,1.793
+SHP-10798,2026-07-11,Chennai Port Hub,South,Road,BlueLine Freight,829.8,118.1,322.98,3,3,0,1,None (On Time),0.389,2.735
+SHP-10799,2026-03-30,Delhi NCR Hub,Central,Sea,MetroTrans,2726.1,336.1,479.66,13,14,1,0,Customs / Port Congestion,0.176,1.427
+SHP-10800,2026-01-19,Kolkata Hub,Central,Sea,BlueLine Freight,2808.1,747.4,660.07,13,15,2,0,Weather Disruption,0.235,0.883
+SHP-10801,2026-02-22,Delhi NCR Hub,East,Air,Apex Cargo,2796.0,94.2,2720.39,2,2,0,1,None (On Time),0.973,28.879
+SHP-10802,2026-04-17,Mumbai Hub,North,Road,SwiftHaul Logistics,785.7,148.9,345.07,3,3,0,1,None (On Time),0.439,2.317
+SHP-10803,2026-02-23,Chennai Port Hub,North,Road,Apex Cargo,759.0,165.0,400.29,3,4,1,0,Customs / Port Congestion,0.527,2.426
+SHP-10804,2026-07-04,Kolkata Hub,South,Sea,MetroTrans,2473.6,1197.2,639.71,12,12,0,1,None (On Time),0.259,0.534
+SHP-10805,2026-06-30,Kolkata Hub,Central,Air,BlueLine Freight,1175.8,46.8,1487.87,1,1,0,1,None (On Time),1.265,31.792
+SHP-10806,2026-08-14,Bengaluru Hub,North,Road,Vanguard Express,129.6,491.1,310.1,1,2,1,0,Route Traffic / Breakdown,2.393,0.631
+SHP-10807,2026-01-06,Kolkata Hub,North,Road,BlueLine Freight,1066.0,176.7,422.55,4,4,0,1,None (On Time),0.396,2.391
+SHP-10808,2026-11-25,Delhi NCR Hub,East,Rail,Apex Cargo,708.3,400.8,348.5,3,3,0,1,None (On Time),0.492,0.87
+SHP-10809,2026-10-18,Chennai Port Hub,Central,Sea,MetroTrans,1484.0,607.9,437.45,8,8,0,1,None (On Time),0.295,0.72
+SHP-10810,2026-04-27,Kolkata Hub,North,Sea,SwiftHaul Logistics,3178.4,1601.4,634.13,15,19,4,0,Warehouse Processing Delay,0.2,0.396
+SHP-10811,2026-01-14,Chennai Port Hub,East,Air,SwiftHaul Logistics,2329.4,26.7,1895.28,2,2,0,1,None (On Time),0.814,70.984
+SHP-10812,2026-05-28,Mumbai Hub,North,Rail,Vanguard Express,446.2,435.9,255.42,3,4,1,0,Customs / Port Congestion,0.572,0.586
+SHP-10813,2026-03-11,Delhi NCR Hub,West,Road,MetroTrans,787.1,287.0,494.47,3,3,0,1,None (On Time),0.628,1.723
+SHP-10814,2026-09-20,Chennai Port Hub,Central,Road,Vanguard Express,171.6,40.5,116.05,1,1,0,1,None (On Time),0.676,2.865
+SHP-10815,2026-02-22,Delhi NCR Hub,North,Road,SwiftHaul Logistics,1282.2,89.8,500.4,4,4,0,1,None (On Time),0.39,5.572
+SHP-10816,2026-09-11,Bengaluru Hub,South,Road,Vanguard Express,623.3,287.3,371.9,3,2,-1,1,None (On Time),0.597,1.294
+SHP-10817,2026-06-20,Delhi NCR Hub,Central,Rail,MetroTrans,1446.7,223.5,459.07,5,4,-1,1,None (On Time),0.317,2.054
+SHP-10818,2026-02-13,Kolkata Hub,Central,Road,Vanguard Express,256.9,136.2,170.94,2,4,2,0,Weather Disruption,0.665,1.255
+SHP-10819,2026-09-25,Mumbai Hub,West,Road,Apex Cargo,567.7,233.5,375.55,2,7,5,0,Route Traffic / Breakdown,0.662,1.608
+SHP-10820,2026-04-15,Delhi NCR Hub,East,Road,SwiftHaul Logistics,1066.7,325.1,524.54,4,8,4,0,Weather Disruption,0.492,1.613
+SHP-10821,2026-02-08,Mumbai Hub,West,Air,BlueLine Freight,2632.9,63.3,2394.47,2,3,1,0,Weather Disruption,0.909,37.827
+SHP-10822,2026-01-14,Bengaluru Hub,East,Road,Vanguard Express,1178.8,175.5,511.97,4,4,0,1,None (On Time),0.434,2.917
+SHP-10823,2026-03-16,Mumbai Hub,West,Road,MetroTrans,888.4,148.5,410.84,3,3,0,1,None (On Time),0.462,2.767
+SHP-10824,2026-06-09,Delhi NCR Hub,Central,Road,BlueLine Freight,885.5,198.1,410.13,3,4,1,0,Warehouse Processing Delay,0.463,2.07
+SHP-10825,2026-06-14,Mumbai Hub,East,Road,SwiftHaul Logistics,1119.0,121.0,413.65,4,4,0,1,None (On Time),0.37,3.419
+SHP-10826,2026-08-08,Delhi NCR Hub,East,Air,SwiftHaul Logistics,1648.8,32.0,1598.97,2,4,2,0,Warehouse Processing Delay,0.97,49.968
+SHP-10827,2026-08-30,Kolkata Hub,South,Road,Apex Cargo,1055.4,109.0,377.02,4,16,12,0,Weather Disruption,0.357,3.459
+SHP-10828,2026-11-18,Kolkata Hub,East,Rail,Apex Cargo,882.3,162.6,252.63,4,8,4,0,Carrier Capacity Shortage,0.286,1.554
+SHP-10829,2026-08-27,Mumbai Hub,East,Sea,SwiftHaul Logistics,2292.3,557.4,450.51,11,11,0,1,None (On Time),0.197,0.808
+SHP-10830,2026-06-01,Bengaluru Hub,Central,Road,Apex Cargo,892.1,131.0,357.36,3,6,3,0,Warehouse Processing Delay,0.401,2.728
+SHP-10831,2026-07-14,Bengaluru Hub,Central,Rail,MetroTrans,1389.7,797.8,453.48,5,5,0,1,None (On Time),0.326,0.568
+SHP-10832,2026-11-13,Delhi NCR Hub,South,Road,BlueLine Freight,220.5,276.0,235.3,2,2,0,1,None (On Time),1.067,0.853
+SHP-10833,2026-09-18,Chennai Port Hub,East,Air,MetroTrans,1561.9,145.5,1573.57,2,2,0,1,None (On Time),1.007,10.815
+SHP-10834,2026-06-12,Bengaluru Hub,West,Rail,Apex Cargo,1752.4,506.9,486.27,6,6,0,1,None (On Time),0.277,0.959
+SHP-10835,2026-05-22,Mumbai Hub,North,Road,SwiftHaul Logistics,1096.3,82.9,427.56,4,4,0,1,None (On Time),0.39,5.158
+SHP-10836,2026-03-03,Delhi NCR Hub,East,Rail,MetroTrans,1593.5,221.4,396.31,5,7,2,0,Route Traffic / Breakdown,0.249,1.79
+SHP-10837,2026-10-20,Bengaluru Hub,West,Sea,BlueLine Freight,3316.3,796.8,541.15,15,16,1,0,Warehouse Processing Delay,0.163,0.679
+SHP-10838,2026-04-18,Bengaluru Hub,South,Road,SwiftHaul Logistics,575.4,129.4,321.94,3,3,0,1,None (On Time),0.56,2.488
+SHP-10839,2026-09-16,Delhi NCR Hub,East,Rail,MetroTrans,1818.0,205.0,413.31,6,7,1,0,Route Traffic / Breakdown,0.227,2.016
+SHP-10840,2026-10-05,Delhi NCR Hub,North,Road,SwiftHaul Logistics,390.8,149.3,207.08,2,4,2,0,Route Traffic / Breakdown,0.53,1.387
+SHP-10841,2026-01-25,Delhi NCR Hub,West,Road,BlueLine Freight,653.7,171.7,303.81,3,3,0,1,None (On Time),0.465,1.769
+SHP-10842,2026-01-01,Delhi NCR Hub,Central,Road,MetroTrans,584.2,540.0,449.62,3,2,-1,1,None (On Time),0.77,0.833
+SHP-10843,2026-01-18,Kolkata Hub,West,Road,Vanguard Express,1155.5,148.8,382.67,4,7,3,0,Route Traffic / Breakdown,0.331,2.572
+SHP-10844,2026-07-28,Delhi NCR Hub,West,Road,Vanguard Express,956.1,88.0,389.47,4,4,0,1,None (On Time),0.407,4.426
+SHP-10845,2026-06-28,Delhi NCR Hub,South,Sea,BlueLine Freight,3298.9,487.7,562.68,15,15,0,1,None (On Time),0.171,1.154
+SHP-10846,2026-01-04,Kolkata Hub,Central,Sea,MetroTrans,817.3,657.3,312.48,6,6,0,1,None (On Time),0.382,0.475
+SHP-10847,2026-01-17,Bengaluru Hub,South,Road,Vanguard Express,308.6,147.9,204.74,2,2,0,1,None (On Time),0.663,1.384
+SHP-10848,2026-02-10,Mumbai Hub,South,Road,SwiftHaul Logistics,296.5,98.1,199.0,2,1,-1,1,None (On Time),0.671,2.029
+SHP-10849,2026-01-24,Bengaluru Hub,East,Road,SwiftHaul Logistics,935.3,278.4,450.12,3,3,0,1,None (On Time),0.481,1.617
+SHP-10850,2026-11-03,Delhi NCR Hub,East,Rail,MetroTrans,1900.7,447.9,606.81,6,6,0,1,None (On Time),0.319,1.355
+SHP-10851,2026-10-17,Mumbai Hub,North,Air,MetroTrans,2422.9,49.0,1867.07,2,8,6,0,Weather Disruption,0.771,38.103
+SHP-10852,2026-08-11,Kolkata Hub,South,Sea,BlueLine Freight,1885.7,787.7,495.0,10,9,-1,1,None (On Time),0.263,0.628
+SHP-10853,2026-09-22,Delhi NCR Hub,North,Road,BlueLine Freight,707.5,157.4,333.71,3,2,-1,1,None (On Time),0.472,2.12
+SHP-10854,2026-03-14,Mumbai Hub,West,Road,Apex Cargo,783.2,143.0,342.56,3,3,0,1,None (On Time),0.437,2.396
+SHP-10855,2026-01-23,Chennai Port Hub,North,Air,Vanguard Express,654.4,58.6,796.23,1,1,0,1,None (On Time),1.217,13.588
+SHP-10856,2026-01-19,Chennai Port Hub,Central,Rail,Apex Cargo,1911.4,453.8,573.37,6,9,3,0,Carrier Capacity Shortage,0.3,1.263
+SHP-10857,2026-01-16,Delhi NCR Hub,West,Road,BlueLine Freight,428.0,132.4,263.98,2,2,0,1,None (On Time),0.617,1.994
+SHP-10858,2026-08-04,Kolkata Hub,South,Rail,Vanguard Express,842.0,501.1,377.03,4,4,0,1,None (On Time),0.448,0.752
+SHP-10859,2026-04-18,Chennai Port Hub,Central,Road,SwiftHaul Logistics,513.9,341.3,361.33,2,2,0,1,None (On Time),0.703,1.059
+SHP-10860,2026-01-23,Mumbai Hub,South,Rail,Apex Cargo,1252.4,111.8,311.7,5,4,-1,1,None (On Time),0.249,2.788
+SHP-10861,2026-09-17,Mumbai Hub,West,Air,BlueLine Freight,698.2,146.6,974.94,1,3,2,0,Carrier Capacity Shortage,1.396,6.65
+SHP-10862,2026-04-29,Delhi NCR Hub,West,Air,SwiftHaul Logistics,2146.5,78.1,2033.93,2,2,0,1,None (On Time),0.948,26.043
+SHP-10863,2026-09-04,Delhi NCR Hub,North,Rail,MetroTrans,1197.0,316.9,355.83,4,4,0,1,None (On Time),0.297,1.123
+SHP-10864,2026-01-10,Chennai Port Hub,East,Rail,Vanguard Express,648.2,679.8,400.48,3,4,1,0,Weather Disruption,0.618,0.589
+SHP-10865,2026-01-28,Kolkata Hub,West,Road,Apex Cargo,641.4,96.3,240.61,3,3,0,1,None (On Time),0.375,2.499
+SHP-10866,2026-06-25,Chennai Port Hub,North,Road,Vanguard Express,1119.1,72.1,408.07,4,4,0,1,None (On Time),0.365,5.66
+SHP-10867,2026-09-20,Delhi NCR Hub,West,Road,Apex Cargo,657.8,172.0,329.41,3,3,0,1,None (On Time),0.501,1.915
+SHP-10868,2026-08-22,Delhi NCR Hub,West,Road,MetroTrans,154.0,105.1,154.81,1,1,0,1,None (On Time),1.005,1.473
+SHP-10869,2026-08-31,Chennai Port Hub,East,Air,SwiftHaul Logistics,1909.2,48.6,1805.22,2,2,0,1,None (On Time),0.946,37.144
+SHP-10870,2026-09-23,Delhi NCR Hub,Central,Road,Apex Cargo,1355.3,82.9,519.23,5,4,-1,1,None (On Time),0.383,6.263
+SHP-10871,2026-11-06,Bengaluru Hub,South,Road,BlueLine Freight,1135.3,94.3,389.88,4,4,0,1,None (On Time),0.343,4.134
+SHP-10872,2026-11-08,Chennai Port Hub,East,Road,Apex Cargo,1395.9,200.5,641.56,5,9,4,0,Customs / Port Congestion,0.46,3.2
+SHP-10873,2026-02-15,Bengaluru Hub,South,Rail,MetroTrans,482.8,266.0,250.74,3,2,-1,1,None (On Time),0.519,0.943
+SHP-10874,2026-10-07,Mumbai Hub,Central,Road,Apex Cargo,720.1,231.5,444.89,3,2,-1,1,None (On Time),0.618,1.922
+SHP-10875,2026-05-07,Delhi NCR Hub,East,Sea,Apex Cargo,1249.7,281.6,334.25,8,8,0,1,None (On Time),0.267,1.187
+SHP-10876,2026-06-24,Bengaluru Hub,North,Road,Apex Cargo,179.8,139.5,166.31,1,1,0,1,None (On Time),0.925,1.192
+SHP-10877,2026-02-19,Mumbai Hub,West,Road,SwiftHaul Logistics,492.8,161.9,267.96,2,2,0,1,None (On Time),0.544,1.655
+SHP-10878,2026-03-21,Delhi NCR Hub,South,Road,Vanguard Express,567.5,72.2,248.92,2,2,0,1,None (On Time),0.439,3.448
+SHP-10879,2026-08-02,Chennai Port Hub,North,Road,Vanguard Express,652.7,132.6,323.6,3,3,0,1,None (On Time),0.496,2.44
+SHP-10880,2026-03-19,Mumbai Hub,West,Air,Vanguard Express,2322.9,27.5,2179.11,2,1,-1,1,None (On Time),0.938,79.24
+SHP-10881,2026-08-07,Bengaluru Hub,East,Road,Apex Cargo,970.6,213.9,520.11,4,6,2,0,Warehouse Processing Delay,0.536,2.432
+SHP-10882,2026-07-26,Bengaluru Hub,Central,Road,Vanguard Express,270.9,191.9,199.14,2,1,-1,1,None (On Time),0.735,1.038
+SHP-10883,2026-07-01,Bengaluru Hub,Central,Rail,BlueLine Freight,659.1,890.8,391.71,3,3,0,1,None (On Time),0.594,0.44
+SHP-10884,2026-04-01,Bengaluru Hub,West,Road,Vanguard Express,734.4,30.7,288.62,3,3,0,1,None (On Time),0.393,9.401
+SHP-10885,2026-02-06,Chennai Port Hub,East,Rail,Apex Cargo,1342.4,655.5,437.93,5,5,0,1,None (On Time),0.326,0.668
+SHP-10886,2026-05-22,Kolkata Hub,East,Rail,SwiftHaul Logistics,2050.1,150.5,498.31,6,10,4,0,Weather Disruption,0.243,3.311
+SHP-10887,2026-09-17,Delhi NCR Hub,North,Air,Vanguard Express,1354.1,60.4,1161.65,1,1,0,1,None (On Time),0.858,19.233
+SHP-10888,2026-07-03,Chennai Port Hub,Central,Road,BlueLine Freight,952.2,166.7,401.39,4,6,2,0,Weather Disruption,0.422,2.408
+SHP-10889,2026-01-13,Bengaluru Hub,East,Air,BlueLine Freight,716.8,96.1,1091.31,1,1,0,1,None (On Time),1.522,11.356
+SHP-10890,2026-01-16,Delhi NCR Hub,West,Road,SwiftHaul Logistics,315.7,75.4,183.06,2,2,0,1,None (On Time),0.58,2.428
+SHP-10891,2026-09-01,Chennai Port Hub,East,Sea,SwiftHaul Logistics,1830.9,1790.9,556.08,10,10,0,1,None (On Time),0.304,0.311
+SHP-10892,2026-03-17,Delhi NCR Hub,East,Road,Apex Cargo,888.9,68.0,380.6,3,8,5,0,Warehouse Processing Delay,0.428,5.597
+SHP-10893,2026-09-28,Bengaluru Hub,East,Road,BlueLine Freight,1319.1,258.5,615.97,4,3,-1,1,None (On Time),0.467,2.383
+SHP-10894,2026-07-19,Delhi NCR Hub,West,Road,MetroTrans,1260.2,252.6,541.2,4,4,0,1,None (On Time),0.429,2.143
+SHP-10895,2026-07-09,Mumbai Hub,North,Road,Apex Cargo,232.3,155.9,184.51,2,4,2,0,Warehouse Processing Delay,0.794,1.184
+SHP-10896,2026-02-12,Chennai Port Hub,Central,Road,SwiftHaul Logistics,1334.8,281.3,566.47,5,12,7,0,Weather Disruption,0.424,2.014
+SHP-10897,2026-05-08,Kolkata Hub,West,Sea,MetroTrans,1741.9,438.1,397.21,9,12,3,0,Customs / Port Congestion,0.228,0.907
+SHP-10898,2026-05-16,Delhi NCR Hub,South,Air,BlueLine Freight,1441.4,73.5,1271.15,2,2,0,1,None (On Time),0.882,17.295
+SHP-10899,2026-08-14,Kolkata Hub,North,Sea,SwiftHaul Logistics,3447.2,402.9,670.13,16,16,0,1,None (On Time),0.194,1.663
+SHP-10900,2026-01-07,Delhi NCR Hub,West,Rail,SwiftHaul Logistics,1173.5,227.9,356.72,4,4,0,1,None (On Time),0.304,1.565
+SHP-10901,2026-04-24,Kolkata Hub,East,Road,BlueLine Freight,126.7,71.5,105.08,1,1,0,1,None (On Time),0.829,1.47
+SHP-10902,2026-11-05,Delhi NCR Hub,Central,Air,BlueLine Freight,2322.9,39.9,1938.38,2,2,0,1,None (On Time),0.834,48.581
+SHP-10903,2026-09-25,Kolkata Hub,North,Air,SwiftHaul Logistics,1993.1,38.2,1918.47,2,1,-1,1,None (On Time),0.963,50.222
+SHP-10904,2026-11-24,Chennai Port Hub,West,Road,Apex Cargo,128.6,157.2,140.58,1,1,0,1,None (On Time),1.093,0.894
+SHP-10905,2026-08-06,Kolkata Hub,East,Road,Vanguard Express,343.3,115.8,203.47,2,1,-1,1,None (On Time),0.593,1.757
+SHP-10906,2026-05-28,Chennai Port Hub,West,Sea,Vanguard Express,1385.9,1005.6,438.62,8,8,0,1,None (On Time),0.316,0.436
+SHP-10907,2026-06-24,Delhi NCR Hub,South,Rail,BlueLine Freight,1519.0,165.3,405.71,5,5,0,1,None (On Time),0.267,2.454
+SHP-10908,2026-08-23,Bengaluru Hub,Central,Rail,BlueLine Freight,2186.4,359.7,594.18,7,6,-1,1,None (On Time),0.272,1.652
+SHP-10909,2026-08-10,Kolkata Hub,West,Road,MetroTrans,1234.0,230.7,640.87,4,4,0,1,None (On Time),0.519,2.778
+SHP-10910,2026-01-04,Delhi NCR Hub,South,Air,Vanguard Express,2769.8,9.9,2758.39,2,1,-1,1,None (On Time),0.996,278.625
+SHP-10911,2026-01-05,Mumbai Hub,North,Air,Vanguard Express,1294.1,146.5,1619.21,1,1,0,1,None (On Time),1.251,11.053
+SHP-10912,2026-10-29,Mumbai Hub,Central,Road,SwiftHaul Logistics,408.1,53.4,196.44,2,2,0,1,None (On Time),0.481,3.679
+SHP-10913,2026-02-12,Bengaluru Hub,East,Road,BlueLine Freight,330.6,97.9,195.2,2,2,0,1,None (On Time),0.59,1.994
+SHP-10914,2026-01-07,Delhi NCR Hub,North,Rail,Vanguard Express,519.7,112.6,227.99,3,3,0,1,None (On Time),0.439,2.025
+SHP-10915,2026-07-25,Delhi NCR Hub,South,Road,Apex Cargo,1148.9,137.7,483.24,4,5,1,0,Warehouse Processing Delay,0.421,3.509
+SHP-10916,2026-10-04,Mumbai Hub,South,Road,BlueLine Freight,204.6,224.1,225.47,2,2,0,1,None (On Time),1.102,1.006
+SHP-10917,2026-04-16,Chennai Port Hub,South,Road,Vanguard Express,474.4,542.6,449.04,2,5,3,0,Warehouse Processing Delay,0.947,0.828
+SHP-10918,2026-08-15,Delhi NCR Hub,East,Sea,BlueLine Freight,1186.1,547.0,305.77,7,11,4,0,Warehouse Processing Delay,0.258,0.559
+SHP-10919,2026-10-23,Bengaluru Hub,West,Sea,Vanguard Express,2273.1,329.0,411.27,11,14,3,0,Customs / Port Congestion,0.181,1.25
+SHP-10920,2026-09-14,Bengaluru Hub,Central,Road,MetroTrans,889.9,213.2,351.77,3,3,0,1,None (On Time),0.395,1.65
+SHP-10921,2026-09-03,Chennai Port Hub,West,Sea,Apex Cargo,2544.8,1459.0,646.98,12,15,3,0,Customs / Port Congestion,0.254,0.443
+SHP-10922,2026-04-26,Mumbai Hub,East,Sea,SwiftHaul Logistics,947.8,814.2,384.69,7,7,0,1,None (On Time),0.406,0.472
+SHP-10923,2026-05-08,Mumbai Hub,West,Rail,MetroTrans,424.9,138.6,189.27,3,7,4,0,Carrier Capacity Shortage,0.445,1.366
+SHP-10924,2026-09-03,Delhi NCR Hub,West,Air,MetroTrans,920.4,28.2,1041.89,1,1,0,1,None (On Time),1.132,36.946
+SHP-10925,2026-07-14,Kolkata Hub,West,Sea,SwiftHaul Logistics,1875.7,319.7,391.79,10,10,0,1,None (On Time),0.209,1.225
+SHP-10926,2026-11-17,Delhi NCR Hub,Central,Road,Apex Cargo,503.0,365.9,349.43,2,2,0,1,None (On Time),0.695,0.955
+SHP-10927,2026-07-13,Chennai Port Hub,North,Sea,Vanguard Express,2264.1,404.5,477.69,11,11,0,1,None (On Time),0.211,1.181
+SHP-10928,2026-08-17,Chennai Port Hub,West,Rail,SwiftHaul Logistics,1867.8,347.1,494.9,6,5,-1,1,None (On Time),0.265,1.426
+SHP-10929,2026-05-03,Kolkata Hub,South,Road,BlueLine Freight,719.9,204.9,358.93,3,3,0,1,None (On Time),0.499,1.752
+SHP-10930,2026-11-21,Chennai Port Hub,West,Rail,MetroTrans,1526.6,402.1,461.24,5,6,1,0,Warehouse Processing Delay,0.302,1.147
+SHP-10931,2026-08-12,Delhi NCR Hub,Central,Air,BlueLine Freight,951.1,87.9,1141.61,1,1,0,1,None (On Time),1.2,12.988
+SHP-10932,2026-11-03,Mumbai Hub,East,Road,MetroTrans,136.6,97.2,125.4,1,1,0,1,None (On Time),0.918,1.29
+SHP-10933,2026-01-12,Chennai Port Hub,South,Rail,Apex Cargo,990.5,170.3,319.97,4,7,3,0,Customs / Port Congestion,0.323,1.879
+SHP-10934,2026-02-27,Delhi NCR Hub,East,Air,Vanguard Express,2226.0,19.1,2153.02,2,2,0,1,None (On Time),0.967,112.724
+SHP-10935,2026-09-18,Bengaluru Hub,South,Road,SwiftHaul Logistics,542.5,231.5,327.99,2,3,1,0,Route Traffic / Breakdown,0.605,1.417
+SHP-10936,2026-05-08,Delhi NCR Hub,South,Road,BlueLine Freight,593.4,195.8,328.29,3,4,1,0,Customs / Port Congestion,0.553,1.677
+SHP-10937,2026-09-25,Chennai Port Hub,North,Sea,MetroTrans,2033.2,600.0,385.5,10,11,1,0,Customs / Port Congestion,0.19,0.642
+SHP-10938,2026-10-19,Mumbai Hub,East,Rail,MetroTrans,1364.7,941.1,596.24,5,9,4,0,Carrier Capacity Shortage,0.437,0.634
+SHP-10939,2026-07-26,Mumbai Hub,South,Road,MetroTrans,775.8,194.0,359.45,3,5,2,0,Carrier Capacity Shortage,0.463,1.853
+SHP-10940,2026-08-05,Chennai Port Hub,Central,Rail,SwiftHaul Logistics,1588.9,295.3,437.33,5,5,0,1,None (On Time),0.275,1.481
+SHP-10941,2026-07-31,Delhi NCR Hub,South,Road,Vanguard Express,383.0,249.3,262.37,2,2,0,1,None (On Time),0.685,1.052
+SHP-10942,2026-04-22,Delhi NCR Hub,Central,Road,SwiftHaul Logistics,1173.4,76.6,421.13,4,4,0,1,None (On Time),0.359,5.498
+SHP-10943,2026-04-02,Delhi NCR Hub,West,Sea,Vanguard Express,963.8,819.0,355.54,7,9,2,0,Route Traffic / Breakdown,0.369,0.434
+SHP-10944,2026-02-05,Bengaluru Hub,West,Sea,BlueLine Freight,1914.8,1079.3,523.41,10,15,5,0,Warehouse Processing Delay,0.273,0.485
+SHP-10945,2026-02-14,Bengaluru Hub,South,Rail,SwiftHaul Logistics,859.0,329.3,333.93,4,4,0,1,None (On Time),0.389,1.014
+SHP-10946,2026-04-19,Bengaluru Hub,East,Road,Vanguard Express,1042.6,133.9,381.99,4,4,0,1,None (On Time),0.366,2.853
+SHP-10947,2026-01-03,Chennai Port Hub,North,Road,BlueLine Freight,360.0,112.3,223.85,2,4,2,0,Customs / Port Congestion,0.622,1.993
+SHP-10948,2026-11-22,Delhi NCR Hub,Central,Rail,Vanguard Express,1563.0,587.3,506.66,5,5,0,1,None (On Time),0.324,0.863
+SHP-10949,2026-05-05,Mumbai Hub,North,Road,BlueLine Freight,753.6,318.3,441.62,3,2,-1,1,None (On Time),0.586,1.387
+SHP-10950,2026-10-06,Delhi NCR Hub,Central,Air,Apex Cargo,1666.4,79.2,1524.64,2,2,0,1,None (On Time),0.915,19.251
+SHP-10951,2026-06-13,Bengaluru Hub,West,Road,Apex Cargo,590.8,163.1,298.3,3,3,0,1,None (On Time),0.505,1.829
+SHP-10952,2026-02-06,Bengaluru Hub,South,Rail,SwiftHaul Logistics,2167.1,791.6,557.51,7,7,0,1,None (On Time),0.257,0.704
+SHP-10953,2026-02-15,Chennai Port Hub,North,Road,SwiftHaul Logistics,416.2,242.9,297.58,2,6,4,0,Warehouse Processing Delay,0.715,1.225
+SHP-10954,2026-08-24,Chennai Port Hub,West,Road,Apex Cargo,661.0,148.2,328.92,3,7,4,0,Warehouse Processing Delay,0.498,2.219
+SHP-10955,2026-06-16,Delhi NCR Hub,North,Sea,SwiftHaul Logistics,2370.3,674.7,479.96,12,15,3,0,Customs / Port Congestion,0.202,0.711
+SHP-10956,2026-06-16,Mumbai Hub,North,Sea,Apex Cargo,1291.2,388.0,303.35,8,10,2,0,Warehouse Processing Delay,0.235,0.782
+SHP-10957,2026-01-24,Bengaluru Hub,East,Air,BlueLine Freight,2795.7,44.1,2682.54,2,2,0,1,None (On Time),0.96,60.829
+SHP-10958,2026-07-05,Chennai Port Hub,South,Air,BlueLine Freight,1084.6,43.4,1080.22,1,3,2,0,Customs / Port Congestion,0.996,24.89
+SHP-10959,2026-05-29,Mumbai Hub,South,Road,SwiftHaul Logistics,543.1,145.2,246.27,2,2,0,1,None (On Time),0.453,1.696
+SHP-10960,2026-01-18,Delhi NCR Hub,South,Air,SwiftHaul Logistics,1604.6,35.0,1582.94,2,13,11,0,Weather Disruption,0.987,45.227
+SHP-10961,2026-06-10,Chennai Port Hub,West,Rail,BlueLine Freight,1080.8,211.0,349.73,4,4,0,1,None (On Time),0.324,1.657
+SHP-10962,2026-01-24,Bengaluru Hub,Central,Air,Vanguard Express,701.3,54.4,837.07,1,1,0,1,None (On Time),1.194,15.387
+SHP-10963,2026-07-20,Kolkata Hub,North,Rail,Vanguard Express,2142.8,855.6,610.18,7,9,2,0,Warehouse Processing Delay,0.285,0.713
+SHP-10964,2026-05-10,Kolkata Hub,North,Road,Apex Cargo,819.3,73.7,346.77,3,3,0,1,None (On Time),0.423,4.705
+SHP-10965,2026-08-09,Kolkata Hub,South,Rail,MetroTrans,549.1,608.1,397.73,3,2,-1,1,None (On Time),0.724,0.654
+SHP-10966,2026-05-09,Bengaluru Hub,South,Rail,SwiftHaul Logistics,886.7,194.2,261.69,4,4,0,1,None (On Time),0.295,1.348
+SHP-10967,2026-01-24,Mumbai Hub,North,Road,SwiftHaul Logistics,234.5,271.5,232.26,2,6,4,0,Route Traffic / Breakdown,0.99,0.855
+SHP-10968,2026-09-19,Mumbai Hub,West,Road,MetroTrans,420.3,60.0,211.39,2,1,-1,1,None (On Time),0.503,3.523
+SHP-10969,2026-08-03,Mumbai Hub,Central,Road,Apex Cargo,681.3,230.3,402.03,3,2,-1,1,None (On Time),0.59,1.746
+SHP-10970,2026-10-11,Bengaluru Hub,Central,Sea,MetroTrans,1724.5,1272.6,618.86,9,21,12,0,Weather Disruption,0.359,0.486
+SHP-10971,2026-09-25,Chennai Port Hub,Central,Road,Vanguard Express,1169.3,241.1,508.75,4,4,0,1,None (On Time),0.435,2.11
+SHP-10972,2026-02-03,Kolkata Hub,North,Road,BlueLine Freight,1221.9,47.4,454.98,4,4,0,1,None (On Time),0.372,9.599
+SHP-10973,2026-11-24,Delhi NCR Hub,North,Road,SwiftHaul Logistics,757.2,185.9,329.42,3,3,0,1,None (On Time),0.435,1.772
+SHP-10974,2026-09-12,Kolkata Hub,East,Rail,SwiftHaul Logistics,2069.7,559.1,598.58,6,10,4,0,Weather Disruption,0.289,1.071
+SHP-10975,2026-10-02,Bengaluru Hub,Central,Rail,SwiftHaul Logistics,1193.3,605.8,413.19,4,7,3,0,Weather Disruption,0.346,0.682
+SHP-10976,2026-07-02,Chennai Port Hub,Central,Road,SwiftHaul Logistics,349.5,121.1,196.04,2,2,0,1,None (On Time),0.561,1.619
+SHP-10977,2026-08-11,Mumbai Hub,South,Road,Vanguard Express,268.8,97.4,185.24,2,2,0,1,None (On Time),0.689,1.902
+SHP-10978,2026-11-25,Delhi NCR Hub,West,Rail,SwiftHaul Logistics,682.3,410.8,299.0,3,6,3,0,Carrier Capacity Shortage,0.438,0.728
+SHP-10979,2026-02-23,Delhi NCR Hub,East,Road,BlueLine Freight,530.8,109.8,254.26,2,4,2,0,Weather Disruption,0.479,2.316
+SHP-10980,2026-07-03,Bengaluru Hub,West,Road,SwiftHaul Logistics,1245.3,96.3,469.58,4,3,-1,1,None (On Time),0.377,4.876
+SHP-10981,2026-03-31,Bengaluru Hub,East,Air,SwiftHaul Logistics,2628.9,56.4,2499.91,2,2,0,1,None (On Time),0.951,44.325
+SHP-10982,2026-03-24,Kolkata Hub,North,Road,Vanguard Express,448.8,369.4,374.64,2,2,0,1,None (On Time),0.835,1.014
+SHP-10983,2026-08-07,Mumbai Hub,North,Rail,Vanguard Express,843.8,177.6,282.25,4,4,0,1,None (On Time),0.334,1.589
+SHP-10984,2026-04-14,Mumbai Hub,North,Road,SwiftHaul Logistics,1115.9,289.3,441.16,4,4,0,1,None (On Time),0.395,1.525
+SHP-10985,2026-03-18,Chennai Port Hub,North,Road,BlueLine Freight,1297.0,155.7,604.6,4,4,0,1,None (On Time),0.466,3.883
+SHP-10986,2026-08-31,Delhi NCR Hub,South,Road,Apex Cargo,1037.2,79.5,419.69,4,4,0,1,None (On Time),0.405,5.279
+SHP-10987,2026-10-08,Bengaluru Hub,North,Sea,SwiftHaul Logistics,2099.6,549.8,392.88,11,11,0,1,None (On Time),0.187,0.715
+SHP-10988,2026-08-02,Delhi NCR Hub,Central,Road,Vanguard Express,401.7,88.6,194.92,2,2,0,1,None (On Time),0.485,2.2
+SHP-10989,2026-03-21,Mumbai Hub,West,Air,Apex Cargo,646.0,105.6,842.33,1,5,4,0,Warehouse Processing Delay,1.304,7.977
+SHP-10990,2026-08-03,Mumbai Hub,Central,Road,SwiftHaul Logistics,466.5,126.3,248.58,2,5,3,0,Carrier Capacity Shortage,0.533,1.968
+SHP-10991,2026-09-02,Mumbai Hub,South,Road,SwiftHaul Logistics,1232.9,265.3,581.62,4,4,0,1,None (On Time),0.472,2.192
+SHP-10992,2026-11-07,Mumbai Hub,South,Sea,BlueLine Freight,1319.3,485.1,365.4,8,15,7,0,Customs / Port Congestion,0.277,0.753
+SHP-10993,2026-06-28,Bengaluru Hub,South,Road,Apex Cargo,161.3,126.3,158.08,1,5,4,0,Route Traffic / Breakdown,0.98,1.252
+SHP-10994,2026-06-22,Mumbai Hub,South,Sea,SwiftHaul Logistics,2820.0,868.3,665.15,13,13,0,1,None (On Time),0.236,0.766
+SHP-10995,2026-07-12,Mumbai Hub,Central,Road,SwiftHaul Logistics,850.9,110.6,343.29,3,3,0,1,None (On Time),0.403,3.104
+SHP-10996,2026-04-25,Bengaluru Hub,North,Air,Apex Cargo,1555.1,30.1,1520.82,2,2,0,1,None (On Time),0.978,50.526
+SHP-10997,2026-03-11,Kolkata Hub,West,Road,SwiftHaul Logistics,352.4,114.1,245.79,2,2,0,1,None (On Time),0.697,2.154
+SHP-10998,2026-08-13,Mumbai Hub,North,Air,Vanguard Express,1109.8,81.4,1299.21,1,1,0,1,None (On Time),1.171,15.961
+SHP-10999,2026-09-22,Mumbai Hub,North,Road,SwiftHaul Logistics,732.6,150.3,362.93,3,4,1,0,Route Traffic / Breakdown,0.495,2.415
+SHP-11000,2026-07-18,Mumbai Hub,West,Air,Vanguard Express,1225.3,15.4,1304.73,1,1,0,1,None (On Time),1.065,84.723
+SHP-11001,2026-10-29,Bengaluru Hub,Central,Road,Apex Cargo,1364.5,44.7,550.18,5,5,0,1,None (On Time),0.403,12.308
+SHP-11002,2026-03-16,Kolkata Hub,Central,Air,BlueLine Freight,2430.5,31.6,2227.67,2,3,1,0,Warehouse Processing Delay,0.917,70.496
+SHP-11003,2026-06-05,Mumbai Hub,North,Road,BlueLine Freight,910.0,130.7,371.37,3,4,1,0,Weather Disruption,0.408,2.841
+SHP-11004,2026-08-03,Bengaluru Hub,West,Air,MetroTrans,600.4,15.4,685.54,1,1,0,1,None (On Time),1.142,44.516
+SHP-11005,2026-07-22,Bengaluru Hub,South,Road,MetroTrans,813.1,122.3,336.91,3,3,0,1,None (On Time),0.414,2.755
+SHP-11006,2026-08-10,Delhi NCR Hub,East,Road,Apex Cargo,728.1,59.8,305.34,3,4,1,0,Carrier Capacity Shortage,0.419,5.106
+SHP-11007,2026-08-17,Delhi NCR Hub,South,Road,SwiftHaul Logistics,916.4,461.8,540.7,3,3,0,1,None (On Time),0.59,1.171
+SHP-11008,2026-07-03,Bengaluru Hub,East,Air,SwiftHaul Logistics,1789.1,19.8,1529.81,2,2,0,1,None (On Time),0.855,77.263
+SHP-11009,2026-06-17,Kolkata Hub,West,Sea,Vanguard Express,2525.9,1216.9,658.11,12,12,0,1,None (On Time),0.261,0.541
+SHP-11010,2026-11-14,Mumbai Hub,West,Road,SwiftHaul Logistics,1111.3,250.1,543.02,4,4,0,1,None (On Time),0.489,2.171
+SHP-11011,2026-05-29,Bengaluru Hub,North,Rail,BlueLine Freight,943.5,333.4,360.86,4,4,0,1,None (On Time),0.382,1.082
+SHP-11012,2026-08-03,Delhi NCR Hub,Central,Air,SwiftHaul Logistics,2318.6,65.0,2281.79,2,2,0,1,None (On Time),0.984,35.104
+SHP-11013,2026-04-02,Mumbai Hub,East,Air,Apex Cargo,2739.3,64.5,2628.86,2,5,3,0,Warehouse Processing Delay,0.96,40.758
+SHP-11014,2026-04-01,Bengaluru Hub,North,Rail,BlueLine Freight,2114.6,650.7,563.01,6,6,0,1,None (On Time),0.266,0.865
+SHP-11015,2026-02-17,Mumbai Hub,East,Road,Vanguard Express,135.6,193.8,160.9,1,3,2,0,Carrier Capacity Shortage,1.187,0.83
+SHP-11016,2026-01-23,Mumbai Hub,East,Road,BlueLine Freight,1173.9,150.3,472.2,4,4,0,1,None (On Time),0.402,3.142
+SHP-11017,2026-03-11,Delhi NCR Hub,West,Road,SwiftHaul Logistics,687.8,78.1,272.07,3,3,0,1,None (On Time),0.396,3.484
+SHP-11018,2026-04-06,Kolkata Hub,South,Road,BlueLine Freight,1189.3,126.5,475.6,4,4,0,1,None (On Time),0.4,3.76
+SHP-11019,2026-06-27,Kolkata Hub,Central,Sea,Apex Cargo,1055.9,425.5,289.67,7,8,1,0,Customs / Port Congestion,0.274,0.681
+SHP-11020,2026-02-13,Mumbai Hub,South,Road,BlueLine Freight,975.9,181.1,479.07,4,4,0,1,None (On Time),0.491,2.645
+SHP-11021,2026-06-25,Chennai Port Hub,South,Road,MetroTrans,561.8,337.1,359.61,2,12,10,0,Customs / Port Congestion,0.64,1.067
+SHP-11022,2026-02-15,Kolkata Hub,Central,Rail,Vanguard Express,1719.5,249.3,437.6,6,9,3,0,Carrier Capacity Shortage,0.254,1.755
+SHP-11023,2026-06-12,Chennai Port Hub,Central,Air,SwiftHaul Logistics,2529.3,43.2,2316.02,2,2,0,1,None (On Time),0.916,53.612
+SHP-11024,2026-06-18,Kolkata Hub,South,Road,Apex Cargo,695.2,215.1,395.32,3,5,2,0,Weather Disruption,0.569,1.838
+SHP-11025,2026-06-14,Bengaluru Hub,East,Rail,SwiftHaul Logistics,578.0,194.6,212.78,3,7,4,0,Carrier Capacity Shortage,0.368,1.093
+SHP-11026,2026-05-04,Mumbai Hub,East,Air,SwiftHaul Logistics,2205.1,24.3,1926.64,2,2,0,1,None (On Time),0.874,79.286
+SHP-11027,2026-09-09,Bengaluru Hub,South,Sea,BlueLine Freight,1995.5,747.5,441.41,10,10,0,1,None (On Time),0.221,0.591
+SHP-11028,2026-04-17,Mumbai Hub,East,Air,BlueLine Freight,1055.2,13.3,977.53,1,1,0,1,None (On Time),0.926,73.498
+SHP-11029,2026-07-29,Mumbai Hub,South,Rail,BlueLine Freight,2195.4,566.3,514.96,7,7,0,1,None (On Time),0.235,0.909
+SHP-11030,2026-07-06,Delhi NCR Hub,North,Air,Apex Cargo,810.3,22.4,919.07,1,7,6,0,Customs / Port Congestion,1.134,41.03
+SHP-11031,2026-05-15,Mumbai Hub,South,Road,Apex Cargo,1224.1,98.6,514.41,4,4,0,1,None (On Time),0.42,5.217
+SHP-11032,2026-11-09,Bengaluru Hub,East,Air,SwiftHaul Logistics,937.3,40.8,1033.09,1,1,0,1,None (On Time),1.102,25.321
+SHP-11033,2026-06-26,Chennai Port Hub,Central,Road,Apex Cargo,921.9,241.7,460.41,3,5,2,0,Customs / Port Congestion,0.499,1.905
+SHP-11034,2026-09-27,Mumbai Hub,Central,Air,Vanguard Express,2004.3,100.9,2049.61,2,2,0,1,None (On Time),1.023,20.313
+SHP-11035,2026-06-12,Delhi NCR Hub,South,Sea,Vanguard Express,2057.0,781.7,543.16,11,12,1,0,Warehouse Processing Delay,0.264,0.695
+SHP-11036,2026-06-01,Kolkata Hub,South,Air,MetroTrans,2427.8,106.3,2261.0,2,2,0,1,None (On Time),0.931,21.27
+SHP-11037,2026-06-23,Kolkata Hub,South,Sea,Vanguard Express,1315.9,544.9,342.8,8,8,0,1,None (On Time),0.261,0.629
+SHP-11038,2026-09-28,Bengaluru Hub,North,Air,Vanguard Express,925.5,36.3,993.5,1,1,0,1,None (On Time),1.073,27.369
+SHP-11039,2026-01-09,Bengaluru Hub,East,Rail,BlueLine Freight,1773.5,724.3,616.82,6,5,-1,1,None (On Time),0.348,0.852
+SHP-11040,2026-01-11,Chennai Port Hub,South,Road,Apex Cargo,778.8,314.3,403.8,3,3,0,1,None (On Time),0.518,1.285
+SHP-11041,2026-01-28,Bengaluru Hub,South,Road,SwiftHaul Logistics,318.8,302.0,281.17,2,2,0,1,None (On Time),0.882,0.931
+SHP-11042,2026-04-08,Mumbai Hub,South,Road,SwiftHaul Logistics,1257.4,184.6,519.96,4,4,0,1,None (On Time),0.414,2.817
+SHP-11043,2026-08-15,Bengaluru Hub,South,Rail,MetroTrans,1351.7,433.1,425.45,5,5,0,1,None (On Time),0.315,0.982
+SHP-11044,2026-06-07,Chennai Port Hub,East,Air,Vanguard Express,915.6,27.9,1009.89,1,2,1,0,Carrier Capacity Shortage,1.103,36.197
+SHP-11045,2026-06-25,Bengaluru Hub,East,Road,BlueLine Freight,222.7,138.3,181.98,2,2,0,1,None (On Time),0.817,1.316
+SHP-11046,2026-07-11,Mumbai Hub,North,Road,BlueLine Freight,128.7,82.9,128.85,1,1,0,1,None (On Time),1.001,1.554
+SHP-11047,2026-07-11,Mumbai Hub,North,Road,BlueLine Freight,847.2,174.9,418.19,3,3,0,1,None (On Time),0.494,2.391
+SHP-11048,2026-02-19,Mumbai Hub,North,Road,SwiftHaul Logistics,125.0,40.9,114.17,1,2,1,0,Customs / Port Congestion,0.913,2.791
+SHP-11049,2026-06-28,Mumbai Hub,North,Sea,MetroTrans,2475.1,673.3,506.29,12,17,5,0,Route Traffic / Breakdown,0.205,0.752
+SHP-11050,2026-10-02,Chennai Port Hub,West,Rail,SwiftHaul Logistics,665.1,547.2,378.34,3,3,0,1,None (On Time),0.569,0.691
+SHP-11051,2026-10-17,Mumbai Hub,East,Road,Vanguard Express,608.1,334.9,378.69,3,5,2,0,Route Traffic / Breakdown,0.623,1.131
+SHP-11052,2026-04-17,Delhi NCR Hub,Central,Air,BlueLine Freight,1671.3,34.3,1606.68,2,6,4,0,Route Traffic / Breakdown,0.961,46.842
+SHP-11053,2026-09-14,Delhi NCR Hub,East,Rail,BlueLine Freight,734.5,774.9,379.75,3,3,0,1,None (On Time),0.517,0.49
+SHP-11054,2026-05-20,Chennai Port Hub,South,Road,BlueLine Freight,488.0,297.6,294.43,2,5,3,0,Weather Disruption,0.603,0.989
+SHP-11055,2026-10-03,Mumbai Hub,North,Road,SwiftHaul Logistics,271.3,144.7,198.43,2,2,0,1,None (On Time),0.731,1.371
+SHP-11056,2026-04-01,Delhi NCR Hub,West,Road,SwiftHaul Logistics,445.4,166.3,263.99,2,5,3,0,Customs / Port Congestion,0.593,1.587
+SHP-11057,2026-10-04,Mumbai Hub,Central,Road,SwiftHaul Logistics,402.4,44.5,189.74,2,2,0,1,None (On Time),0.472,4.264
+SHP-11058,2026-03-09,Mumbai Hub,South,Road,MetroTrans,935.1,336.0,589.74,3,2,-1,1,None (On Time),0.631,1.755
+SHP-11059,2026-09-03,Bengaluru Hub,South,Rail,BlueLine Freight,681.8,343.8,287.1,3,2,-1,1,None (On Time),0.421,0.835
+SHP-11060,2026-07-20,Kolkata Hub,West,Road,MetroTrans,838.4,145.3,311.93,3,3,0,1,None (On Time),0.372,2.147
+SHP-11061,2026-02-11,Kolkata Hub,South,Road,Vanguard Express,1377.1,124.4,580.01,5,7,2,0,Warehouse Processing Delay,0.421,4.662
+SHP-11062,2026-06-25,Mumbai Hub,North,Road,Apex Cargo,1337.6,374.0,544.84,5,5,0,1,None (On Time),0.407,1.457
+SHP-11063,2026-08-18,Mumbai Hub,Central,Sea,SwiftHaul Logistics,819.9,1933.6,542.26,6,6,0,1,None (On Time),0.661,0.28
+SHP-11064,2026-02-24,Bengaluru Hub,South,Air,BlueLine Freight,1965.9,66.6,2285.96,2,2,0,1,None (On Time),1.163,34.324
+SHP-11065,2026-10-07,Delhi NCR Hub,Central,Road,BlueLine Freight,1079.7,107.1,414.34,4,4,0,1,None (On Time),0.384,3.869
+SHP-11066,2026-07-09,Mumbai Hub,North,Road,Apex Cargo,763.4,129.1,363.27,3,3,0,1,None (On Time),0.476,2.814
+SHP-11067,2026-08-01,Delhi NCR Hub,East,Rail,BlueLine Freight,806.0,274.9,329.5,4,4,0,1,None (On Time),0.409,1.199
+SHP-11068,2026-10-02,Mumbai Hub,East,Road,MetroTrans,186.2,164.0,174.7,1,1,0,1,None (On Time),0.938,1.065
+SHP-11069,2026-05-13,Kolkata Hub,North,Air,SwiftHaul Logistics,2613.1,45.4,2132.1,2,2,0,1,None (On Time),0.816,46.963
+SHP-11070,2026-05-19,Chennai Port Hub,East,Road,Apex Cargo,1056.2,130.0,366.01,4,3,-1,1,None (On Time),0.347,2.815
+SHP-11071,2026-07-20,Delhi NCR Hub,North,Rail,Apex Cargo,1234.7,225.5,411.39,5,8,3,0,Weather Disruption,0.333,1.824
+SHP-11072,2026-02-22,Mumbai Hub,Central,Road,MetroTrans,1199.3,218.6,488.26,4,5,1,0,Route Traffic / Breakdown,0.407,2.234
+SHP-11073,2026-03-31,Mumbai Hub,North,Road,Vanguard Express,1373.0,295.1,557.86,5,5,0,1,None (On Time),0.406,1.89
+SHP-11074,2026-06-23,Mumbai Hub,West,Rail,BlueLine Freight,2046.3,722.2,592.51,6,6,0,1,None (On Time),0.29,0.82
+SHP-11075,2026-10-12,Chennai Port Hub,Central,Rail,Vanguard Express,1883.8,221.9,473.72,6,6,0,1,None (On Time),0.251,2.135
+SHP-11076,2026-10-11,Mumbai Hub,South,Road,Vanguard Express,850.4,94.6,376.06,3,4,1,0,Warehouse Processing Delay,0.442,3.975
+SHP-11077,2026-01-31,Mumbai Hub,South,Road,SwiftHaul Logistics,601.2,427.4,360.41,3,3,0,1,None (On Time),0.599,0.843
+SHP-11078,2026-09-28,Bengaluru Hub,South,Air,BlueLine Freight,1201.9,107.7,1362.06,1,2,1,0,Warehouse Processing Delay,1.133,12.647
+SHP-11079,2026-07-04,Delhi NCR Hub,East,Road,Vanguard Express,716.5,99.6,312.03,3,4,1,0,Route Traffic / Breakdown,0.435,3.133
+SHP-11080,2026-05-01,Chennai Port Hub,North,Road,SwiftHaul Logistics,1082.5,167.5,477.13,4,8,4,0,Customs / Port Congestion,0.441,2.849
+SHP-11081,2026-03-11,Delhi NCR Hub,North,Road,Apex Cargo,1389.2,210.0,550.11,5,9,4,0,Weather Disruption,0.396,2.62
+SHP-11082,2026-06-02,Mumbai Hub,East,Rail,SwiftHaul Logistics,701.0,773.4,398.14,3,3,0,1,None (On Time),0.568,0.515
+SHP-11083,2026-09-22,Chennai Port Hub,West,Rail,SwiftHaul Logistics,1499.4,540.5,498.81,5,6,1,0,Warehouse Processing Delay,0.333,0.923
+SHP-11084,2026-05-19,Delhi NCR Hub,South,Road,SwiftHaul Logistics,417.7,166.3,267.35,2,5,3,0,Weather Disruption,0.64,1.608
+SHP-11085,2026-08-18,Delhi NCR Hub,Central,Road,Vanguard Express,753.6,175.5,398.05,3,7,4,0,Warehouse Processing Delay,0.528,2.268
+SHP-11086,2026-10-22,Delhi NCR Hub,South,Road,SwiftHaul Logistics,838.4,84.7,363.32,3,5,2,0,Weather Disruption,0.433,4.289
+SHP-11087,2026-11-07,Mumbai Hub,North,Road,SwiftHaul Logistics,1039.5,262.6,540.15,4,4,0,1,None (On Time),0.52,2.057
+SHP-11088,2026-02-19,Mumbai Hub,South,Road,SwiftHaul Logistics,1379.2,310.0,707.48,5,5,0,1,None (On Time),0.513,2.282
+SHP-11089,2026-04-24,Chennai Port Hub,South,Air,MetroTrans,1114.2,134.2,1238.88,1,6,5,0,Customs / Port Congestion,1.112,9.232
+SHP-11090,2026-08-26,Delhi NCR Hub,West,Road,SwiftHaul Logistics,587.0,141.3,321.22,3,2,-1,1,None (On Time),0.547,2.273
+SHP-11091,2026-11-05,Mumbai Hub,Central,Rail,Apex Cargo,2082.2,248.1,510.93,6,8,2,0,Route Traffic / Breakdown,0.245,2.059
+SHP-11092,2026-10-10,Mumbai Hub,Central,Rail,Vanguard Express,413.0,647.4,288.44,3,3,0,1,None (On Time),0.698,0.446
+SHP-11093,2026-10-15,Mumbai Hub,Central,Road,SwiftHaul Logistics,955.9,132.7,395.98,4,5,1,0,Weather Disruption,0.414,2.984
+SHP-11094,2026-08-05,Delhi NCR Hub,Central,Rail,Apex Cargo,1210.6,345.9,351.88,4,8,4,0,Weather Disruption,0.291,1.017
+SHP-11095,2026-02-01,Chennai Port Hub,South,Rail,MetroTrans,1098.5,530.1,444.55,4,8,4,0,Weather Disruption,0.405,0.839
+SHP-11096,2026-09-09,Mumbai Hub,South,Rail,SwiftHaul Logistics,1005.7,95.6,297.11,4,5,1,0,Carrier Capacity Shortage,0.295,3.108
+SHP-11097,2026-06-03,Bengaluru Hub,East,Rail,SwiftHaul Logistics,1688.2,643.8,564.82,6,6,0,1,None (On Time),0.335,0.877
+SHP-11098,2026-06-05,Delhi NCR Hub,North,Rail,Apex Cargo,1352.9,386.9,450.86,5,9,4,0,Carrier Capacity Shortage,0.333,1.165
+SHP-11099,2026-09-03,Mumbai Hub,West,Road,Apex Cargo,318.6,177.4,212.6,2,4,2,0,Weather Disruption,0.667,1.198
+SHP-11100,2026-04-02,Mumbai Hub,Central,Air,Apex Cargo,2546.7,13.6,2216.17,2,9,7,0,Warehouse Processing Delay,0.87,162.954
+SHP-11101,2026-07-11,Mumbai Hub,East,Sea,MetroTrans,2855.0,643.2,597.25,13,18,5,0,Customs / Port Congestion,0.209,0.929
+SHP-11102,2026-01-05,Bengaluru Hub,Central,Road,BlueLine Freight,970.5,244.2,528.04,4,4,0,1,None (On Time),0.544,2.162
+SHP-11103,2026-04-27,Bengaluru Hub,East,Sea,Vanguard Express,1755.0,650.5,455.88,9,9,0,1,None (On Time),0.26,0.701
+SHP-11104,2026-02-16,Bengaluru Hub,Central,Road,MetroTrans,538.4,378.8,397.35,2,2,0,1,None (On Time),0.738,1.049
+SHP-11105,2026-09-04,Kolkata Hub,Central,Road,SwiftHaul Logistics,1201.5,92.7,483.95,4,4,0,1,None (On Time),0.403,5.221
+SHP-11106,2026-06-05,Mumbai Hub,Central,Road,BlueLine Freight,528.0,189.1,270.1,2,3,1,0,Weather Disruption,0.512,1.428
+SHP-11107,2026-10-22,Mumbai Hub,West,Sea,Apex Cargo,2561.1,540.0,482.72,12,17,5,0,Customs / Port Congestion,0.188,0.894
+SHP-11108,2026-10-22,Bengaluru Hub,North,Air,Apex Cargo,2187.0,78.1,2115.75,2,3,1,0,Warehouse Processing Delay,0.967,27.09
+SHP-11109,2026-11-15,Delhi NCR Hub,South,Road,BlueLine Freight,1119.4,80.2,407.11,4,3,-1,1,None (On Time),0.364,5.076
+SHP-11110,2026-11-23,Delhi NCR Hub,West,Road,Apex Cargo,1320.9,165.1,577.6,4,4,0,1,None (On Time),0.437,3.498
+SHP-11111,2026-11-20,Chennai Port Hub,West,Rail,Apex Cargo,1537.6,433.4,454.56,5,8,3,0,Carrier Capacity Shortage,0.296,1.049
+SHP-11112,2026-03-11,Mumbai Hub,West,Sea,SwiftHaul Logistics,2448.6,604.2,537.79,12,12,0,1,None (On Time),0.22,0.89
+SHP-11113,2026-09-21,Mumbai Hub,West,Road,Apex Cargo,1214.8,34.4,462.56,4,8,4,0,Weather Disruption,0.381,13.447
+SHP-11114,2026-05-12,Kolkata Hub,West,Rail,SwiftHaul Logistics,941.3,796.2,456.13,4,5,1,0,Warehouse Processing Delay,0.485,0.573
+SHP-11115,2026-02-26,Mumbai Hub,West,Road,Vanguard Express,133.9,262.0,193.88,1,1,0,1,None (On Time),1.448,0.74
+SHP-11116,2026-08-04,Kolkata Hub,South,Road,Apex Cargo,573.1,65.6,270.19,3,2,-1,1,None (On Time),0.471,4.119
+SHP-11117,2026-06-24,Delhi NCR Hub,North,Road,BlueLine Freight,1053.2,362.9,513.65,4,3,-1,1,None (On Time),0.488,1.415
+SHP-11118,2026-10-19,Mumbai Hub,North,Road,SwiftHaul Logistics,238.0,138.2,177.01,2,2,0,1,None (On Time),0.744,1.281
+SHP-11119,2026-03-21,Mumbai Hub,East,Road,Vanguard Express,1258.0,45.1,469.93,4,4,0,1,None (On Time),0.374,10.42
+SHP-11120,2026-02-06,Delhi NCR Hub,West,Air,BlueLine Freight,2126.2,43.1,2145.45,2,2,0,1,None (On Time),1.009,49.778
+SHP-11121,2026-11-11,Chennai Port Hub,North,Road,SwiftHaul Logistics,302.7,279.9,283.51,2,2,0,1,None (On Time),0.937,1.013
+SHP-11122,2026-02-27,Bengaluru Hub,South,Road,BlueLine Freight,931.8,175.8,394.22,3,3,0,1,None (On Time),0.423,2.242
+SHP-11123,2026-08-28,Delhi NCR Hub,West,Road,MetroTrans,936.2,178.2,386.77,3,3,0,1,None (On Time),0.413,2.17
+SHP-11124,2026-09-18,Bengaluru Hub,Central,Rail,SwiftHaul Logistics,2173.0,791.0,709.47,7,7,0,1,None (On Time),0.326,0.897
+SHP-11125,2026-09-16,Chennai Port Hub,South,Road,Vanguard Express,1398.9,330.6,616.76,5,5,0,1,None (On Time),0.441,1.866
+SHP-11126,2026-03-07,Mumbai Hub,East,Road,Apex Cargo,1268.8,50.5,409.34,4,4,0,1,None (On Time),0.323,8.106
+SHP-11127,2026-02-06,Chennai Port Hub,Central,Road,MetroTrans,1308.6,144.7,501.21,4,4,0,1,None (On Time),0.383,3.464
+SHP-11128,2026-11-18,Delhi NCR Hub,West,Air,BlueLine Freight,949.8,65.4,994.86,1,1,0,1,None (On Time),1.047,15.212
+SHP-11129,2026-01-04,Chennai Port Hub,Central,Road,MetroTrans,1212.1,104.3,415.32,4,4,0,1,None (On Time),0.343,3.982
+SHP-11130,2026-09-01,Delhi NCR Hub,South,Rail,Apex Cargo,458.7,872.0,389.09,3,4,1,0,Warehouse Processing Delay,0.848,0.446
+SHP-11131,2026-01-04,Kolkata Hub,South,Road,Apex Cargo,975.6,46.9,349.0,4,9,5,0,Route Traffic / Breakdown,0.358,7.441
+SHP-11132,2026-04-19,Bengaluru Hub,South,Road,BlueLine Freight,788.3,209.5,338.34,3,2,-1,1,None (On Time),0.429,1.615
+SHP-11133,2026-11-26,Mumbai Hub,West,Road,BlueLine Freight,143.8,97.4,138.26,1,1,0,1,None (On Time),0.961,1.42
+SHP-11134,2026-03-05,Mumbai Hub,South,Rail,SwiftHaul Logistics,1122.4,678.8,481.92,4,5,1,0,Weather Disruption,0.429,0.71
+SHP-11135,2026-03-07,Kolkata Hub,South,Air,SwiftHaul Logistics,1408.5,41.5,1625.06,1,1,0,1,None (On Time),1.154,39.158
+SHP-11136,2026-07-27,Mumbai Hub,East,Road,Vanguard Express,573.3,185.7,322.94,3,3,0,1,None (On Time),0.563,1.739
+SHP-11137,2026-10-26,Bengaluru Hub,Central,Air,Vanguard Express,1195.2,151.2,1391.91,1,1,0,1,None (On Time),1.165,9.206
+SHP-11138,2026-10-04,Delhi NCR Hub,North,Road,Vanguard Express,697.4,97.3,305.36,3,3,0,1,None (On Time),0.438,3.138
+SHP-11139,2026-08-21,Delhi NCR Hub,North,Rail,MetroTrans,2068.1,390.0,572.23,6,7,1,0,Route Traffic / Breakdown,0.277,1.467
+SHP-11140,2026-09-10,Bengaluru Hub,East,Sea,BlueLine Freight,1377.3,588.4,344.73,8,8,0,1,None (On Time),0.25,0.586
+SHP-11141,2026-06-04,Chennai Port Hub,North,Sea,MetroTrans,3095.1,508.7,469.4,14,16,2,0,Weather Disruption,0.152,0.923
+SHP-11142,2026-08-06,Mumbai Hub,North,Rail,Vanguard Express,780.9,293.6,319.16,4,4,0,1,None (On Time),0.409,1.087
+SHP-11143,2026-08-04,Bengaluru Hub,East,Road,MetroTrans,1199.7,89.9,410.64,4,4,0,1,None (On Time),0.342,4.568
+SHP-11144,2026-09-14,Bengaluru Hub,East,Road,Apex Cargo,1114.7,97.3,468.95,4,7,3,0,Carrier Capacity Shortage,0.421,4.82
+SHP-11145,2026-02-04,Mumbai Hub,West,Road,BlueLine Freight,871.7,195.4,408.38,3,3,0,1,None (On Time),0.468,2.09
+SHP-11146,2026-09-13,Kolkata Hub,East,Road,Apex Cargo,530.4,313.2,364.23,2,1,-1,1,None (On Time),0.687,1.163
+SHP-11147,2026-03-06,Bengaluru Hub,South,Road,MetroTrans,909.3,349.5,505.17,3,3,0,1,None (On Time),0.556,1.445
+SHP-11148,2026-07-18,Delhi NCR Hub,Central,Road,Apex Cargo,802.0,47.7,314.96,3,3,0,1,None (On Time),0.393,6.603
+SHP-11149,2026-04-30,Chennai Port Hub,East,Road,SwiftHaul Logistics,245.7,96.1,173.91,2,5,3,0,Customs / Port Congestion,0.708,1.81
+SHP-11150,2026-01-28,Mumbai Hub,East,Air,Apex Cargo,1649.1,138.8,1798.29,2,2,0,1,None (On Time),1.09,12.956
+SHP-11151,2026-07-17,Mumbai Hub,West,Rail,SwiftHaul Logistics,2014.1,329.3,456.19,6,13,7,0,Route Traffic / Breakdown,0.226,1.385
+SHP-11152,2026-04-25,Mumbai Hub,South,Sea,BlueLine Freight,1055.0,1199.7,448.79,7,6,-1,1,None (On Time),0.425,0.374
+SHP-11153,2026-08-24,Mumbai Hub,South,Rail,Apex Cargo,640.9,494.3,353.08,3,3,0,1,None (On Time),0.551,0.714
+SHP-11154,2026-03-07,Delhi NCR Hub,West,Sea,Vanguard Express,2721.0,195.0,477.01,13,13,0,1,None (On Time),0.175,2.446
+SHP-11155,2026-09-18,Bengaluru Hub,Central,Sea,SwiftHaul Logistics,3430.1,387.2,520.4,15,15,0,1,None (On Time),0.152,1.344
+SHP-11156,2026-03-05,Delhi NCR Hub,East,Sea,BlueLine Freight,1018.7,752.9,330.21,7,7,0,1,None (On Time),0.324,0.439
+SHP-11157,2026-08-07,Delhi NCR Hub,West,Road,BlueLine Freight,451.9,73.5,255.31,2,2,0,1,None (On Time),0.565,3.474
+SHP-11158,2026-04-23,Bengaluru Hub,South,Road,BlueLine Freight,766.5,140.1,340.92,3,3,0,1,None (On Time),0.445,2.433
+SHP-11159,2026-02-02,Mumbai Hub,North,Air,SwiftHaul Logistics,990.2,53.2,1102.34,1,1,0,1,None (On Time),1.113,20.721
+SHP-11160,2026-04-27,Mumbai Hub,North,Road,Vanguard Express,362.9,210.9,224.9,2,2,0,1,None (On Time),0.62,1.066
+SHP-11161,2026-03-31,Chennai Port Hub,East,Air,Vanguard Express,868.4,48.9,1000.74,1,1,0,1,None (On Time),1.152,20.465
+SHP-11162,2026-10-20,Bengaluru Hub,East,Road,BlueLine Freight,534.3,63.2,225.94,2,3,1,0,Weather Disruption,0.423,3.575
+SHP-11163,2026-09-19,Chennai Port Hub,North,Road,SwiftHaul Logistics,1234.8,113.9,460.37,4,4,0,1,None (On Time),0.373,4.042
+SHP-11164,2026-08-13,Delhi NCR Hub,North,Road,SwiftHaul Logistics,514.5,150.7,271.07,2,1,-1,1,None (On Time),0.527,1.799
+SHP-11165,2026-04-11,Mumbai Hub,South,Sea,Vanguard Express,2000.6,786.5,575.22,10,10,0,1,None (On Time),0.288,0.731
+SHP-11166,2026-11-16,Bengaluru Hub,South,Rail,SwiftHaul Logistics,403.2,281.8,223.2,3,2,-1,1,None (On Time),0.554,0.792
+SHP-11167,2026-09-24,Delhi NCR Hub,North,Sea,BlueLine Freight,2572.9,1000.7,577.8,12,17,5,0,Carrier Capacity Shortage,0.225,0.577
+SHP-11168,2026-04-14,Kolkata Hub,West,Rail,Vanguard Express,825.2,266.1,252.5,4,4,0,1,None (On Time),0.306,0.949
+SHP-11169,2026-08-30,Bengaluru Hub,South,Sea,SwiftHaul Logistics,2530.0,305.1,515.01,12,13,1,0,Customs / Port Congestion,0.204,1.688
+SHP-11170,2026-07-29,Mumbai Hub,North,Road,SwiftHaul Logistics,1034.4,47.1,340.17,4,4,0,1,None (On Time),0.329,7.222
+SHP-11171,2026-06-25,Chennai Port Hub,East,Road,Apex Cargo,635.4,320.0,351.79,3,3,0,1,None (On Time),0.554,1.099
+SHP-11172,2026-06-20,Delhi NCR Hub,South,Sea,Apex Cargo,2702.7,665.4,509.37,13,20,7,0,Weather Disruption,0.188,0.766
+SHP-11173,2026-03-22,Delhi NCR Hub,South,Rail,MetroTrans,1966.4,415.7,520.6,6,8,2,0,Route Traffic / Breakdown,0.265,1.252
+SHP-11174,2026-09-01,Delhi NCR Hub,East,Air,MetroTrans,1777.6,55.7,1773.51,2,2,0,1,None (On Time),0.998,31.84
+SHP-11175,2026-10-27,Mumbai Hub,East,Road,Vanguard Express,653.2,317.4,379.52,3,3,0,1,None (On Time),0.581,1.196
+SHP-11176,2026-09-13,Mumbai Hub,Central,Air,MetroTrans,1332.2,38.7,1424.75,1,1,0,1,None (On Time),1.069,36.815
+SHP-11177,2026-07-18,Mumbai Hub,Central,Rail,SwiftHaul Logistics,2092.4,554.4,607.19,6,5,-1,1,None (On Time),0.29,1.095
+SHP-11178,2026-01-30,Chennai Port Hub,Central,Road,SwiftHaul Logistics,662.0,152.0,333.1,3,3,0,1,None (On Time),0.503,2.191
+SHP-11179,2026-09-18,Mumbai Hub,West,Road,BlueLine Freight,454.6,253.2,316.34,2,7,5,0,Weather Disruption,0.696,1.249
+SHP-11180,2026-04-04,Mumbai Hub,South,Road,SwiftHaul Logistics,196.3,168.8,183.98,2,2,0,1,None (On Time),0.937,1.09
+SHP-11181,2026-07-26,Mumbai Hub,North,Air,SwiftHaul Logistics,2688.7,94.7,2721.79,2,2,0,1,None (On Time),1.012,28.741
+SHP-11182,2026-09-28,Delhi NCR Hub,West,Road,Apex Cargo,1220.3,134.3,464.88,4,4,0,1,None (On Time),0.381,3.462
+SHP-11183,2026-02-20,Mumbai Hub,North,Road,Apex Cargo,667.9,303.2,397.72,3,5,2,0,Warehouse Processing Delay,0.595,1.312
+SHP-11184,2026-09-04,Chennai Port Hub,West,Air,SwiftHaul Logistics,2098.0,70.9,2242.55,2,1,-1,1,None (On Time),1.069,31.63
+SHP-11185,2026-10-12,Bengaluru Hub,South,Rail,BlueLine Freight,572.3,225.5,275.44,3,3,0,1,None (On Time),0.481,1.221
+SHP-11186,2026-05-03,Kolkata Hub,East,Air,Apex Cargo,2748.2,45.0,2593.04,2,2,0,1,None (On Time),0.944,57.623
+SHP-11187,2026-07-04,Bengaluru Hub,East,Air,Apex Cargo,976.2,19.1,1052.98,1,2,1,0,Warehouse Processing Delay,1.079,55.13
+SHP-11188,2026-04-30,Delhi NCR Hub,West,Rail,MetroTrans,1529.0,235.0,429.3,5,5,0,1,None (On Time),0.281,1.827
+SHP-11189,2026-03-18,Mumbai Hub,East,Rail,BlueLine Freight,997.8,230.5,337.36,4,4,0,1,None (On Time),0.338,1.464
+SHP-11190,2026-04-11,Chennai Port Hub,South,Road,BlueLine Freight,684.5,98.7,326.87,3,4,1,0,Route Traffic / Breakdown,0.478,3.312
+SHP-11191,2026-05-12,Chennai Port Hub,North,Air,SwiftHaul Logistics,1182.0,23.2,1202.68,1,2,1,0,Carrier Capacity Shortage,1.017,51.84
+SHP-11192,2026-09-29,Mumbai Hub,North,Air,Vanguard Express,1856.9,31.2,1741.96,2,2,0,1,None (On Time),0.938,55.832
+SHP-11193,2026-11-06,Delhi NCR Hub,West,Sea,Vanguard Express,1525.6,515.5,388.32,9,9,0,1,None (On Time),0.255,0.753
+SHP-11194,2026-07-13,Kolkata Hub,East,Road,MetroTrans,188.5,82.4,120.3,1,1,0,1,None (On Time),0.638,1.46
+SHP-11195,2026-01-31,Bengaluru Hub,East,Air,BlueLine Freight,1648.1,42.6,1560.13,2,4,2,0,Customs / Port Congestion,0.947,36.623
+SHP-11196,2026-10-04,Kolkata Hub,West,Sea,Apex Cargo,1535.4,440.6,354.37,9,10,1,0,Customs / Port Congestion,0.231,0.804
+SHP-11197,2026-08-08,Chennai Port Hub,East,Road,MetroTrans,195.8,45.5,150.58,2,7,5,0,Carrier Capacity Shortage,0.769,3.309
+SHP-11198,2026-11-02,Chennai Port Hub,West,Road,BlueLine Freight,566.7,184.3,286.17,2,5,3,0,Customs / Port Congestion,0.505,1.553
+SHP-11199,2026-02-02,Delhi NCR Hub,South,Road,Vanguard Express,286.9,250.4,253.47,2,2,0,1,None (On Time),0.883,1.012
+SHP-11200,2026-05-12,Mumbai Hub,Central,Air,SwiftHaul Logistics,1484.6,21.4,1549.85,2,2,0,1,None (On Time),1.044,72.423
+SHP-11201,2026-10-15,Delhi NCR Hub,South,Rail,BlueLine Freight,1704.9,645.1,553.06,6,6,0,1,None (On Time),0.324,0.857
+SHP-11202,2026-04-15,Bengaluru Hub,North,Rail,Apex Cargo,1069.0,241.6,322.1,4,8,4,0,Route Traffic / Breakdown,0.301,1.333
+SHP-11203,2026-02-18,Mumbai Hub,North,Road,BlueLine Freight,1284.8,116.4,537.11,4,7,3,0,Warehouse Processing Delay,0.418,4.614
+SHP-11204,2026-01-15,Bengaluru Hub,North,Air,BlueLine Freight,1724.6,9.9,1792.64,2,2,0,1,None (On Time),1.039,181.075
+SHP-11205,2026-06-14,Mumbai Hub,East,Air,MetroTrans,2061.4,67.6,2039.25,2,2,0,1,None (On Time),0.989,30.166
+SHP-11206,2026-11-14,Delhi NCR Hub,North,Sea,Vanguard Express,963.8,274.5,269.83,7,7,0,1,None (On Time),0.28,0.983
+SHP-11207,2026-03-20,Chennai Port Hub,West,Road,BlueLine Freight,778.7,102.6,304.16,3,3,0,1,None (On Time),0.391,2.965
+SHP-11208,2026-01-13,Bengaluru Hub,South,Road,Apex Cargo,1153.3,123.3,560.2,4,3,-1,1,None (On Time),0.486,4.543
+SHP-11209,2026-05-07,Delhi NCR Hub,South,Sea,Apex Cargo,3242.1,1034.9,717.9,15,24,9,0,Warehouse Processing Delay,0.221,0.694
+SHP-11210,2026-06-01,Chennai Port Hub,West,Road,MetroTrans,747.7,97.0,372.75,3,5,2,0,Weather Disruption,0.499,3.843
+SHP-11211,2026-08-22,Mumbai Hub,Central,Air,Apex Cargo,1507.4,60.8,1484.51,2,2,0,1,None (On Time),0.985,24.416
+SHP-11212,2026-10-21,Bengaluru Hub,South,Road,BlueLine Freight,938.4,152.2,337.29,3,2,-1,1,None (On Time),0.359,2.216
+SHP-11213,2026-10-07,Kolkata Hub,West,Road,BlueLine Freight,753.3,30.4,274.42,3,3,0,1,None (On Time),0.364,9.027
+SHP-11214,2026-04-28,Bengaluru Hub,West,Road,SwiftHaul Logistics,684.9,265.1,337.79,3,3,0,1,None (On Time),0.493,1.274
+SHP-11215,2026-04-20,Kolkata Hub,West,Road,Apex Cargo,937.9,242.9,438.44,3,3,0,1,None (On Time),0.467,1.805
+SHP-11216,2026-03-20,Kolkata Hub,North,Rail,SwiftHaul Logistics,1676.5,728.6,514.17,6,5,-1,1,None (On Time),0.307,0.706
+SHP-11217,2026-01-09,Bengaluru Hub,West,Road,Apex Cargo,138.0,251.4,208.58,1,1,0,1,None (On Time),1.511,0.83
+SHP-11218,2026-10-16,Delhi NCR Hub,East,Rail,BlueLine Freight,718.5,383.6,288.27,3,4,1,0,Carrier Capacity Shortage,0.401,0.751
+SHP-11219,2026-11-22,Mumbai Hub,West,Rail,SwiftHaul Logistics,1103.2,256.7,358.41,4,7,3,0,Warehouse Processing Delay,0.325,1.396
+SHP-11220,2026-04-22,Delhi NCR Hub,West,Rail,Apex Cargo,606.8,324.6,307.62,3,2,-1,1,None (On Time),0.507,0.948
+SHP-11221,2026-08-05,Mumbai Hub,West,Rail,Vanguard Express,1682.8,575.7,522.78,6,6,0,1,None (On Time),0.311,0.908
+SHP-11222,2026-03-25,Mumbai Hub,East,Rail,SwiftHaul Logistics,1493.1,408.9,417.64,5,5,0,1,None (On Time),0.28,1.021
+SHP-11223,2026-04-07,Mumbai Hub,North,Road,MetroTrans,391.6,94.7,226.37,2,2,0,1,None (On Time),0.578,2.39
+SHP-11224,2026-02-21,Chennai Port Hub,North,Sea,MetroTrans,3479.3,621.1,630.19,16,16,0,1,None (On Time),0.181,1.015
+SHP-11225,2026-07-17,Mumbai Hub,Central,Road,Vanguard Express,1383.6,351.5,672.58,5,5,0,1,None (On Time),0.486,1.913
+SHP-11226,2026-11-01,Mumbai Hub,Central,Road,BlueLine Freight,935.2,81.1,360.72,3,2,-1,1,None (On Time),0.386,4.448
+SHP-11227,2026-07-16,Bengaluru Hub,West,Road,Apex Cargo,1206.7,100.2,505.6,4,4,0,1,None (On Time),0.419,5.046
+SHP-11228,2026-04-16,Kolkata Hub,South,Road,BlueLine Freight,1037.7,266.3,542.32,4,4,0,1,None (On Time),0.523,2.037
+SHP-11229,2026-03-28,Chennai Port Hub,South,Road,BlueLine Freight,839.4,126.8,318.32,3,2,-1,1,None (On Time),0.379,2.51
+SHP-11230,2026-04-28,Bengaluru Hub,Central,Road,Vanguard Express,1284.8,292.5,656.63,4,4,0,1,None (On Time),0.511,2.245
+SHP-11231,2026-09-11,Kolkata Hub,South,Air,SwiftHaul Logistics,2730.6,17.2,2781.43,2,2,0,1,None (On Time),1.019,161.711
+SHP-11232,2026-04-23,Kolkata Hub,East,Air,MetroTrans,2698.9,66.8,2850.34,2,2,0,1,None (On Time),1.056,42.67
+SHP-11233,2026-05-15,Delhi NCR Hub,West,Road,MetroTrans,199.7,93.9,126.75,2,2,0,1,None (On Time),0.635,1.35
+SHP-11234,2026-10-27,Delhi NCR Hub,North,Sea,BlueLine Freight,3003.5,1011.8,684.45,14,17,3,0,Weather Disruption,0.228,0.676
+SHP-11235,2026-05-19,Bengaluru Hub,South,Road,Apex Cargo,904.7,396.9,560.09,3,6,3,0,Route Traffic / Breakdown,0.619,1.411
+SHP-11236,2026-05-05,Mumbai Hub,South,Road,BlueLine Freight,336.9,351.2,299.33,2,2,0,1,None (On Time),0.888,0.852
+SHP-11237,2026-01-22,Kolkata Hub,South,Road,Apex Cargo,1359.9,259.5,548.72,5,5,0,1,None (On Time),0.404,2.115
+SHP-11238,2026-11-06,Mumbai Hub,South,Rail,Apex Cargo,1029.1,624.3,372.71,4,6,2,0,Route Traffic / Breakdown,0.362,0.597
+SHP-11239,2026-05-11,Kolkata Hub,North,Rail,Vanguard Express,2124.0,247.9,560.21,7,7,0,1,None (On Time),0.264,2.26
+SHP-11240,2026-02-04,Delhi NCR Hub,East,Road,BlueLine Freight,1370.7,327.6,602.34,5,5,0,1,None (On Time),0.439,1.839
+SHP-11241,2026-01-03,Mumbai Hub,Central,Road,MetroTrans,1000.4,163.0,410.69,4,4,0,1,None (On Time),0.411,2.52
+SHP-11242,2026-11-04,Mumbai Hub,East,Air,SwiftHaul Logistics,1373.3,51.0,1374.86,1,7,6,0,Customs / Port Congestion,1.001,26.958
+SHP-11243,2026-06-20,Chennai Port Hub,North,Road,Apex Cargo,934.4,231.7,463.02,3,4,1,0,Customs / Port Congestion,0.496,1.998
+SHP-11244,2026-06-05,Bengaluru Hub,Central,Road,Vanguard Express,626.1,130.2,313.45,3,3,0,1,None (On Time),0.501,2.407
+SHP-11245,2026-04-04,Mumbai Hub,South,Sea,Vanguard Express,1514.6,592.8,372.35,9,8,-1,1,None (On Time),0.246,0.628
+SHP-11246,2026-01-08,Bengaluru Hub,West,Road,Apex Cargo,1158.9,40.1,450.35,4,16,12,0,Route Traffic / Breakdown,0.389,11.231
+SHP-11247,2026-03-29,Bengaluru Hub,South,Air,Vanguard Express,809.5,63.0,1060.53,1,1,0,1,None (On Time),1.31,16.834
+SHP-11248,2026-08-21,Delhi NCR Hub,South,Air,MetroTrans,1279.9,83.3,1386.14,1,1,0,1,None (On Time),1.083,16.64
+SHP-11249,2026-07-28,Mumbai Hub,North,Air,Apex Cargo,2688.4,47.1,2499.61,2,4,2,0,Warehouse Processing Delay,0.93,53.07
+SHP-11250,2026-02-20,Mumbai Hub,East,Road,MetroTrans,404.5,366.7,341.87,2,2,0,1,None (On Time),0.845,0.932
+SHP-11251,2026-11-23,Chennai Port Hub,West,Road,SwiftHaul Logistics,1292.1,209.1,593.48,4,4,0,1,None (On Time),0.459,2.838
+SHP-11252,2026-05-14,Mumbai Hub,Central,Rail,BlueLine Freight,1062.5,760.5,468.11,4,4,0,1,None (On Time),0.441,0.616
+SHP-11253,2026-07-26,Mumbai Hub,East,Road,MetroTrans,767.4,50.0,320.62,3,4,1,0,Carrier Capacity Shortage,0.418,6.412
+SHP-11254,2026-02-22,Delhi NCR Hub,North,Sea,SwiftHaul Logistics,1482.7,524.1,351.91,8,8,0,1,None (On Time),0.237,0.671
+SHP-11255,2026-09-25,Kolkata Hub,Central,Road,Vanguard Express,1242.9,113.9,495.0,4,4,0,1,None (On Time),0.398,4.346
+SHP-11256,2026-01-07,Bengaluru Hub,Central,Road,MetroTrans,960.6,70.4,369.47,4,4,0,1,None (On Time),0.385,5.248
+SHP-11257,2026-08-17,Bengaluru Hub,East,Road,Apex Cargo,1354.3,62.3,437.57,5,13,8,0,Weather Disruption,0.323,7.024
+SHP-11258,2026-02-19,Kolkata Hub,North,Sea,SwiftHaul Logistics,2802.6,645.5,554.95,13,22,9,0,Warehouse Processing Delay,0.198,0.86
+SHP-11259,2026-03-22,Kolkata Hub,North,Road,Apex Cargo,857.2,286.0,396.56,3,3,0,1,None (On Time),0.463,1.387
+SHP-11260,2026-10-19,Chennai Port Hub,Central,Air,MetroTrans,2519.3,35.1,2783.91,2,9,7,0,Route Traffic / Breakdown,1.105,79.314
+SHP-11261,2026-05-02,Bengaluru Hub,West,Road,BlueLine Freight,531.7,220.2,288.39,2,2,0,1,None (On Time),0.542,1.31
+SHP-11262,2026-11-22,Kolkata Hub,East,Sea,Apex Cargo,2749.9,397.4,526.5,13,17,4,0,Customs / Port Congestion,0.191,1.325
+SHP-11263,2026-06-13,Bengaluru Hub,West,Air,BlueLine Freight,2324.9,26.7,2109.32,2,2,0,1,None (On Time),0.907,79.001
+SHP-11264,2026-08-02,Kolkata Hub,Central,Road,BlueLine Freight,137.5,169.1,132.25,1,2,1,0,Carrier Capacity Shortage,0.962,0.782
+SHP-11265,2026-08-13,Mumbai Hub,South,Sea,BlueLine Freight,3118.7,622.2,560.73,14,14,0,1,None (On Time),0.18,0.901
+SHP-11266,2026-01-06,Mumbai Hub,West,Rail,Apex Cargo,1551.9,1085.0,635.67,5,7,2,0,Weather Disruption,0.41,0.586
+SHP-11267,2026-09-07,Chennai Port Hub,South,Rail,Vanguard Express,2117.7,696.8,648.13,7,6,-1,1,None (On Time),0.306,0.93
+SHP-11268,2026-06-09,Bengaluru Hub,South,Rail,SwiftHaul Logistics,908.3,577.2,357.48,4,3,-1,1,None (On Time),0.394,0.619
+SHP-11269,2026-01-01,Mumbai Hub,Central,Road,MetroTrans,191.8,163.2,174.29,2,6,4,0,Warehouse Processing Delay,0.909,1.068
+SHP-11270,2026-02-08,Delhi NCR Hub,Central,Road,Apex Cargo,982.1,28.4,320.9,4,4,0,1,None (On Time),0.327,11.299
+SHP-11271,2026-08-12,Delhi NCR Hub,West,Road,BlueLine Freight,731.3,188.6,364.61,3,2,-1,1,None (On Time),0.499,1.933
+SHP-11272,2026-11-17,Bengaluru Hub,Central,Air,MetroTrans,2282.4,93.2,2431.33,2,1,-1,1,None (On Time),1.065,26.087
+SHP-11273,2026-01-16,Bengaluru Hub,South,Road,MetroTrans,957.8,92.4,384.45,4,4,0,1,None (On Time),0.401,4.161
+SHP-11274,2026-05-29,Bengaluru Hub,West,Air,SwiftHaul Logistics,1876.4,93.7,1799.35,2,2,0,1,None (On Time),0.959,19.203
+SHP-11275,2026-08-22,Chennai Port Hub,North,Road,BlueLine Freight,1380.4,139.0,577.2,5,5,0,1,None (On Time),0.418,4.153
+SHP-11276,2026-04-06,Delhi NCR Hub,Central,Rail,Vanguard Express,780.2,636.2,392.01,4,4,0,1,None (On Time),0.502,0.616
+SHP-11277,2026-06-12,Delhi NCR Hub,East,Rail,SwiftHaul Logistics,1617.0,509.2,520.56,5,6,1,0,Route Traffic / Breakdown,0.322,1.022
+SHP-11278,2026-10-15,Bengaluru Hub,Central,Rail,SwiftHaul Logistics,872.9,196.0,258.2,4,4,0,1,None (On Time),0.296,1.317
+SHP-11279,2026-02-25,Chennai Port Hub,North,Air,SwiftHaul Logistics,994.8,44.7,996.74,1,1,0,1,None (On Time),1.002,22.298
+SHP-11280,2026-10-26,Mumbai Hub,East,Road,BlueLine Freight,979.0,172.5,439.93,4,4,0,1,None (On Time),0.449,2.55
+SHP-11281,2026-05-06,Bengaluru Hub,East,Air,SwiftHaul Logistics,966.2,41.3,946.63,1,1,0,1,None (On Time),0.98,22.921
+SHP-11282,2026-05-05,Delhi NCR Hub,South,Road,SwiftHaul Logistics,203.4,45.2,138.71,2,2,0,1,None (On Time),0.682,3.069
+SHP-11283,2026-11-18,Delhi NCR Hub,East,Air,Apex Cargo,1296.6,28.8,1444.84,1,1,0,1,None (On Time),1.114,50.168
+SHP-11284,2026-07-18,Mumbai Hub,South,Road,SwiftHaul Logistics,216.5,284.3,245.47,2,2,0,1,None (On Time),1.134,0.863
+SHP-11285,2026-08-22,Delhi NCR Hub,West,Rail,Vanguard Express,1231.8,521.0,439.13,5,5,0,1,None (On Time),0.356,0.843
+SHP-11286,2026-02-08,Mumbai Hub,Central,Air,BlueLine Freight,874.5,99.5,1083.64,1,1,0,1,None (On Time),1.239,10.891
+SHP-11287,2026-11-26,Chennai Port Hub,North,Road,BlueLine Freight,720.7,97.3,293.94,3,5,2,0,Weather Disruption,0.408,3.021
+SHP-11288,2026-03-27,Mumbai Hub,Central,Sea,Apex Cargo,947.4,795.5,328.42,7,11,4,0,Route Traffic / Breakdown,0.347,0.413
+SHP-11289,2026-01-11,Mumbai Hub,East,Rail,BlueLine Freight,1715.8,237.9,481.6,6,6,0,1,None (On Time),0.281,2.024
+SHP-11290,2026-10-26,Chennai Port Hub,East,Air,MetroTrans,2430.0,41.4,2240.87,2,1,-1,1,None (On Time),0.922,54.127
+SHP-11291,2026-02-28,Delhi NCR Hub,West,Road,Vanguard Express,589.6,85.2,250.89,3,4,1,0,Route Traffic / Breakdown,0.426,2.945
+SHP-11292,2026-01-07,Mumbai Hub,Central,Rail,MetroTrans,1232.1,390.1,362.49,5,7,2,0,Carrier Capacity Shortage,0.294,0.929
+SHP-11293,2026-05-19,Delhi NCR Hub,Central,Road,SwiftHaul Logistics,1114.8,263.9,560.71,4,4,0,1,None (On Time),0.503,2.125
+SHP-11294,2026-08-04,Chennai Port Hub,West,Air,Apex Cargo,1693.5,47.7,1735.63,2,3,1,0,Carrier Capacity Shortage,1.025,36.386
+SHP-11295,2026-08-14,Mumbai Hub,East,Road,Vanguard Express,456.9,92.2,282.63,2,2,0,1,None (On Time),0.619,3.065
+SHP-11296,2026-06-20,Bengaluru Hub,South,Road,Vanguard Express,554.0,313.0,364.09,2,2,0,1,None (On Time),0.657,1.163
+SHP-11297,2026-01-05,Mumbai Hub,Central,Rail,MetroTrans,941.1,250.5,327.96,4,8,4,0,Route Traffic / Breakdown,0.348,1.309
+SHP-11298,2026-05-07,Delhi NCR Hub,Central,Air,Vanguard Express,1360.7,50.4,1302.26,1,1,0,1,None (On Time),0.957,25.838
+SHP-11299,2026-01-07,Mumbai Hub,East,Road,BlueLine Freight,726.5,262.7,394.24,3,5,2,0,Carrier Capacity Shortage,0.543,1.501
+SHP-11300,2026-08-16,Mumbai Hub,Central,Rail,BlueLine Freight,936.6,234.8,288.3,4,3,-1,1,None (On Time),0.308,1.228
+SHP-11301,2026-04-12,Mumbai Hub,North,Rail,Apex Cargo,2028.4,178.1,432.55,6,6,0,1,None (On Time),0.213,2.429
+SHP-11302,2026-01-14,Mumbai Hub,East,Road,BlueLine Freight,687.2,147.9,324.12,3,2,-1,1,None (On Time),0.472,2.191
+SHP-11303,2026-10-28,Mumbai Hub,Central,Air,Vanguard Express,2080.7,56.9,1918.05,2,2,0,1,None (On Time),0.922,33.709
+SHP-11304,2026-08-14,Delhi NCR Hub,North,Road,SwiftHaul Logistics,607.5,133.0,269.03,3,7,4,0,Route Traffic / Breakdown,0.443,2.023
+SHP-11305,2026-10-05,Mumbai Hub,North,Road,MetroTrans,264.0,130.4,187.42,2,2,0,1,None (On Time),0.71,1.437
+SHP-11306,2026-05-08,Chennai Port Hub,East,Air,MetroTrans,2145.3,64.8,2578.66,2,2,0,1,None (On Time),1.202,39.794
+SHP-11307,2026-01-20,Bengaluru Hub,East,Road,BlueLine Freight,524.7,203.6,333.12,2,2,0,1,None (On Time),0.635,1.636
+SHP-11308,2026-03-06,Delhi NCR Hub,South,Road,Apex Cargo,349.1,98.7,217.54,2,1,-1,1,None (On Time),0.623,2.204
+SHP-11309,2026-05-10,Delhi NCR Hub,South,Road,Apex Cargo,464.7,263.1,340.14,2,4,2,0,Weather Disruption,0.732,1.293
+SHP-11310,2026-10-19,Mumbai Hub,Central,Rail,SwiftHaul Logistics,1743.5,335.8,503.96,6,6,0,1,None (On Time),0.289,1.501
+SHP-11311,2026-02-22,Bengaluru Hub,North,Rail,Vanguard Express,1671.1,292.2,403.75,6,6,0,1,None (On Time),0.242,1.382
+SHP-11312,2026-08-09,Delhi NCR Hub,West,Road,Vanguard Express,445.8,306.6,366.95,2,2,0,1,None (On Time),0.823,1.197
+SHP-11313,2026-09-27,Chennai Port Hub,Central,Air,BlueLine Freight,859.5,45.4,985.92,1,1,0,1,None (On Time),1.147,21.716
+SHP-11314,2026-10-20,Delhi NCR Hub,West,Road,SwiftHaul Logistics,769.4,360.3,469.96,3,3,0,1,None (On Time),0.611,1.304
+SHP-11315,2026-07-21,Kolkata Hub,Central,Air,Apex Cargo,1785.9,29.7,1556.32,2,4,2,0,Weather Disruption,0.871,52.401
+SHP-11316,2026-06-03,Kolkata Hub,South,Sea,MetroTrans,2611.6,887.6,584.82,13,18,5,0,Customs / Port Congestion,0.224,0.659
+SHP-11317,2026-06-03,Chennai Port Hub,Central,Road,SwiftHaul Logistics,1282.3,116.6,508.62,4,4,0,1,None (On Time),0.397,4.362
+SHP-11318,2026-08-13,Bengaluru Hub,East,Road,BlueLine Freight,1196.6,130.3,461.15,4,4,0,1,None (On Time),0.385,3.539
+SHP-11319,2026-10-08,Mumbai Hub,Central,Air,Apex Cargo,2285.9,28.8,2316.94,2,3,1,0,Carrier Capacity Shortage,1.014,80.449
+SHP-11320,2026-05-07,Mumbai Hub,West,Road,Apex Cargo,1025.7,320.7,553.37,4,4,0,1,None (On Time),0.54,1.726
+SHP-11321,2026-02-23,Delhi NCR Hub,North,Sea,SwiftHaul Logistics,2901.3,959.6,567.56,14,16,2,0,Warehouse Processing Delay,0.196,0.591
+SHP-11322,2026-01-28,Mumbai Hub,Central,Road,SwiftHaul Logistics,979.6,184.2,416.47,4,3,-1,1,None (On Time),0.425,2.261
+SHP-11323,2026-06-24,Chennai Port Hub,East,Air,SwiftHaul Logistics,1262.3,10.5,1153.15,1,4,3,0,Carrier Capacity Shortage,0.914,109.824
+SHP-11324,2026-08-25,Bengaluru Hub,East,Air,Vanguard Express,927.9,47.1,1057.43,1,1,0,1,None (On Time),1.14,22.451
+SHP-11325,2026-04-28,Chennai Port Hub,North,Road,MetroTrans,126.9,72.7,112.78,1,1,0,1,None (On Time),0.889,1.551
+SHP-11326,2026-03-04,Mumbai Hub,East,Road,BlueLine Freight,1352.4,336.1,571.43,5,5,0,1,None (On Time),0.423,1.7
+SHP-11327,2026-01-10,Mumbai Hub,Central,Air,MetroTrans,1912.8,80.6,1961.75,2,2,0,1,None (On Time),1.026,24.339
+SHP-11328,2026-10-26,Mumbai Hub,South,Sea,SwiftHaul Logistics,3409.5,732.7,655.48,15,27,12,0,Warehouse Processing Delay,0.192,0.895
+SHP-11329,2026-10-14,Kolkata Hub,Central,Air,Apex Cargo,1651.9,52.0,1605.11,2,4,2,0,Weather Disruption,0.972,30.868
+SHP-11330,2026-02-21,Kolkata Hub,North,Air,MetroTrans,1846.7,86.0,1923.86,2,2,0,1,None (On Time),1.042,22.37
+SHP-11331,2026-10-19,Bengaluru Hub,Central,Rail,SwiftHaul Logistics,1477.0,1281.0,592.66,5,8,3,0,Warehouse Processing Delay,0.401,0.463
+SHP-11332,2026-03-05,Delhi NCR Hub,South,Air,SwiftHaul Logistics,865.0,40.9,981.97,1,1,0,1,None (On Time),1.135,24.009
+SHP-11333,2026-11-15,Mumbai Hub,South,Road,Vanguard Express,546.4,113.9,284.99,2,2,0,1,None (On Time),0.522,2.502
+SHP-11334,2026-01-06,Delhi NCR Hub,South,Air,BlueLine Freight,1111.8,28.8,1149.08,1,4,3,0,Carrier Capacity Shortage,1.034,39.899
+SHP-11335,2026-11-08,Mumbai Hub,South,Rail,SwiftHaul Logistics,1033.4,207.3,263.19,4,3,-1,1,None (On Time),0.255,1.27
+SHP-11336,2026-08-08,Mumbai Hub,Central,Air,SwiftHaul Logistics,2791.0,173.8,2735.17,2,2,0,1,None (On Time),0.98,15.737
+SHP-11337,2026-04-08,Mumbai Hub,Central,Rail,SwiftHaul Logistics,2008.1,272.9,510.85,6,6,0,1,None (On Time),0.254,1.872
+SHP-11338,2026-07-01,Bengaluru Hub,East,Road,Apex Cargo,148.4,193.3,173.48,1,1,0,1,None (On Time),1.169,0.897
+SHP-11339,2026-02-27,Delhi NCR Hub,West,Rail,BlueLine Freight,581.1,270.9,266.12,3,3,0,1,None (On Time),0.458,0.982
+SHP-11340,2026-03-14,Delhi NCR Hub,Central,Rail,Apex Cargo,1941.6,414.2,507.62,6,9,3,0,Route Traffic / Breakdown,0.261,1.226
+SHP-11341,2026-03-25,Mumbai Hub,West,Road,MetroTrans,1013.9,257.1,468.82,4,8,4,0,Route Traffic / Breakdown,0.462,1.823
+SHP-11342,2026-10-22,Delhi NCR Hub,Central,Rail,BlueLine Freight,2111.1,344.0,563.35,6,6,0,1,None (On Time),0.267,1.638
+SHP-11343,2026-06-11,Chennai Port Hub,Central,Rail,SwiftHaul Logistics,449.2,702.7,347.26,3,2,-1,1,None (On Time),0.773,0.494
+SHP-11344,2026-04-29,Mumbai Hub,Central,Sea,SwiftHaul Logistics,3481.7,374.9,500.58,16,20,4,0,Warehouse Processing Delay,0.144,1.335
+SHP-11345,2026-11-14,Delhi NCR Hub,East,Rail,SwiftHaul Logistics,1200.5,179.4,360.17,4,4,0,1,None (On Time),0.3,2.008
+SHP-11346,2026-01-08,Delhi NCR Hub,East,Road,Vanguard Express,478.7,140.2,273.97,2,2,0,1,None (On Time),0.572,1.954
+SHP-11347,2026-08-09,Kolkata Hub,North,Air,SwiftHaul Logistics,2615.3,61.5,2451.47,2,2,0,1,None (On Time),0.937,39.861
+SHP-11348,2026-08-06,Delhi NCR Hub,East,Sea,SwiftHaul Logistics,1757.7,1159.1,518.63,9,10,1,0,Weather Disruption,0.295,0.447
+SHP-11349,2026-05-08,Kolkata Hub,West,Rail,MetroTrans,633.5,533.2,329.77,3,5,2,0,Weather Disruption,0.521,0.618
+SHP-11350,2026-02-04,Chennai Port Hub,South,Road,BlueLine Freight,1073.3,340.1,583.82,4,4,0,1,None (On Time),0.544,1.717
+SHP-11351,2026-10-15,Chennai Port Hub,Central,Road,BlueLine Freight,1178.3,69.7,465.84,4,3,-1,1,None (On Time),0.395,6.684
+SHP-11352,2026-06-02,Chennai Port Hub,West,Rail,SwiftHaul Logistics,1089.3,482.8,396.7,4,4,0,1,None (On Time),0.364,0.822
+SHP-11353,2026-05-27,Mumbai Hub,Central,Road,Apex Cargo,857.8,343.3,522.33,3,3,0,1,None (On Time),0.609,1.521
+SHP-11354,2026-05-04,Bengaluru Hub,West,Rail,BlueLine Freight,812.0,247.7,275.8,4,4,0,1,None (On Time),0.34,1.113
+SHP-11355,2026-01-23,Chennai Port Hub,West,Rail,MetroTrans,1785.1,291.8,456.25,6,6,0,1,None (On Time),0.256,1.564
+SHP-11356,2026-09-30,Mumbai Hub,East,Sea,BlueLine Freight,977.3,505.9,326.49,7,8,1,0,Warehouse Processing Delay,0.334,0.645
+SHP-11357,2026-07-19,Kolkata Hub,West,Rail,SwiftHaul Logistics,1232.4,157.1,334.18,5,5,0,1,None (On Time),0.271,2.127
+SHP-11358,2026-03-25,Bengaluru Hub,Central,Rail,MetroTrans,927.0,431.0,371.69,4,3,-1,1,None (On Time),0.401,0.862
+SHP-11359,2026-01-13,Bengaluru Hub,West,Road,Apex Cargo,1289.0,192.2,475.06,4,4,0,1,None (On Time),0.369,2.472
+SHP-11360,2026-02-09,Mumbai Hub,North,Air,BlueLine Freight,2747.9,87.0,2719.42,2,2,0,1,None (On Time),0.99,31.258
+SHP-11361,2026-05-04,Delhi NCR Hub,North,Rail,SwiftHaul Logistics,1074.1,223.3,326.84,4,4,0,1,None (On Time),0.304,1.464
+SHP-11362,2026-05-29,Bengaluru Hub,North,Rail,Apex Cargo,626.5,428.2,342.62,3,3,0,1,None (On Time),0.547,0.8
+SHP-11363,2026-04-21,Delhi NCR Hub,Central,Road,MetroTrans,1206.1,88.7,458.76,4,3,-1,1,None (On Time),0.38,5.172
+SHP-11364,2026-05-01,Bengaluru Hub,East,Rail,BlueLine Freight,1971.7,554.7,517.95,6,6,0,1,None (On Time),0.263,0.934
+SHP-11365,2026-04-02,Delhi NCR Hub,North,Road,MetroTrans,1309.8,287.0,570.05,4,4,0,1,None (On Time),0.435,1.986
+SHP-11366,2026-06-30,Bengaluru Hub,South,Rail,BlueLine Freight,906.1,571.4,368.9,4,4,0,1,None (On Time),0.407,0.646
+SHP-11367,2026-08-16,Bengaluru Hub,East,Air,BlueLine Freight,1688.9,31.8,1703.14,2,5,3,0,Weather Disruption,1.008,53.558
+SHP-11368,2026-03-19,Delhi NCR Hub,West,Rail,SwiftHaul Logistics,437.0,383.1,250.45,3,6,3,0,Route Traffic / Breakdown,0.573,0.654
+SHP-11369,2026-04-04,Bengaluru Hub,North,Rail,Apex Cargo,1631.3,392.3,466.2,5,5,0,1,None (On Time),0.286,1.188
+SHP-11370,2026-08-30,Chennai Port Hub,West,Road,SwiftHaul Logistics,334.6,119.8,180.09,2,3,1,0,Warehouse Processing Delay,0.538,1.503
+SHP-11371,2026-05-30,Chennai Port Hub,East,Rail,Vanguard Express,1566.8,564.9,571.65,5,7,2,0,Route Traffic / Breakdown,0.365,1.012
+SHP-11372,2026-02-25,Bengaluru Hub,South,Road,SwiftHaul Logistics,1390.9,294.2,666.69,5,4,-1,1,None (On Time),0.479,2.266
+SHP-11373,2026-11-26,Delhi NCR Hub,East,Rail,Apex Cargo,1293.3,282.9,358.25,5,5,0,1,None (On Time),0.277,1.266
+SHP-11374,2026-07-22,Mumbai Hub,Central,Road,Apex Cargo,1005.2,176.3,475.25,4,4,0,1,None (On Time),0.473,2.696
+SHP-11375,2026-01-10,Mumbai Hub,West,Sea,BlueLine Freight,1815.5,1012.0,515.7,10,10,0,1,None (On Time),0.284,0.51
+SHP-11376,2026-02-25,Chennai Port Hub,North,Rail,Vanguard Express,1880.2,245.0,490.87,6,5,-1,1,None (On Time),0.261,2.004
+SHP-11377,2026-10-20,Bengaluru Hub,Central,Rail,BlueLine Freight,1604.0,614.1,515.04,5,5,0,1,None (On Time),0.321,0.839
+SHP-11378,2026-04-04,Kolkata Hub,Central,Road,BlueLine Freight,642.8,53.6,270.36,3,3,0,1,None (On Time),0.421,5.044
+SHP-11379,2026-04-20,Chennai Port Hub,North,Road,MetroTrans,1055.6,157.8,480.82,4,8,4,0,Warehouse Processing Delay,0.455,3.047
+SHP-11380,2026-06-20,Kolkata Hub,West,Sea,BlueLine Freight,1067.4,477.9,336.8,7,11,4,0,Customs / Port Congestion,0.316,0.705
+SHP-11381,2026-04-24,Chennai Port Hub,North,Road,MetroTrans,1094.2,149.1,510.01,4,4,0,1,None (On Time),0.466,3.421
+SHP-11382,2026-07-18,Chennai Port Hub,Central,Road,SwiftHaul Logistics,226.4,150.5,165.28,2,2,0,1,None (On Time),0.73,1.098
+SHP-11383,2026-09-07,Bengaluru Hub,Central,Sea,SwiftHaul Logistics,2966.6,642.2,592.54,14,16,2,0,Carrier Capacity Shortage,0.2,0.923
+SHP-11384,2026-05-20,Mumbai Hub,North,Road,BlueLine Freight,1123.6,44.6,450.9,4,5,1,0,Weather Disruption,0.401,10.11
+SHP-11385,2026-01-15,Chennai Port Hub,North,Rail,SwiftHaul Logistics,408.1,792.1,374.25,3,3,0,1,None (On Time),0.917,0.472
+SHP-11386,2026-01-25,Mumbai Hub,South,Road,Vanguard Express,318.8,241.1,269.11,2,2,0,1,None (On Time),0.844,1.116
+SHP-11387,2026-07-18,Mumbai Hub,North,Rail,Vanguard Express,1116.5,398.5,387.13,4,3,-1,1,None (On Time),0.347,0.971
+SHP-11388,2026-06-29,Chennai Port Hub,East,Road,SwiftHaul Logistics,1388.9,57.3,505.69,5,5,0,1,None (On Time),0.364,8.825
+SHP-11389,2026-09-09,Kolkata Hub,North,Road,Vanguard Express,1154.1,463.0,579.03,4,4,0,1,None (On Time),0.502,1.251
+SHP-11390,2026-07-03,Mumbai Hub,North,Road,MetroTrans,569.4,131.7,290.61,2,3,1,0,Carrier Capacity Shortage,0.51,2.207
+SHP-11391,2026-10-26,Mumbai Hub,East,Air,SwiftHaul Logistics,2412.0,58.7,2191.18,2,2,0,1,None (On Time),0.908,37.328
+SHP-11392,2026-05-04,Delhi NCR Hub,West,Road,MetroTrans,1322.0,48.5,476.02,4,4,0,1,None (On Time),0.36,9.815
+SHP-11393,2026-05-08,Delhi NCR Hub,North,Sea,BlueLine Freight,3135.5,1453.2,701.53,14,14,0,1,None (On Time),0.224,0.483
+SHP-11394,2026-09-24,Chennai Port Hub,North,Air,MetroTrans,1055.8,83.4,1406.47,1,1,0,1,None (On Time),1.332,16.864
+SHP-11395,2026-02-17,Mumbai Hub,North,Road,SwiftHaul Logistics,935.1,186.6,380.67,3,3,0,1,None (On Time),0.407,2.04
+SHP-11396,2026-02-02,Mumbai Hub,West,Sea,Apex Cargo,2043.5,1035.7,489.86,10,12,2,0,Customs / Port Congestion,0.24,0.473
+SHP-11397,2026-02-06,Chennai Port Hub,North,Air,MetroTrans,2411.8,22.3,2075.53,2,3,1,0,Warehouse Processing Delay,0.861,93.073
+SHP-11398,2026-09-21,Mumbai Hub,West,Road,BlueLine Freight,472.2,390.6,382.49,2,5,3,0,Route Traffic / Breakdown,0.81,0.979
+SHP-11399,2026-03-30,Kolkata Hub,South,Air,Apex Cargo,629.3,29.1,772.76,1,1,0,1,None (On Time),1.228,26.555
+SHP-11400,2026-03-30,Chennai Port Hub,South,Sea,SwiftHaul Logistics,1326.7,271.4,320.4,8,8,0,1,None (On Time),0.242,1.181
+SHP-11401,2026-07-12,Bengaluru Hub,West,Road,SwiftHaul Logistics,1048.7,82.9,404.92,4,4,0,1,None (On Time),0.386,4.884
+SHP-11402,2026-10-29,Chennai Port Hub,East,Sea,BlueLine Freight,2923.9,766.7,589.77,14,16,2,0,Weather Disruption,0.202,0.769
+SHP-11403,2026-04-21,Chennai Port Hub,Central,Road,SwiftHaul Logistics,1046.4,158.6,445.6,4,4,0,1,None (On Time),0.426,2.81
+SHP-11404,2026-01-10,Chennai Port Hub,East,Road,MetroTrans,548.7,166.6,291.25,2,9,7,0,Customs / Port Congestion,0.531,1.748
+SHP-11405,2026-09-02,Chennai Port Hub,Central,Road,BlueLine Freight,506.5,324.5,405.31,2,5,3,0,Customs / Port Congestion,0.8,1.249
+SHP-11406,2026-06-08,Mumbai Hub,West,Rail,BlueLine Freight,2185.8,318.1,522.75,7,6,-1,1,None (On Time),0.239,1.643
+SHP-11407,2026-10-25,Chennai Port Hub,West,Sea,BlueLine Freight,3426.4,1105.7,720.78,15,15,0,1,None (On Time),0.21,0.652
+SHP-11408,2026-08-04,Kolkata Hub,North,Road,Vanguard Express,576.7,56.5,247.88,3,3,0,1,None (On Time),0.43,4.387
+SHP-11409,2026-09-08,Bengaluru Hub,North,Air,Vanguard Express,2240.1,68.8,2099.11,2,2,0,1,None (On Time),0.937,30.51
+SHP-11410,2026-02-15,Delhi NCR Hub,East,Rail,MetroTrans,1131.1,362.0,415.47,4,4,0,1,None (On Time),0.367,1.148
+SHP-11411,2026-07-08,Chennai Port Hub,West,Road,BlueLine Freight,390.4,270.0,306.88,2,2,0,1,None (On Time),0.786,1.137
+SHP-11412,2026-05-25,Chennai Port Hub,North,Rail,BlueLine Freight,1458.3,531.3,397.55,5,7,2,0,Warehouse Processing Delay,0.273,0.748
+SHP-11413,2026-06-02,Mumbai Hub,South,Rail,BlueLine Freight,1205.2,235.1,367.11,4,3,-1,1,None (On Time),0.305,1.562
+SHP-11414,2026-02-24,Kolkata Hub,North,Road,MetroTrans,467.3,129.4,283.59,2,3,1,0,Warehouse Processing Delay,0.607,2.192
+SHP-11415,2026-07-07,Chennai Port Hub,Central,Road,Apex Cargo,1081.6,194.3,413.95,4,5,1,0,Carrier Capacity Shortage,0.383,2.13
+SHP-11416,2026-10-12,Delhi NCR Hub,North,Rail,BlueLine Freight,904.8,179.8,300.07,4,4,0,1,None (On Time),0.332,1.669
+SHP-11417,2026-09-19,Chennai Port Hub,West,Rail,SwiftHaul Logistics,1545.5,198.1,338.11,5,5,0,1,None (On Time),0.219,1.707
+SHP-11418,2026-04-08,Delhi NCR Hub,North,Road,Apex Cargo,375.8,109.9,193.9,2,5,3,0,Route Traffic / Breakdown,0.516,1.764
+SHP-11419,2026-05-16,Mumbai Hub,Central,Rail,SwiftHaul Logistics,1165.4,554.9,452.42,4,3,-1,1,None (On Time),0.388,0.815
+SHP-11420,2026-07-25,Bengaluru Hub,North,Road,BlueLine Freight,1263.4,170.6,583.78,4,4,0,1,None (On Time),0.462,3.422
+SHP-11421,2026-10-21,Delhi NCR Hub,West,Road,SwiftHaul Logistics,1163.3,291.2,474.95,4,4,0,1,None (On Time),0.408,1.631
+SHP-11422,2026-08-28,Chennai Port Hub,South,Sea,Apex Cargo,1316.4,682.2,388.15,8,10,2,0,Weather Disruption,0.295,0.569
+SHP-11423,2026-09-29,Mumbai Hub,Central,Air,Apex Cargo,787.8,70.2,1009.88,1,1,0,1,None (On Time),1.282,14.386
+SHP-11424,2026-01-23,Delhi NCR Hub,East,Rail,BlueLine Freight,1904.0,247.0,486.32,6,5,-1,1,None (On Time),0.255,1.969
+SHP-11425,2026-04-29,Delhi NCR Hub,Central,Air,Vanguard Express,1064.3,43.4,1231.93,1,1,0,1,None (On Time),1.158,28.385
+SHP-11426,2026-06-11,Delhi NCR Hub,Central,Road,Vanguard Express,898.6,82.8,349.86,3,3,0,1,None (On Time),0.389,4.225
+SHP-11427,2026-04-29,Kolkata Hub,North,Road,Apex Cargo,723.5,166.7,345.91,3,3,0,1,None (On Time),0.478,2.075
+SHP-11428,2026-02-10,Kolkata Hub,East,Air,Apex Cargo,2096.1,104.4,2370.34,2,6,4,0,Weather Disruption,1.131,22.704
+SHP-11429,2026-03-23,Delhi NCR Hub,South,Sea,SwiftHaul Logistics,2308.9,474.7,446.49,11,12,1,0,Customs / Port Congestion,0.193,0.941
+SHP-11430,2026-01-21,Delhi NCR Hub,East,Road,Vanguard Express,1080.8,117.2,438.6,4,4,0,1,None (On Time),0.406,3.742
+SHP-11431,2026-08-28,Bengaluru Hub,South,Air,MetroTrans,2768.7,46.6,2440.73,2,2,0,1,None (On Time),0.882,52.376
+SHP-11432,2026-03-09,Delhi NCR Hub,North,Road,BlueLine Freight,1031.1,220.2,507.73,4,6,2,0,Carrier Capacity Shortage,0.492,2.306
+SHP-11433,2026-07-06,Kolkata Hub,South,Sea,BlueLine Freight,2791.8,431.6,532.28,13,13,0,1,None (On Time),0.191,1.233
+SHP-11434,2026-06-19,Chennai Port Hub,East,Rail,Apex Cargo,1059.1,221.1,348.08,4,6,2,0,Carrier Capacity Shortage,0.329,1.574
+SHP-11435,2026-05-02,Mumbai Hub,North,Rail,Vanguard Express,1348.7,335.9,400.38,5,5,0,1,None (On Time),0.297,1.192
+SHP-11436,2026-10-31,Kolkata Hub,South,Road,BlueLine Freight,1324.4,195.9,529.55,4,5,1,0,Route Traffic / Breakdown,0.4,2.703
+SHP-11437,2026-09-26,Mumbai Hub,South,Sea,SwiftHaul Logistics,3002.0,382.3,545.4,14,13,-1,1,None (On Time),0.182,1.427
+SHP-11438,2026-10-22,Chennai Port Hub,South,Road,Apex Cargo,813.9,127.9,372.2,3,8,5,0,Route Traffic / Breakdown,0.457,2.91
+SHP-11439,2026-05-28,Chennai Port Hub,East,Road,SwiftHaul Logistics,490.7,77.8,248.05,2,4,2,0,Customs / Port Congestion,0.506,3.188
+SHP-11440,2026-07-15,Mumbai Hub,West,Rail,Apex Cargo,415.8,315.5,228.05,3,3,0,1,None (On Time),0.548,0.723
+SHP-11441,2026-09-07,Mumbai Hub,Central,Rail,Apex Cargo,1436.6,501.0,473.95,5,8,3,0,Route Traffic / Breakdown,0.33,0.946
+SHP-11442,2026-11-13,Delhi NCR Hub,East,Rail,BlueLine Freight,1336.4,205.9,443.56,5,8,3,0,Weather Disruption,0.332,2.154
+SHP-11443,2026-04-24,Bengaluru Hub,East,Road,BlueLine Freight,634.9,259.3,323.26,3,4,1,0,Warehouse Processing Delay,0.509,1.247
+SHP-11444,2026-11-13,Kolkata Hub,West,Sea,BlueLine Freight,814.7,532.0,310.74,6,5,-1,1,None (On Time),0.381,0.584
+SHP-11445,2026-05-16,Bengaluru Hub,West,Road,Vanguard Express,518.9,358.1,366.13,2,2,0,1,None (On Time),0.706,1.022
+SHP-11446,2026-08-19,Delhi NCR Hub,East,Air,Apex Cargo,1151.1,126.9,1283.34,1,3,2,0,Warehouse Processing Delay,1.115,10.113
+SHP-11447,2026-01-25,Chennai Port Hub,South,Rail,SwiftHaul Logistics,1768.0,631.1,524.65,6,7,1,0,Customs / Port Congestion,0.297,0.831
+SHP-11448,2026-09-29,Delhi NCR Hub,Central,Road,Apex Cargo,1364.2,199.6,524.37,5,5,0,1,None (On Time),0.384,2.627
+SHP-11449,2026-03-11,Mumbai Hub,West,Sea,SwiftHaul Logistics,1938.8,445.7,450.21,10,10,0,1,None (On Time),0.232,1.01
+SHP-11450,2026-02-16,Bengaluru Hub,East,Rail,SwiftHaul Logistics,1908.7,344.1,537.99,6,6,0,1,None (On Time),0.282,1.563
+SHP-11451,2026-06-26,Kolkata Hub,East,Road,Apex Cargo,442.9,126.6,274.31,2,9,7,0,Route Traffic / Breakdown,0.619,2.167
+SHP-11452,2026-06-10,Chennai Port Hub,South,Air,MetroTrans,912.3,38.5,972.08,1,1,0,1,None (On Time),1.066,25.249
+SHP-11453,2026-02-19,Delhi NCR Hub,East,Road,MetroTrans,1016.1,341.8,552.87,4,4,0,1,None (On Time),0.544,1.618
+SHP-11454,2026-10-08,Chennai Port Hub,South,Air,Apex Cargo,1473.2,53.7,1684.18,2,7,5,0,Carrier Capacity Shortage,1.143,31.363
+SHP-11455,2026-09-12,Mumbai Hub,South,Road,SwiftHaul Logistics,364.4,152.6,225.87,2,3,1,0,Route Traffic / Breakdown,0.62,1.48
+SHP-11456,2026-03-19,Kolkata Hub,East,Air,SwiftHaul Logistics,2463.5,47.4,2080.61,2,2,0,1,None (On Time),0.845,43.895
+SHP-11457,2026-06-21,Mumbai Hub,North,Sea,Apex Cargo,1885.6,671.3,344.98,10,19,9,0,Customs / Port Congestion,0.183,0.514
+SHP-11458,2026-10-19,Bengaluru Hub,Central,Road,Vanguard Express,1104.9,242.0,503.62,4,4,0,1,None (On Time),0.456,2.081
+SHP-11459,2026-05-28,Mumbai Hub,North,Road,BlueLine Freight,903.6,104.5,391.45,3,7,4,0,Carrier Capacity Shortage,0.433,3.746
+SHP-11460,2026-09-16,Kolkata Hub,Central,Air,Vanguard Express,1381.4,42.9,1343.38,1,1,0,1,None (On Time),0.972,31.314
+SHP-11461,2026-08-04,Chennai Port Hub,South,Rail,Vanguard Express,1851.5,463.0,535.8,6,6,0,1,None (On Time),0.289,1.157
+SHP-11462,2026-03-01,Kolkata Hub,West,Air,Apex Cargo,2276.7,45.1,2388.15,2,1,-1,1,None (On Time),1.049,52.952
+SHP-11463,2026-03-17,Chennai Port Hub,South,Road,Apex Cargo,231.5,83.1,176.99,2,2,0,1,None (On Time),0.765,2.13
+SHP-11464,2026-10-08,Delhi NCR Hub,Central,Road,Vanguard Express,1089.9,198.1,481.27,4,4,0,1,None (On Time),0.442,2.429
+SHP-11465,2026-09-18,Bengaluru Hub,West,Rail,BlueLine Freight,2137.3,258.1,489.75,7,7,0,1,None (On Time),0.229,1.898
+SHP-11466,2026-03-30,Delhi NCR Hub,North,Sea,Vanguard Express,3252.1,1258.3,660.46,15,15,0,1,None (On Time),0.203,0.525
+SHP-11467,2026-10-04,Mumbai Hub,Central,Road,SwiftHaul Logistics,1311.2,213.5,578.79,4,4,0,1,None (On Time),0.441,2.711
+SHP-11468,2026-02-09,Bengaluru Hub,East,Air,SwiftHaul Logistics,1811.1,29.2,1683.81,2,2,0,1,None (On Time),0.93,57.665
+SHP-11469,2026-05-08,Bengaluru Hub,East,Road,Vanguard Express,1304.0,134.5,504.53,4,4,0,1,None (On Time),0.387,3.751
+SHP-11470,2026-03-06,Mumbai Hub,Central,Air,BlueLine Freight,1660.2,212.0,1954.74,2,2,0,1,None (On Time),1.177,9.22
+SHP-11471,2026-05-28,Mumbai Hub,East,Rail,Apex Cargo,2174.8,351.7,580.84,7,8,1,0,Carrier Capacity Shortage,0.267,1.652
+SHP-11472,2026-02-16,Kolkata Hub,West,Road,SwiftHaul Logistics,1259.9,204.2,530.49,4,4,0,1,None (On Time),0.421,2.598
+SHP-11473,2026-06-09,Chennai Port Hub,West,Road,BlueLine Freight,483.2,331.4,327.23,2,2,0,1,None (On Time),0.677,0.987
+SHP-11474,2026-02-13,Delhi NCR Hub,Central,Road,BlueLine Freight,1396.4,241.3,600.01,5,5,0,1,None (On Time),0.43,2.487
+SHP-11475,2026-05-02,Mumbai Hub,East,Rail,SwiftHaul Logistics,1455.2,660.9,414.91,5,8,3,0,Carrier Capacity Shortage,0.285,0.628
+SHP-11476,2026-11-04,Delhi NCR Hub,North,Rail,BlueLine Freight,896.7,416.4,292.59,4,10,6,0,Route Traffic / Breakdown,0.326,0.703
+SHP-11477,2026-08-16,Mumbai Hub,South,Air,Vanguard Express,1072.1,23.2,1178.71,1,1,0,1,None (On Time),1.099,50.806
+SHP-11478,2026-10-20,Bengaluru Hub,West,Air,SwiftHaul Logistics,1860.6,46.5,1892.03,2,7,5,0,Weather Disruption,1.017,40.689
+SHP-11479,2026-07-30,Delhi NCR Hub,North,Rail,Apex Cargo,627.9,881.4,443.8,3,3,0,1,None (On Time),0.707,0.504
+SHP-11480,2026-11-15,Mumbai Hub,North,Rail,SwiftHaul Logistics,1800.0,644.0,574.13,6,6,0,1,None (On Time),0.319,0.892
+SHP-11481,2026-02-03,Bengaluru Hub,East,Road,Vanguard Express,889.1,116.4,334.41,3,3,0,1,None (On Time),0.376,2.873
+SHP-11482,2026-10-18,Delhi NCR Hub,West,Road,SwiftHaul Logistics,233.8,230.9,209.96,2,9,7,0,Carrier Capacity Shortage,0.898,0.909
+SHP-11483,2026-11-03,Mumbai Hub,West,Road,SwiftHaul Logistics,739.3,226.9,397.71,3,2,-1,1,None (On Time),0.538,1.753
+SHP-11484,2026-06-14,Delhi NCR Hub,North,Road,SwiftHaul Logistics,1041.6,80.3,409.19,4,4,0,1,None (On Time),0.393,5.096
+SHP-11485,2026-10-10,Mumbai Hub,Central,Sea,Vanguard Express,2585.0,432.9,492.31,12,12,0,1,None (On Time),0.19,1.137
+SHP-11486,2026-02-10,Mumbai Hub,North,Road,Apex Cargo,479.9,210.5,328.03,2,5,3,0,Warehouse Processing Delay,0.684,1.558
+SHP-11487,2026-04-12,Chennai Port Hub,Central,Rail,Vanguard Express,983.4,160.7,285.11,4,3,-1,1,None (On Time),0.29,1.774
+SHP-11488,2026-11-04,Mumbai Hub,West,Rail,SwiftHaul Logistics,1343.7,312.1,400.14,5,5,0,1,None (On Time),0.298,1.282
+SHP-11489,2026-07-30,Chennai Port Hub,South,Rail,Apex Cargo,1251.9,238.4,371.17,5,10,5,0,Weather Disruption,0.296,1.557
+SHP-11490,2026-05-02,Mumbai Hub,East,Road,BlueLine Freight,504.9,366.4,373.17,2,3,1,0,Route Traffic / Breakdown,0.739,1.018
+SHP-11491,2026-08-17,Delhi NCR Hub,East,Road,BlueLine Freight,628.0,150.9,351.64,3,2,-1,1,None (On Time),0.56,2.33
+SHP-11492,2026-11-15,Kolkata Hub,South,Sea,Apex Cargo,2459.8,794.5,593.21,12,11,-1,1,None (On Time),0.241,0.747
+SHP-11493,2026-08-28,Mumbai Hub,East,Road,Apex Cargo,682.0,43.3,285.46,3,3,0,1,None (On Time),0.419,6.593
+SHP-11494,2026-05-12,Kolkata Hub,Central,Road,SwiftHaul Logistics,232.0,65.9,140.85,2,1,-1,1,None (On Time),0.607,2.137
+SHP-11495,2026-02-15,Bengaluru Hub,North,Road,Apex Cargo,1191.1,155.0,543.54,4,4,0,1,None (On Time),0.456,3.507
+SHP-11496,2026-04-21,Bengaluru Hub,Central,Road,SwiftHaul Logistics,773.1,82.1,361.7,3,2,-1,1,None (On Time),0.468,4.406
+SHP-11497,2026-01-23,Mumbai Hub,East,Rail,Vanguard Express,1930.8,370.4,514.68,6,9,3,0,Warehouse Processing Delay,0.267,1.39
+SHP-11498,2026-05-30,Chennai Port Hub,East,Rail,MetroTrans,1023.7,386.0,408.71,4,4,0,1,None (On Time),0.399,1.059
+SHP-11499,2026-05-13,Kolkata Hub,North,Road,Vanguard Express,181.7,81.7,154.07,1,1,0,1,None (On Time),0.848,1.886
+SHP-11500,2026-10-05,Bengaluru Hub,North,Air,SwiftHaul Logistics,731.1,77.7,890.97,1,1,0,1,None (On Time),1.219,11.467
